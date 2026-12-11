@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "colonial_micronesia_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts colonial Micronesia trajectories from 1668 to 1970 (~245k peak) with headroom to 300k and unclipped upper-left legend, while Panel B compares nine 1970 densities from Guam (78) down to Northern Mariana Islands (1,18)."
+    },
+    {
+      "file": "colonial_micronesia_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth regional map spanning Micronesia and Kiribati with an upper-right Phoenix & Line Is. ocean inset, zero antimeridian spikes, seven well-placed labels from Koror to South Tarawa, and a clean 3-column bottom legend."
+    },
+    {
+      "file": "colonial_micronesia_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 12 centres from Saipan (23,6k) to Chalan Kanoa (7,8k) with clean right headroom, and Panel B plots 70 settlements on plain log ticks (1k, 10k) with fitted power line (α = 0,7, R² = 0,9) cleanly below the top spine."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

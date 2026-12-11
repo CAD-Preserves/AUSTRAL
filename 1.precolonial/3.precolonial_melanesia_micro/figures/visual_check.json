@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "precolonial_melanesia_micro_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots Melanesia and Micronesia trajectories through 1850 (~605k total) with clean upper-left legend and headroom to 750k, while Panel B orders 10 density bars from Western Carolines (6,5) to Mariana Islands (0,79)."
+    },
+    {
+      "file": "precolonial_melanesia_micro_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel map of Island Melanesia & Fiji and Micronesia & Kiribati with an upper-right Phoenix & Line Is. ocean inset, zero antimeridian spikes across Fiji, ten crisp non-overlapping settlement labels, and a clean 4-column legend."
+    },
+    {
+      "file": "precolonial_melanesia_micro_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 12 settlements from Gagil-Tomil (4,1k) to Motusa (2,7k) with clean spacing, and Panel B plots 91 settlements on plain log axes (100 to 5k) with a well-bounded power fit (α = 0,35, R² = 0,92) and lower-left legend."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "colonial_polynesia_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks colonial Polynesian contraction and recovery (1800–1962, ~296k) with ample headroom to 350k+ and upper-left legend, and Panel B orders seven 1962 densities from Western Samoa (21,8) to Pitcairn & Rapa Nui (1,49)."
+    },
+    {
+      "file": "colonial_polynesia_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel colonial Western & Central and Eastern Polynesia maps bridging 180° without antimeridian artefacts, nine crisp non-overlapping labels from Apia to Taiohae, a clean Pitcairn & Rapa Nui inset, and a 3-column bottom legend."
+    },
+    {
+      "file": "colonial_polynesia_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 colonial Polynesian settlements from Apia (21,7k) to Leulumoega (2,5k) using European decimal commas, and Panel B renders 92 settlements on plain log axes (100 to 10k) with red power fit (α = 0,65, R² = 0,91) inside the frame."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

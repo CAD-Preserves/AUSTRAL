@@ -1,0 +1,219 @@
+{
+  "approved_at": "2026-12-07T02:14:14.982Z",
+  "auditor_conv_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "austral_adm1_precolonial_oceanic",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_maori_tribes_1800_blind_blend.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:28.545Z",
+      "source": "Te Puni Kokiri Te Kahui Mangai; Pool (1991) Te Iwi Maori; Derrick (1946); Oliver (1974); Kirch (2017); OpenHistoricalMap (OHM) Tidore; ABS HPDC1 (NSW 1800)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "austral_adm1_colonial_1788_1945",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1861.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1930.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:28.660Z",
+      "source": "Historical Australian Colonial Plates (1836, 1859) & NSW/SA/QLD Letters Patent; Archives NZ Provincial Boundaries (1852-1876) & Land Districts (1877-1945); ABS HPDC1; Stats NZ (1851-1945); BNG & Deutsch-Neuguinea Gazettes",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "austral_adm1_modern_1946_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:28.816Z",
+      "source": "ABS States & Territories (ASGS/HPDC1/3101.0); Stats NZ Regional Councils (16/16) & Chatham Islands; PNG NSO Provinces (incl. Simbu & Bougainville); BPS Papua Censuses; SPC/FBoS/SINSO/VNSO/ISEE/ISPF/STSEE/SBS/SBOC Pacific Censuses",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "austral_adm2_colonial_counties_1851_1945",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1861.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1930.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:28.976Z",
+      "source": "NSW Spatial Services Counties (141); DataSA Counties (49); TheLIST Tasmania Land Districts; WA SLIP Land Districts; NT Rangelands Pastoral Districts; QLD Historical Pastoral Regions; Stats NZ Historical Counties (1876-1989); ABS HPDC3 & INE Chile Rapa Nui (1877-1940)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "austral_adm2_postwar_lgas_pacific_1946_2015",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_2000.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:29.106Z",
+      "source": "ABS ASGC 2001 LGAs & HPDC3 Tables 6-14 (1911-2021); Stats NZ Historical Counties/TAs & Boroughs; BPS Irian Jaya 9 Regencies (1971-2000); NSO PNG Districts; FBoS Fiji 14 Provinces + Rotuma; ISEE New Caledonia; Te Fenua/ISPF French Polynesia 48 Communes; KNSO Kiribati; Cook Islands",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "austral_adm2_modern_2016_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:29.265Z",
+      "source": "ABS ASGS 2016/2021 LGAs & Annual ERP (2001-2025); Stats NZ 2023 Census TALB; NSO PNG Districts; BPS Papua 42 Regencies; geoBoundaries/OCHA Pacific ADM2",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "austral_adm3_sa_hundreds_1851_1945",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_1861.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_1930.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:29.381Z",
+      "source": "DataSA South Australia Cadastral Hundreds (535, DPTI); SA Colonial & ABS Censuses (1861-1954)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "austral_adm3_early_pacific_wards_1966_1990",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_1980.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:29.501Z",
+      "source": "Fiji FBoS 86 Tikina (1986 Division Disaggregation); Te Fenua/ISPF French Polynesia 116 Communes Associees (1971-1988); INE Chile Rapa Nui Comuna (1982)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "austral_adm3_modern_sa2_llg_distrik_1991_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T02:01:29.633Z",
+      "source": "ABS ASGS 2021 SA2 (2,451) & Annual ERP (1991-2024); Stats NZ 2023 Census SA2 (2,293) & Wards (218, from Nov 1989); HDX COD-AB PNG 326 LLGs (2011+2024 District Ratio Allocation); Kemendagri Dukcapil Papua 541 Distriks (2024); geoBoundaries FJI Tikina & SLB Wards; Rapa Nui Comuna",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "AUSTRAL",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 APPROVED: All 9 ADM1/ADM2/ADM3 layers, 22 labelled/overlay QA PNGs, and 31 raster qa_adm plots visually inspected. All Round 1 defects resolved: full uncropped WA from 112E, continuous colonial ADM1 units, Maori iwi blend, Fiji antimeridian fix in ADM3 1980, Dense Zoom insets in empty ocean, full ABS/Stats NZ/PNG/Papua/Pacific enumerations with 0 errors and 0 cutoffs across E_audit_and_spotcheck, audit_areal_masks, and G_audit_adm_comprehensiveness."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T02:08:00.343Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm1_precolonial_oceanic",
+      "notes": "Round 2 PASS: 65 divisions (enumerated=1 NSW 5k, labels=14), anachronistic AUS_COL units removed, Maori iwi aligned with 1800 map, Dense Zoom inset in empty ocean",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:00.533Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm1_colonial_1788_1945",
+      "notes": "Round 2 PASS: continuous attested colonies WA 180k SA 362k QLD 494k VIC 1.2M TAS 173k and NZ Land Districts/Chathams 276 with full uncropped WA from 112E",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:00.734Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm1_modern_1946_2026",
+      "notes": "Round 2 PASS: 193 divisions (enumerated=142), Northern Islands Municip 7 and Fiji Northern Div 129k fixed, NZ Regional Councils, PNG and 6 Papua provinces populated",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/AUSTRAL_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:01.005Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm1_modern_1946_2026",
+      "notes": "Round 2 raster QA PASS: 149 units (enum=142, null=7), pop=51,457,758, continuous Log10 density shading across Australia, NZ, PNG, West Papua, and Pacific islands",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:49.398Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm2_colonial_counties_1851_1945",
+      "notes": "Round 2 PASS: 358 divisions (enumerated=252), WA/SA/QLD/NSW/VIC/TAS counties and land districts plus NZ counties (Waitaki 9k, Hokianga 2k) and Christmas Island cleanly mapped",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:49.740Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm2_postwar_lgas_pacific_1946_2015",
+      "notes": "Round 2 PASS: 918 divisions (enumerated=547), full Pacific coverage with Irian Jaya regencies (Jayapura 94k), Ba Province 202k, NZ counties, French Polynesia communes, and ABS LGAs",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:49.955Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm2_modern_2016_2026",
+      "notes": "Round 2 PASS: 1279 divisions (enumerated=885), clean modern ABS LGAs, NZ TAs (Gisborne 52k, Southland 32k), PNG districts, Papua regencies, and Pacific Island councils",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/AUSTRAL_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:50.198Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm2_modern_2016_2026",
+      "notes": "Round 2 raster QA PASS: 1030 rasterized ADM2 units (enum=771, null=259), pop=37,680,301, continuous Log10 density shading across Australasia and Oceania",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:50.556Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm3_sa_hundreds_1851_1945",
+      "notes": "Round 2 PASS: 535 South Australian cadastral hundreds (enumerated=148) cleanly bounded with Dense Zoom inset over Adelaide plains and zero geometry gaps",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:50.893Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm3_early_pacific_wards_1966_1990",
+      "notes": "Round 2 PASS: Fiji antimeridian wrap fixed (175E to 255E), 195 divisions (enumerated=109) spanning Fiji tikinas, French Polynesia communes associees, and Isla de Pascua 2k",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:51.375Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm3_modern_sa2_llg_distrik_1991_2026",
+      "notes": "Round 2 PASS: 5986 divisions (enumerated=4008), full ABS SA2, Stats NZ SA2, PNG LLGs (21k), Indonesian Papua distriks, Fiji tikinas, and Isla de Pascua 5k",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/AUSTRAL_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:08:51.613Z",
+      "auditor_id": "259ed697-3ee1-412c-aef1-ec2965931c99",
+      "layer_id": "austral_adm3_modern_sa2_llg_distrik_1991_2026",
+      "notes": "Round 2 raster QA PASS: 2821 rasterized ADM3 units (enum=2551, null=270), pop=24,256,747, clean Log10 density shading across Australia, NZ, PNG, Papua, and Pacific",
+      "png": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "bb81524a-9344-427a-a841-e1d05f1250be"
+}

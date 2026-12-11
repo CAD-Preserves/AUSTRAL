@@ -1,0 +1,39 @@
+{
+  "domain": "sites_austral_oceania",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:18:38Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_austral_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all 6 refreshed (2026-12-05) Pacific-centred (108E-105W, 50S-22N) strictly AUSTRAL-masked panels: 1000 AD (sum=1,5M, active_px=61.778, NZ cleanly uninhabited), 1800 AD (1,28M), 1900 AD (5,48M), 2000 AD total (35,8M), 2000 AD rural (27M, continuous gradients with zero Swiss-cheese holes), and 2000 AD urban cores (8,8M, active_px=821, clean legible hubs Sydney 4,04M, Perth 1,43M, Auckland 1,06M, Port Moresby 254,2k, Hobart 197k) with Indonesia unshaded and zero 141E border cliffs."
+    },
+    {
+      "file": "austral_epochs_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all 8 Pacific-centred (108E-105W, 50S-22N) chronological benchmark panels (10000 BC to 1900 AD): 10000 BC (232,5k, px=81.112) shows populated Sahul palaeocoastline shelves across Gulf of Carpentaria, Arafura Sea, Torres Strait, and Bass Strait while New Zealand and Remote Oceania are cleanly zeroed; 1000 BC Lapita dispersal introduces Fiji/Tonga/Samoa; 1000 AD (1,5M) keeps NZ empty until 1300 AD Aotearoa arrival (1,77M); 1500 AD (1,97M) and 1900 AD (5,49M) show crisp Murray-Darling, SE/SW Australian, NZ, and NG Highland gradients with zero water/border artefacts."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all 4 refreshed (2026-12-05) panels: (A) n=1.563 dual HYDE 3.5 + KK10 observation catchments & Natural Earth rivers, (B) 05_central_east_polynesia_expansion.png kriged surface, (C) popc_1000.png population benchmark, and (D) local log10 gradient sharpness. Verified sharp coastal-fluvial alignment along Murray-Darling, SE/SW Australia, and New Guinea Highlands, clean arid interior suppression, zero blurry Voronoi blobs, smooth 141E continuity, and New Zealand properly zeroed in popc_1000.png."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all 4 refreshed (2026-12-05) panels: (A) n=1.563 catchments & rivers, (B) 07_classic_maori_pa_pacific_polities.png kriged surface showing dense Aotearoa North Island/Cook Strait and New Guinea Highland relief, (C) popc_900.png benchmark with pre-settlement New Zealand cleanly zeroed, and (D) local log10 gradient sharpness confirming crisp 5-arcminute coastal/fluvial detail, zero Manhattan diamond artefacts (anisotropy 1,2926 <= 1,35), and zero 141E ISO3 discontinuities."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "precolonial_new_guinea_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks pre-colonial New Guinea growth from 10000BC to 1884 up to ~2,25M with generous headroom above the curve, and Panel B displays nine sub-regional 1884 density bars from Central Highlands (7,6) to Bird's Head (0,77)."
+    },
+    {
+      "file": "precolonial_new_guinea_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth vector polygons across nine pre-colonial New Guinea and Bismarck sub-regions with zero 141°E border, crisp drainage lines, seven cleanly separated highland and island settlement callouts, and an unclipped 3-column legend."
+    },
+    {
+      "file": "precolonial_new_guinea_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 settlements from Baliem Valley (38k) to Bokondini (2,9k) with crisp European decimals, and Panel B renders 76 settlements on plain human log ticks (100 to 10k) with red power fit (α = 0,93, R² = 0,97) inside the frame."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

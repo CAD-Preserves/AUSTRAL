@@ -1,0 +1,272 @@
+{
+  "jurisdictions": {
+    "australia": {
+      "total_sites": 49239,
+      "cross_file_dups_removed": 132,
+      "schema_errors": 0,
+      "wikipedia_hits": 0,
+      "tiers": {
+        "c14_primary": 2320,
+        "regional_primary": 46919
+      },
+      "crowd_share_pct": 0.0,
+      "regional_plus_monograph_share_pct": 95.29,
+      "c14_primary_share_pct": 4.71,
+      "distinct_primary_regional_sources": 11,
+      "dated_sites": 3719,
+      "undated_sites": 45520,
+      "monument_only_sites": 6668,
+      "occupation_sites": 42571,
+      "sources_breakdown": {
+        "austarch_2014": 1786,
+        "sahularch_octopus_v2": 534,
+        "nsw_hms_aboriginal_places": 147,
+        "nsw_hms_state_heritage_register": 1705,
+        "qld_aboriginal_cultural_heritage": 54,
+        "qld_heritage_register_2025": 1549,
+        "tas_heritage_register": 577,
+        "dcceew_national_heritage": 97,
+        "dcceew_commonwealth_heritage": 313,
+        "sa_heritage_places": 2290,
+        "vic_heritage_inventory_vhi": 7161,
+        "wa_dplh_ach_register": 15272,
+        "wa_dplh_ach_lodged": 17754
+      }
+    },
+    "new_zealand": {
+      "total_sites": 16669,
+      "cross_file_dups_removed": 2563,
+      "schema_errors": 0,
+      "wikipedia_hits": 0,
+      "tiers": {
+        "c14_primary": 2031,
+        "academic_monograph": 391,
+        "regional_primary": 14247
+      },
+      "crowd_share_pct": 0.0,
+      "regional_plus_monograph_share_pct": 87.82,
+      "c14_primary_share_pct": 12.18,
+      "distinct_primary_regional_sources": 12,
+      "dated_sites": 3186,
+      "undated_sites": 13483,
+      "monument_only_sites": 252,
+      "occupation_sites": 16417,
+      "sources_breakdown": {
+        "anzrd_waikato_2024": 2031,
+        "prickett_nz_wars_2016": 391,
+        "linz_nz_pa_points_150k": 2144,
+        "nzaa_archsite_pokeno": 402,
+        "nzaa_archsite_oturu": 344,
+        "nzaa_archsite_bml_maori": 186,
+        "nzaa_archsite_gisborne": 1631,
+        "nzaa_archsite_fndc": 6890,
+        "ecan_canterbury_cultural_heritage": 453,
+        "ecan_ngai_tahu_cultural_sites": 714,
+        "waikato_cma_heritage": 162,
+        "nelson_tasman_heritage": 429,
+        "tpk_marae_aotearoa": 892
+      }
+    }
+  },
+  "files": {
+    "aus_austarch_2014.json": {
+      "jurisdiction": "australia",
+      "count": 1786,
+      "cross_file_dups_removed": 0,
+      "dated": 1755,
+      "undated": 31,
+      "monument_only": 94,
+      "source_ids": {
+        "austarch_2014": 1786
+      },
+      "tiers": {
+        "c14_primary": 1786
+      }
+    },
+    "aus_sahularch_octopus_v2.json": {
+      "jurisdiction": "australia",
+      "count": 534,
+      "cross_file_dups_removed": 0,
+      "dated": 525,
+      "undated": 9,
+      "monument_only": 33,
+      "source_ids": {
+        "sahularch_octopus_v2": 534
+      },
+      "tiers": {
+        "c14_primary": 534
+      }
+    },
+    "aus_nsw_hms_heritage.json": {
+      "jurisdiction": "australia",
+      "count": 1852,
+      "cross_file_dups_removed": 2,
+      "dated": 0,
+      "undated": 1852,
+      "monument_only": 152,
+      "source_ids": {
+        "nsw_hms_aboriginal_places": 147,
+        "nsw_hms_state_heritage_register": 1705
+      },
+      "tiers": {
+        "regional_primary": 1852
+      }
+    },
+    "aus_qld_heritage_register.json": {
+      "jurisdiction": "australia",
+      "count": 1603,
+      "cross_file_dups_removed": 0,
+      "dated": 1439,
+      "undated": 164,
+      "monument_only": 229,
+      "source_ids": {
+        "qld_aboriginal_cultural_heritage": 54,
+        "qld_heritage_register_2025": 1549
+      },
+      "tiers": {
+        "regional_primary": 1603
+      }
+    },
+    "aus_sa_tas_fed_heritage.json": {
+      "jurisdiction": "australia",
+      "count": 3277,
+      "cross_file_dups_removed": 121,
+      "dated": 0,
+      "undated": 3277,
+      "monument_only": 321,
+      "source_ids": {
+        "tas_heritage_register": 577,
+        "dcceew_national_heritage": 97,
+        "dcceew_commonwealth_heritage": 313,
+        "sa_heritage_places": 2290
+      },
+      "tiers": {
+        "regional_primary": 3277
+      }
+    },
+    "aus_vic_heritage_inventory_vhi.json": {
+      "jurisdiction": "australia",
+      "count": 7161,
+      "cross_file_dups_removed": 9,
+      "dated": 0,
+      "undated": 7161,
+      "monument_only": 169,
+      "source_ids": {
+        "vic_heritage_inventory_vhi": 7161
+      },
+      "tiers": {
+        "regional_primary": 7161
+      }
+    },
+    "aus_wa_dplh_ach.json": {
+      "jurisdiction": "australia",
+      "count": 33026,
+      "cross_file_dups_removed": 0,
+      "dated": 0,
+      "undated": 33026,
+      "monument_only": 5670,
+      "source_ids": {
+        "wa_dplh_ach_register": 15272,
+        "wa_dplh_ach_lodged": 17754
+      },
+      "tiers": {
+        "regional_primary": 33026
+      }
+    },
+    "nzl_anzrd_waikato.json": {
+      "jurisdiction": "new_zealand",
+      "count": 2031,
+      "cross_file_dups_removed": 7,
+      "dated": 2010,
+      "undated": 21,
+      "monument_only": 17,
+      "source_ids": {
+        "anzrd_waikato_2024": 2031
+      },
+      "tiers": {
+        "c14_primary": 2031
+      }
+    },
+    "nzl_prickett_nz_wars_2016.json": {
+      "jurisdiction": "new_zealand",
+      "count": 391,
+      "cross_file_dups_removed": 45,
+      "dated": 388,
+      "undated": 3,
+      "monument_only": 0,
+      "source_ids": {
+        "prickett_nz_wars_2016": 391
+      },
+      "tiers": {
+        "academic_monograph": 391
+      }
+    },
+    "nzl_linz_pa_points.json": {
+      "jurisdiction": "new_zealand",
+      "count": 2144,
+      "cross_file_dups_removed": 0,
+      "dated": 0,
+      "undated": 2144,
+      "monument_only": 0,
+      "source_ids": {
+        "linz_nz_pa_points_150k": 2144
+      },
+      "tiers": {
+        "regional_primary": 2144
+      }
+    },
+    "nzl_nzaa_archsite_regional.json": {
+      "jurisdiction": "new_zealand",
+      "count": 9453,
+      "cross_file_dups_removed": 1038,
+      "dated": 588,
+      "undated": 8865,
+      "monument_only": 14,
+      "source_ids": {
+        "nzaa_archsite_pokeno": 402,
+        "nzaa_archsite_oturu": 344,
+        "nzaa_archsite_bml_maori": 186,
+        "nzaa_archsite_gisborne": 1631,
+        "nzaa_archsite_fndc": 6890
+      },
+      "tiers": {
+        "regional_primary": 9453
+      }
+    },
+    "nzl_regional_heritage_si_ni.json": {
+      "jurisdiction": "new_zealand",
+      "count": 2650,
+      "cross_file_dups_removed": 1473,
+      "dated": 200,
+      "undated": 2450,
+      "monument_only": 221,
+      "source_ids": {
+        "ecan_canterbury_cultural_heritage": 453,
+        "ecan_ngai_tahu_cultural_sites": 714,
+        "waikato_cma_heritage": 162,
+        "nelson_tasman_heritage": 429,
+        "tpk_marae_aotearoa": 892
+      },
+      "tiers": {
+        "regional_primary": 2650
+      }
+    }
+  },
+  "c14_cleaned_dedup_audit": {
+    "exact_mask_rows": 4409,
+    "coastal_2px_buffer_rows": 4493,
+    "by_sourcedb": {
+      "austarch": 4409
+    },
+    "by_country": {
+      "Australia": 4409
+    },
+    "aus_bbox_rows": 4409,
+    "nz_bbox_rows": 0,
+    "other_oceania_rows": 0,
+    "unique_norm_labnr_keys": 4332,
+    "spatial_fallback_keys_without_labnr": 1,
+    "unique_sites_2dp": 1622,
+    "dedup_key_formula_in_ingest_and_deduplicate_py": "Step 1: norm_labnr = re.sub(r'[^A-Z0-9]', '', labnr.upper()) [priority: austarch=10 > calpal=8 > p3k14c=5]; Step 2 (if no valid labnr): (round(lat/0.05), round(lon/0.05), round(c14age/100))"
+  }
+}

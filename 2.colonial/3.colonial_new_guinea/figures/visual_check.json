@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "colonial_new_guinea_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots colonial New Guinea trajectories from 1884 to 1971 (~3,4M total) with unclipped upper-left legend and 4M+ headroom, and Panel B compares three 1971 territorial densities (6,3, 2,8, and 2,01 inh/km²) cleanly."
+    },
+    {
+      "file": "colonial_new_guinea_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth vector polygons for the three colonial New Guinea jurisdictions (Dutch West, German/Territory of NG, British/Australian Papua) with crisp rivers, seven uncollided city labels from Sorong to Rabaul, and a clean 3-column bottom legend."
+    },
+    {
+      "file": "colonial_new_guinea_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 12 colonial New Guinea urban centres from Port Moresby (76,5k) to Wewak (15k) with clean headroom, and Panel B renders 103 settlements on plain log ticks (1k, 10k, 100k) with fitted power line (α = 1,04, R² = 0,96) fully inside the box."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

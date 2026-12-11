@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "modern_new_zealand_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots modern New Zealand population growth from 1907 to 2023 (~5M) with clean headroom to 6M and upper-left legend, while Panel B orders ten 2023 regional densities from Auckland Region (200) down to Northland Region (11)."
+    },
+    {
+      "file": "modern_new_zealand_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth modern 16-region NZ vector map and clean Chatham Is. ocean inset with Wellington now accurately pinned on Cook Strait at the southern North Island tip, Blenheim cleanly across the strait, and zero label collisions across all seven cities."
+    },
+    {
+      "file": "modern_new_zealand_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 modern NZ centres from Auckland (1,62M) to Levin (19,5k) with European commas and clean spacing, and Panel B plots 547 settlements on plain log ticks (100 to 1M) with power fit (α = 1,23, R² = 0,98) cleanly inside the frame."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

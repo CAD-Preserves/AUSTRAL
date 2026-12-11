@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "AUSTRAL",
+  "updated_at_utc": "2026-12-07T01:44:40Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": 999,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-state Holocene foraging, Sahul agricultural highlands, and Lapita/early Polynesian dispersals; no attested fixed sub-administrative boundaries or written enumerations."
+    },
+    {
+      "year_start": 1000,
+      "year_end": 1787,
+      "adm1": "attested_partial",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-colonial Oceanic polities (Tu'i Tonga maritime confederacy, Samoa Itumalo, Fijian Vanua/Matanitu confederacies, Maori Iwi/Rohe, Sultanate of Tidore dependencies in Raja Ampat/Onin) attested via oral/HGIS ethnogeography at ADM1 only; no ADM2/ADM3 subdivisions."
+    },
+    {
+      "year_start": 1788,
+      "year_end": 1850,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Early British colonies in Australia (NSW 1788, Van Diemen's Land 1803, Swan River/WA 1829, South Australia 1836, Port Phillip) with annual ABS HPDC1 colonial musters/censuses; New Zealand European settlements & Maori censuses (Fenton 1857-58); Pacific chiefdoms consolidated at ADM1."
+    },
+    {
+      "year_start": 1851,
+      "year_end": 1945,
+      "adm1": "attested",
+      "adm2": "attested_partial",
+      "adm3": "attested_partial",
+      "reason": "Settled Australian colonies partitioned into attested Cadastral Counties & Pastoral Districts (NSW 141 Counties, VIC regional divisions, SA 49 Counties + Far North Outback, TAS 20 Land Districts, WA 96 Land Districts, QLD Pastoral Districts, NT 11 Pastoral Districts from 1911) and NZ Historical Counties (1876-1945) with ABS HPDC3 (1911/1933) and Stats NZ (1891-1945) enumerations; SA Hundreds (535) at ADM3; Pacific territories attested mainly at ADM1."
+    },
+    {
+      "year_start": 1946,
+      "year_end": 1990,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested_partial",
+      "reason": "Full post-WWII ADM2 coverage across Australasia and Oceania: Australia ASGC LGAs (ABS HPDC3 1954/1966/1981), NZ Counties/TAs (Stats NZ 1945-1991), Dutch NNG Afdelingen -> Irian Jaya 9 Regencies, Fiji 14 Provinces + Rotuma (1960+), New Caledonia 33 Communes (1969+), French Polynesia 48 Communes (1972+), Samoa Faipule (1962+), Tonga Districts (1956+); early ADM3 Tikina/Communes Associees/Wards emerging 1966-1989."
+    },
+    {
+      "year_start": 1991,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested",
+      "reason": "Full continental and oceanic ADM1/ADM2/ADM3 coverage: Australia ASGS SA2 (1991-2026 ABS Annual ERP), NZ Wards (1989-2012) & Stats NZ SA2 (2013-2026), PNG 326 LLGs (1998-2026 NSO), Indonesian Papua 541 Distriks (2003-2026 Kemendagri), Fiji 86 Tikina, Solomon Islands 183 Wards, French Polynesia 116 Communes Associees, and Rapa Nui ADM3."
+    }
+  ]
+}

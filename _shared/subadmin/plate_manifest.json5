@@ -1,0 +1,95 @@
+{
+  // Operation Viscount Project AUSTRAL — Curated Historical Map Plates & Authoritative HGIS Sources (Protocol 8.0)
+  version: "8.0",
+  region: "AUSTRAL",
+  plates: [
+    {
+      plate_id: "nz_provinces_1852",
+      year: 1852,
+      era: "1853-1857",
+      title: "New Zealand Administrative Divisions (1852 Constitution Act: 6 Original Provinces)",
+      acquisition_tier: "svg_vector",
+      svg_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_provinces_1852.svg",
+      source_url: "https://commons.wikimedia.org/wiki/File:New_Zealand,_administrative_divisions_-_en_-_colored_(1852).svg",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_provinces_1852.png",
+      geojson_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/parsed/traced_nz_provinces_1852.geojson",
+      tier_justification: "OHM New Zealand lacks 1852 provincial subdivisions (sovereign Colony only); authoritative Wikimedia SVG vector paths extracted at 9x HR (1917x2241) via svg_vector_extractor.py and snapped to NE 10m coastlines."
+    },
+    {
+      plate_id: "nz_provinces_1861",
+      year: 1861,
+      era: "1861-1867",
+      title: "New Zealand Administrative Divisions (1861: 9 Provinces incl. Hawke's Bay, Marlborough, Southland)",
+      acquisition_tier: "svg_vector",
+      svg_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_provinces_1861.svg",
+      source_url: "https://commons.wikimedia.org/wiki/File:New_Zealand,_administrative_divisions_-_en_-_colored_(1861).svg",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_provinces_1861.png",
+      geojson_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/parsed/traced_nz_provinces_1861.geojson",
+      tier_justification: "OHM New Zealand lacks 1861 provincial subdivisions (sovereign Colony only); authoritative Wikimedia SVG vector paths extracted at 9x HR (1917x2241) via svg_vector_extractor.py and snapped to NE 10m coastlines."
+    },
+    {
+      plate_id: "nz_provinces_1873",
+      year: 1873,
+      era: "1870-1876",
+      title: "New Zealand Administrative Divisions (1873: 9 Provinces incl. Westland, reunited Otago-Southland)",
+      acquisition_tier: "svg_vector",
+      svg_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_provinces_1873.svg",
+      source_url: "https://commons.wikimedia.org/wiki/File:New_Zealand,_administrative_divisions_-_en_-_colored_(1873).svg",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_provinces_1873.png",
+      geojson_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/parsed/traced_nz_provinces_1873.geojson",
+      tier_justification: "OHM New Zealand lacks 1873 provincial subdivisions (sovereign Colony only); authoritative Wikimedia SVG vector paths extracted at 9x HR (1917x2241) via svg_vector_extractor.py and snapped to NE 10m coastlines."
+    },
+    {
+      plate_id: "aus_1836_02_19",
+      year: 1836,
+      era: "1836-1851",
+      title: "Territorial Evolution of Australia: Province of South Australia Established (19 Feb 1836)",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      source_url: "https://commons.wikimedia.org/wiki/File:Australia_change_1836-02-19.png",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/aus_1836_02_19.png",
+      geojson_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/parsed/traced_aus_1836.geojson",
+      tier_justification: "Checked OHM Australia (anachronistically sets SA western border to 129E instead of statutory 132E before 1861), ESRI Historical Colonies (coarse 13-vertex offshore box polygons with unlabelled split), and Wikimedia Commons (no SVG exists); traced via Harbinger.Segmentation + canonical survey line snapping."
+    },
+    {
+      plate_id: "aus_1859_06_06",
+      year: 1859,
+      era: "1859-1862",
+      title: "Territorial Evolution of Australia: Colony of Queensland Established (6 Jun 1859, 141E border)",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      source_url: "https://commons.wikimedia.org/wiki/File:Australia_change_1859-06-06.png",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/aus_1859_06_06.png",
+      geojson_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/parsed/traced_aus_1859.geojson",
+      tier_justification: "Checked OHM Australia (anachronistically sets QLD western border to 138E instead of 141E before 1862 and SA to 129E instead of 132E before Oct 1861), ESRI Historical Colonies (coarse 17-vertex offshore boxes), and Wikimedia Commons (no SVG exists); traced via Harbinger.Segmentation + canonical survey line snapping."
+    },
+    {
+      plate_id: "nz_maori_tribes_1800",
+      year: 1800,
+      era: "1400-1835",
+      title: "Position of Maori Tribes About 1800 (Archives New Zealand + Te Puni Kokiri TKM HGIS Rohe)",
+      acquisition_tier: "hgis_vector",
+      hgis_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/tpk_tkm_nzl_iwi_rohe.geojson",
+      source_url: "https://commons.wikimedia.org/wiki/File:Position_of_Maori_Tribes_About_1800_(16044619492).jpg",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/nz_maori_tribes_1800.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/parsed/traced_nz_maori_rohe_1800.geojson",
+      tier_justification: "Archives NZ 1800 plate is label-only without drawn interior polygon borders; Tier-1 Te Puni Kokiri TKM iwi rohe HGIS vectors (tpk_tkm_nzl_iwi_rohe.geojson) dissolved into 13 attested 1800 confederations (with natural Te Tauihu watershed, Wairarapa Kahungunu, and zero inland gaps), verified at 9x HR (1953x2259) against georeferenced Archives NZ plate."
+    }
+  ],
+  reference_plates_archipelago: [
+    {
+      plate_id: "tahiti_18c",
+      year: 1770,
+      title: "Traditional 18th-century Ari'i Confederations of Tahiti (Porionu'u, Tefana, Atehuru, Teva-i-uta, Aharoa, Teva-i-tai)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Tahiti_XVIII.png",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/tahiti_18c.png"
+    },
+    {
+      plate_id: "tui_tonga_empire",
+      year: 1400,
+      title: "Tu'i Tonga Maritime Network and Tributary Island Spheres",
+      source_url: "https://commons.wikimedia.org/wiki/File:Tongan_Empire.png",
+      image_path: "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/raw_sources/plates/tui_tonga_empire.png"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "modern_polynesia_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A now plots a complete 1960–2025 modern Polynesian growth curve from ~300k to ~625k with clean headroom above 700k and upper-left legend, while Panel B ranks ten 2025 densities from Tonga Tongatapu (62) down to Cook Islands (3,38)."
+    },
+    {
+      "file": "modern_polynesia_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel modern Western & Central and Eastern Polynesia maps cleanly crossing 180° with zero antimeridian spikes, six legible non-overlapping city labels, lower-right Pitcairn & Rapa Nui inset, and a clean 4-column bottom legend."
+    },
+    {
+      "file": "modern_polynesia_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 modern Polynesian centres from Papeete (137k) to Avarua (5,1k) with ample right headroom, and Panel B plots 255 settlements on plain log ticks (100 to 100k) with red Zipf fit (α = 1, R² = 0,99) neatly inside the frame."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

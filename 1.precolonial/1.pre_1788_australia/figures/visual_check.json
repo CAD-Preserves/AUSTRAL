@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "pre_1788_australia_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts Aboriginal Australian total and top-4 sub-regional curves cleanly from 10000BC to 1788 with upper-left legend, and Panel B presents 10 horizontal density bars from 0,42 down to 0,02 inh/km² using European decimal commas."
+    },
+    {
+      "file": "pre_1788_australia_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth biogeographic Aboriginal sub-region polygons with crisp rivers, zero modern borders, non-overlapping callouts, and a compact lower-left Lord Howe & Norfolk inset resting cleanly in open Indian Ocean well clear of Cape Leeuwin."
+    },
+    {
+      "file": "pre_1788_australia_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 12 pre-1788 settlement bars from Booburrgan Ngmmunge (2,2k) to Tiwi Islands (1,2k) with ample right headroom, and Panel B renders 70 settlements with plain log ticks (50 to 5k) and rendered power fit (α = 0,43, R² = 0,93)."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "modern_melanesia_micro_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A now traces an unbroken 1960–2025 demographic expansion from ~1,3M to ~2,55M with headroom to 3M+ and upper-left legend, while Panel B orders ten 2025 densities from SLB Capital Territory (765) down to SLB Central (13,8)."
+    },
+    {
+      "file": "modern_melanesia_micro_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel modern Island Melanesia & Fiji and Micronesia & Kiribati maps with upper-right Phoenix & Line Is. ocean inset, zero antimeridian spikes, nine non-overlapping city callouts, and an unclipped 4-column bottom legend."
+    },
+    {
+      "file": "modern_melanesia_micro_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 12 modern centres from Suva (185,9k) to Majuro (27,8k) cleanly, and Panel B extends the log y-axis past 1M with plain human ticks so the red power-fit line (α = 1,2, R² = 0,98) fits completely inside the frame with ample headroom."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

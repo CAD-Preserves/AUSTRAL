@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "pre_european_new_zealand_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots Aotearoa trajectories (700AD–1840) peaking at 100k before the 1840 dip with ample headroom to 120k+, and Panel B shows seven 1840 density bars from Waikato/Bay of Plenty (0,72) to Te Tauihu & Te Tai Poutini (0,04)."
+    },
+    {
+      "file": "pre_european_new_zealand_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth vector Māori rohe/regional polygons across North and South Islands with crisp rivers, a lower-right Chatham Is. (176°W) ocean inset free of landmass collision, six well-separated North Island callouts, and an unclipped 3-column legend."
+    },
+    {
+      "file": "pre_european_new_zealand_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 12 Māori settlements from Maungakiekie (3,5k) to Te Pane-o-Mataoho (1,6k) with proper macrons and European commas, and Panel B renders 47 settlements on plain log ticks (100 to 5k) with power fit (α = 0,34, R² = 0,92)."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

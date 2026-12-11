@@ -1,0 +1,845 @@
+{
+  "total_unified_entities": 25519,
+  "quota_total_min": 13500,
+  "benchmark_shortfalls": 0,
+  "jurisdiction_shortfalls": 0,
+  "geo_leaks_count": 0,
+  "geo_leaks": [],
+  "law4_verification": {
+    "brisbane_inner_10km_count": 0,
+    "brisbane_inner_10km_sample": [],
+    "canberra_act_modern_entities": [
+      "Canberra",
+      "Hall",
+      "Uriarra Village"
+    ],
+    "auckland_inner_15km_count": 0,
+    "auckland_inner_15km_sample": [],
+    "port_moresby_inner_10km_count": 1,
+    "jayapura_inner_8km_count": 0,
+    "sorong_inner_6km_count": 0
+  },
+  "modern_jurisdictions": {
+    "australia": {
+      "quota": 5500,
+      "actual": 11281,
+      "pass": true
+    },
+    "new_zealand": {
+      "quota": 1200,
+      "actual": 1753,
+      "pass": true
+    },
+    "papua_new_guinea": {
+      "quota": 2500,
+      "actual": 4506,
+      "pass": true
+    },
+    "indonesian_papua": {
+      "quota": 550,
+      "actual": 985,
+      "pass": true
+    },
+    "island_melanesia": {
+      "quota": 1000,
+      "actual": 1374,
+      "pass": true
+    },
+    "micronesia_and_polynesia": {
+      "quota": 1000,
+      "actual": 1036,
+      "pass": true
+    }
+  },
+  "benchmark_years": {
+    "-3000": {
+      "quota": 350,
+      "active_span": 462,
+      "with_mod_carry": 462,
+      "pass": true
+    },
+    "-2000": {
+      "quota": 450,
+      "active_span": 556,
+      "with_mod_carry": 556,
+      "pass": true
+    },
+    "-1000": {
+      "quota": 650,
+      "active_span": 954,
+      "with_mod_carry": 954,
+      "pass": true
+    },
+    "0": {
+      "quota": 900,
+      "active_span": 1208,
+      "with_mod_carry": 1208,
+      "pass": true
+    },
+    "500": {
+      "quota": 1100,
+      "active_span": 1379,
+      "with_mod_carry": 1379,
+      "pass": true
+    },
+    "1000": {
+      "quota": 1600,
+      "active_span": 1831,
+      "with_mod_carry": 1831,
+      "pass": true
+    },
+    "1300": {
+      "quota": 2200,
+      "active_span": 2603,
+      "with_mod_carry": 2603,
+      "pass": true
+    },
+    "1500": {
+      "quota": 2800,
+      "active_span": 3424,
+      "with_mod_carry": 3424,
+      "pass": true
+    },
+    "1700": {
+      "quota": 3200,
+      "active_span": 3531,
+      "with_mod_carry": 3531,
+      "pass": true
+    },
+    "1800": {
+      "quota": 3000,
+      "active_span": 3475,
+      "with_mod_carry": 3475,
+      "pass": true
+    },
+    "1850": {
+      "quota": 3400,
+      "active_span": 3405,
+      "with_mod_carry": 3405,
+      "pass": true
+    },
+    "1880": {
+      "quota": 4000,
+      "active_span": 4360,
+      "with_mod_carry": 4360,
+      "pass": true
+    },
+    "1900": {
+      "quota": 4800,
+      "active_span": 4806,
+      "with_mod_carry": 4806,
+      "pass": true
+    },
+    "1920": {
+      "quota": 5600,
+      "active_span": 5600,
+      "with_mod_carry": 5600,
+      "pass": true
+    },
+    "1950": {
+      "quota": 6800,
+      "active_span": 9207,
+      "with_mod_carry": 9207,
+      "pass": true
+    },
+    "1970": {
+      "quota": 8000,
+      "active_span": 9993,
+      "with_mod_carry": 9993,
+      "pass": true
+    },
+    "1980": {
+      "quota": 9000,
+      "active_span": 10015,
+      "with_mod_carry": 10015,
+      "pass": true
+    },
+    "1990": {
+      "quota": 10000,
+      "active_span": 10050,
+      "with_mod_carry": 10050,
+      "pass": true
+    },
+    "2000": {
+      "quota": 11000,
+      "active_span": 11003,
+      "with_mod_carry": 11003,
+      "pass": true
+    },
+    "2010": {
+      "quota": 11500,
+      "active_span": 12146,
+      "with_mod_carry": 12520,
+      "pass": true
+    },
+    "2020": {
+      "quota": 12500,
+      "active_span": 14074,
+      "with_mod_carry": 20228,
+      "pass": true
+    },
+    "2025": {
+      "quota": 12500,
+      "active_span": 563,
+      "with_mod_carry": 20923,
+      "pass": true
+    }
+  },
+  "per_country_modern_distribution": {
+    "Australia": {
+      "modern_count": 11281,
+      "min": 3,
+      "p10": 47,
+      "p25": 86,
+      "median": 230,
+      "p75": 1281,
+      "p90": 7182,
+      "max": 5261801,
+      "under_500": 7286,
+      "under_1000": 8175,
+      "under_5000": 9759,
+      "smallest_5": [
+        "Acland (3)",
+        "Burrup (3)",
+        "Gamboola (3)",
+        "Mayfield (3)",
+        "Punchbowl (3)"
+      ],
+      "largest_5": [
+        "Sydney (Metro) (5261801)",
+        "Melbourne (Metro) (4975319)",
+        "Brisbane (Metro) (2567714)",
+        "Perth (Metro) (2191838)",
+        "Adelaide (Metro) (1401872)"
+      ]
+    },
+    "Papua New Guinea": {
+      "modern_count": 4506,
+      "min": 21,
+      "p10": 281,
+      "p25": 463,
+      "median": 762,
+      "p75": 1238,
+      "p90": 1948,
+      "max": 756754,
+      "under_500": 1255,
+      "under_1000": 2909,
+      "under_5000": 4445,
+      "smallest_5": [
+        "Tamifen (21)",
+        "Gagori (28)",
+        "Kawemtigin (28)",
+        "Kerevat L (35)",
+        "Usokof (36)"
+      ],
+      "largest_5": [
+        "Port Moresby (756754)",
+        "Lae (203056)",
+        "Menyamya (68546)",
+        "Sohe (65090)",
+        "Nuku (46021)"
+      ]
+    },
+    "New Zealand": {
+      "modern_count": 1753,
+      "min": 3,
+      "p10": 140,
+      "p25": 315,
+      "median": 1122,
+      "p75": 2178,
+      "p90": 3780,
+      "max": 1622925,
+      "under_500": 557,
+      "under_1000": 823,
+      "under_5000": 1645,
+      "smallest_5": [
+        "Kapiti Island (3)",
+        "Mana Island (3)",
+        "Riverhead Forest (3)",
+        "Mara (6)",
+        "Islands Thames-Coromandel (9)"
+      ],
+      "largest_5": [
+        "Auckland (Metro) (1622925)",
+        "Auckland (1394790)",
+        "Christchurch (Metro) (510801)",
+        "Wellington (Metro) (418152)",
+        "Christchurch (379794)"
+      ]
+    },
+    "Indonesia": {
+      "modern_count": 985,
+      "min": 68,
+      "p10": 1223,
+      "p25": 1633,
+      "median": 2991,
+      "p75": 5731,
+      "p90": 11624,
+      "max": 414862,
+      "under_500": 18,
+      "under_1000": 61,
+      "under_5000": 678,
+      "smallest_5": [
+        "Kebar (68)",
+        "Sbey (111)",
+        "Dorman (171)",
+        "Bondifuar (212)",
+        "Egiam (270)"
+      ],
+      "largest_5": [
+        "Jayapura (414862)",
+        "Sorong (295809)",
+        "Timika (148900)",
+        "Merauke (108470)",
+        "Nabire (103531)"
+      ]
+    },
+    "Fiji": {
+      "modern_count": 674,
+      "min": 12,
+      "p10": 24,
+      "p25": 56,
+      "median": 124,
+      "p75": 250,
+      "p90": 904,
+      "max": 185913,
+      "under_500": 587,
+      "under_1000": 609,
+      "under_5000": 647,
+      "smallest_5": [
+        "Nakavika (12)",
+        "Nakorovou Rewa (12)",
+        "Namovoivoi Savusomo (12)",
+        "Nasarawaqa Soti (12)",
+        "Raravula Sub Division Bolulu (12)"
+      ],
+      "largest_5": [
+        "Suva (Metro) (185913)",
+        "Suva (93970)",
+        "Nasinu (92043)",
+        "Lautoka (71573)",
+        "Nadi (71048)"
+      ]
+    },
+    "New Caledonia": {
+      "modern_count": 273,
+      "min": 9,
+      "p10": 53,
+      "p25": 96,
+      "median": 166,
+      "p75": 287,
+      "p90": 678,
+      "max": 173814,
+      "under_500": 237,
+      "under_1000": 248,
+      "under_5000": 264,
+      "smallest_5": [
+        "Wahat (9)",
+        "Pouembanou (19)",
+        "Kapoue (21)",
+        "Petit Borendy (21)",
+        "Ouen-kout (22)"
+      ],
+      "largest_5": [
+        "Nouméa (Metro) (173814)",
+        "Nouméa (85976)",
+        "Dumbéa (34926)",
+        "Païta (27609)",
+        "Le Mont-Dore (25303)"
+      ]
+    },
+    "Vanuatu": {
+      "modern_count": 251,
+      "min": 167,
+      "p10": 261,
+      "p25": 348,
+      "median": 543,
+      "p75": 1031,
+      "p90": 2007,
+      "max": 49528,
+      "under_500": 112,
+      "under_1000": 184,
+      "under_5000": 244,
+      "smallest_5": [
+        "Lulie (167)",
+        "Sesake (169)",
+        "Aota Village - Big Sea (187)",
+        "Tongomea (187)",
+        "Tavie (190)"
+      ],
+      "largest_5": [
+        "Port Vila (49528)",
+        "Luganville (18062)",
+        "Erakor (11720)",
+        "Eratap (7650)",
+        "Mele (6453)"
+      ]
+    },
+    "Samoa": {
+      "modern_count": 196,
+      "min": 4,
+      "p10": 121,
+      "p25": 272,
+      "median": 539,
+      "p75": 1017,
+      "p90": 1835,
+      "max": 35974,
+      "under_500": 93,
+      "under_1000": 144,
+      "under_5000": 194,
+      "smallest_5": [
+        "Olo (4)",
+        "Matafele (6)",
+        "Solaua (6)",
+        "Tiavi (11)",
+        "Faleolo (15)"
+      ],
+      "largest_5": [
+        "Apia (Metro) (35974)",
+        "Vaitele (8224)",
+        "Faleasiu (4431)",
+        "Aleisa Sasa'e (3810)",
+        "Siusega (3567)"
+      ]
+    },
+    "Solomon Islands": {
+      "modern_count": 176,
+      "min": 229,
+      "p10": 997,
+      "p25": 1756,
+      "median": 2804,
+      "p75": 4617,
+      "p90": 7950,
+      "max": 169721,
+      "under_500": 10,
+      "under_1000": 18,
+      "under_5000": 139,
+      "smallest_5": [
+        "Matangi (229)",
+        "Mugihenua (234)",
+        "East Ghongau (242)",
+        "Polynesian Outer Islands (299)",
+        "Kangava (331)"
+      ],
+      "largest_5": [
+        "Honiara (Metro) (169721)",
+        "Honiara (130176)",
+        "Tandai (35243)",
+        "Panatina (34877)",
+        "Nggosi (27732)"
+      ]
+    },
+    "Kiribati": {
+      "modern_count": 136,
+      "min": 6,
+      "p10": 133,
+      "p25": 189,
+      "median": 310,
+      "p75": 507,
+      "p90": 1628,
+      "max": 44643,
+      "under_500": 100,
+      "under_1000": 117,
+      "under_5000": 131,
+      "smallest_5": [
+        "Bike (6)",
+        "Kanton Village (41)",
+        "Tebaronga (41)",
+        "Tabewa (57)",
+        "Bangai (60)"
+      ],
+      "largest_5": [
+        "South Tarawa (Metro) (44643)",
+        "Betio (18429)",
+        "Bikenibeu (7530)",
+        "Teaoraereke (6007)",
+        "Temwaiku (5495)"
+      ]
+    },
+    "Marshall Islands": {
+      "modern_count": 135,
+      "min": 1,
+      "p10": 6,
+      "p25": 22,
+      "median": 122,
+      "p75": 299,
+      "p90": 1141,
+      "max": 23156,
+      "under_500": 113,
+      "under_1000": 119,
+      "under_5000": 130,
+      "smallest_5": [
+        "Enelik (1)",
+        "Nene (1)",
+        "Wotle (1)",
+        "Enearmij (2)",
+        "South Loi (2)"
+      ],
+      "largest_5": [
+        "Majuro (Metro) (23156)",
+        "Kwajalein (Metro) (9789)",
+        "Ebeye (8416)",
+        "Delap (6321)",
+        "Darrit (5809)"
+      ]
+    },
+    "Tonga": {
+      "modern_count": 132,
+      "min": 1,
+      "p10": 61,
+      "p25": 135,
+      "median": 334,
+      "p75": 681,
+      "p90": 1932,
+      "max": 34142,
+      "under_500": 85,
+      "under_1000": 109,
+      "under_5000": 128,
+      "smallest_5": [
+        "Mounu (1)",
+        "Fofoa Island (5)",
+        "Foeata Island (6)",
+        "Fafaa (7)",
+        "Mu'a (Niuafo'ou) (9)"
+      ],
+      "largest_5": [
+        "Nuku'alofa (Metro) (34142)",
+        "Nuku'alofa (21185)",
+        "Kolofo'ou (7244)",
+        "Kolomotu'a (6941)",
+        "Neiafu (3825)"
+      ]
+    },
+    "French Polynesia": {
+      "modern_count": 125,
+      "min": 38,
+      "p10": 150,
+      "p25": 305,
+      "median": 594,
+      "p75": 2019,
+      "p90": 5391,
+      "max": 137030,
+      "under_500": 52,
+      "under_1000": 81,
+      "under_5000": 112,
+      "smallest_5": [
+        "Tetamanu (38)",
+        "Tepoto Nord (52)",
+        "Hereheretue (64)",
+        "Taenga (65)",
+        "Vairaatea (65)"
+      ],
+      "largest_5": [
+        "Papeete (Metro) (137030)",
+        "Faaa (29826)",
+        "Punaauia (28781)",
+        "Papeete (26654)",
+        "Mahina (14623)"
+      ]
+    },
+    "Federated States of Micronesia": {
+      "modern_count": 80,
+      "min": 6,
+      "p10": 172,
+      "p25": 294,
+      "median": 621,
+      "p75": 1231,
+      "p90": 3517,
+      "max": 13856,
+      "under_500": 36,
+      "under_1000": 55,
+      "under_5000": 79,
+      "smallest_5": [
+        "Ngulu (6)",
+        "Rumung (58)",
+        "Asor Ulithi (68)",
+        "Elato (105)",
+        "Eauripik (114)"
+      ],
+      "largest_5": [
+        "Weno (13856)",
+        "Palikir (4903)",
+        "Kitti (4687)",
+        "Nett (4673)",
+        "Tol (4579)"
+      ]
+    },
+    "Guam": {
+      "modern_count": 49,
+      "min": 647,
+      "p10": 845,
+      "p25": 1808,
+      "median": 3388,
+      "p75": 4653,
+      "p90": 7956,
+      "max": 44908,
+      "under_500": 0,
+      "under_1000": 6,
+      "under_5000": 37,
+      "smallest_5": [
+        "Umatac (647)",
+        "Maina (676)",
+        "Ukudu (704)",
+        "Afame (771)",
+        "Nimitz Hill (845)"
+      ],
+      "largest_5": [
+        "Dededo (44908)",
+        "Yigo (19339)",
+        "Tamuning (18489)",
+        "Mangilao (13476)",
+        "Barrigada (7956)"
+      ]
+    },
+    "Cook Islands": {
+      "modern_count": 41,
+      "min": 1,
+      "p10": 42,
+      "p25": 77,
+      "median": 155,
+      "p75": 382,
+      "p90": 1276,
+      "max": 10863,
+      "under_500": 34,
+      "under_1000": 35,
+      "under_5000": 39,
+      "smallest_5": [
+        "Suwarrow (1)",
+        "Matara (24)",
+        "Kaumata (25)",
+        "Palmerston (25)",
+        "Mangarei (42)"
+      ],
+      "largest_5": [
+        "Rarotonga (Metro) (10863)",
+        "Avarua (5113)",
+        "Arorangi (2661)",
+        "Amuri (1776)",
+        "Titikaveka (1276)"
+      ]
+    },
+    "Northern Mariana Islands": {
+      "modern_count": 38,
+      "min": 1,
+      "p10": 4,
+      "p25": 39,
+      "median": 767,
+      "p75": 2044,
+      "p90": 3559,
+      "max": 43385,
+      "under_500": 17,
+      "under_1000": 22,
+      "under_5000": 36,
+      "smallest_5": [
+        "Alamagan (1)",
+        "Agatasi (Payapai) (2)",
+        "Pagan (2)",
+        "Agrihan (4)",
+        "Talo (4)"
+      ],
+      "largest_5": [
+        "Saipan (Metro) (43385)",
+        "Garapan (5225)",
+        "Kagman (4027)",
+        "Finasisu (3559)",
+        "San Antonio (3238)"
+      ]
+    },
+    "Wallis and Futuna": {
+      "modern_count": 25,
+      "min": 1,
+      "p10": 147,
+      "p25": 198,
+      "median": 363,
+      "p75": 483,
+      "p90": 588,
+      "max": 980,
+      "under_500": 20,
+      "under_1000": 25,
+      "under_5000": 25,
+      "smallest_5": [
+        "Alofitai (1)",
+        "Tuatafa (2)",
+        "Tamana (147)",
+        "Poi Futuna (152)",
+        "Mala'e (155)"
+      ],
+      "largest_5": [
+        "Mata-Utu (980)",
+        "Liku (613)",
+        "Utufua (588)",
+        "Falaleu (550)",
+        "Ono (504)"
+      ]
+    },
+    "Tuvalu": {
+      "modern_count": 24,
+      "min": 22,
+      "p10": 37,
+      "p25": 77,
+      "median": 229,
+      "p75": 345,
+      "p90": 581,
+      "max": 6602,
+      "under_500": 20,
+      "under_1000": 22,
+      "under_5000": 23,
+      "smallest_5": [
+        "Matagi (22)",
+        "Niulakita (36)",
+        "Vao (37)",
+        "Motufoua (40)",
+        "Temotu (56)"
+      ],
+      "largest_5": [
+        "Funafuti (Metro) (6602)",
+        "Fakaifou (1258)",
+        "Nukufetau (581)",
+        "Nui (514)",
+        "Aulotu (360)"
+      ]
+    },
+    "Palau": {
+      "modern_count": 22,
+      "min": 39,
+      "p10": 53,
+      "p25": 114,
+      "median": 318,
+      "p75": 396,
+      "p90": 1631,
+      "max": 11199,
+      "under_500": 18,
+      "under_1000": 19,
+      "under_5000": 21,
+      "smallest_5": [
+        "Hatohobei (39)",
+        "Kayangel (41)",
+        "Sonsorol (53)",
+        "Ngerchol (84)",
+        "Ngebuked (89)"
+      ],
+      "largest_5": [
+        "Koror (11199)",
+        "Airai (2529)",
+        "Meyuns (1631)",
+        "Ngetkib (incl. Ngeruluobel) (630)",
+        "Peleliu (470)"
+      ]
+    },
+    "Nauru": {
+      "modern_count": 15,
+      "min": 276,
+      "p10": 341,
+      "p25": 523,
+      "median": 795,
+      "p75": 1258,
+      "p90": 1874,
+      "max": 11680,
+      "under_500": 3,
+      "under_1000": 11,
+      "under_5000": 14,
+      "smallest_5": [
+        "Ijuw (276)",
+        "Uaboe (341)",
+        "Anibare (373)",
+        "Baitsi (523)",
+        "Ewa (537)"
+      ],
+      "largest_5": [
+        "Nauru (Metro) (11680)",
+        "Denigomodu (1874)",
+        "Meneng (1797)",
+        "Aiwo (1258)",
+        "Buada (969)"
+      ]
+    },
+    "Niue": {
+      "modern_count": 13,
+      "min": 8,
+      "p10": 33,
+      "p25": 74,
+      "median": 91,
+      "p75": 134,
+      "p90": 197,
+      "max": 606,
+      "under_500": 12,
+      "under_1000": 13,
+      "under_5000": 13,
+      "smallest_5": [
+        "Namukulu (8)",
+        "Toi (33)",
+        "Hikutavake (38)",
+        "Liku (74)",
+        "Makefu (83)"
+      ],
+      "largest_5": [
+        "Alofi (606)",
+        "Hakupu (197)",
+        "Avatele (135)",
+        "Tamakautoga (134)",
+        "Lakepa (110)"
+      ]
+    },
+    "Tokelau": {
+      "modern_count": 3,
+      "min": 452,
+      "p10": 452,
+      "p25": 452,
+      "median": 506,
+      "p75": 541,
+      "p90": 541,
+      "max": 541,
+      "under_500": 1,
+      "under_1000": 3,
+      "under_5000": 3,
+      "smallest_5": [
+        "Nukunonu (452)",
+        "Fakaofo (506)",
+        "Atafu (541)"
+      ],
+      "largest_5": [
+        "Atafu (541)",
+        "Fakaofo (506)",
+        "Nukunonu (452)"
+      ]
+    },
+    "Pitcairn Islands": {
+      "modern_count": 1,
+      "min": 35,
+      "p10": 35,
+      "p25": 35,
+      "median": 35,
+      "p75": 35,
+      "p90": 35,
+      "max": 35,
+      "under_500": 1,
+      "under_1000": 1,
+      "under_5000": 1,
+      "smallest_5": [
+        "Adamstown (35)"
+      ],
+      "largest_5": [
+        "Adamstown (35)"
+      ]
+    },
+    "Chile": {
+      "modern_count": 1,
+      "min": 4800,
+      "p10": 4800,
+      "p25": 4800,
+      "median": 4800,
+      "p75": 4800,
+      "p90": 4800,
+      "max": 4800,
+      "under_500": 0,
+      "under_1000": 0,
+      "under_5000": 1,
+      "smallest_5": [
+        "Hanga Roa (4800)"
+      ],
+      "largest_5": [
+        "Hanga Roa (4800)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9561,
+      "land_water_iou": 0.9485,
+      "max_jacobian_anisotropy": 1.069,
+      "overlay_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/calib_nz_provinces_1852.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "nz_provinces_1852",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/report_nz_provinces_1852.json",
+      "rms_px": 2.475,
+      "verified_at": "2026-12-02T21:45:29.339Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\report_nz_provinces_1852.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9565
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.917,
+      "land_water_iou": 0.9431,
+      "max_jacobian_anisotropy": 1.0626,
+      "overlay_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/calib_nz_provinces_1861.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "nz_provinces_1861",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/report_nz_provinces_1861.json",
+      "rms_px": 2.475,
+      "verified_at": "2026-12-02T21:45:29.641Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\report_nz_provinces_1861.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9565
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.922,
+      "land_water_iou": 0.9535,
+      "max_jacobian_anisotropy": 1.0675,
+      "overlay_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/calib_nz_provinces_1873.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "nz_provinces_1873",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/report_nz_provinces_1873.json",
+      "rms_px": 2.475,
+      "verified_at": "2026-12-02T21:45:29.914Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\report_nz_provinces_1873.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 0.9612
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9236,
+      "land_water_iou": 0.918,
+      "max_jacobian_anisotropy": 1.2459,
+      "overlay_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/calib_nz_maori_tribes_1800.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "nz_maori_tribes_1800",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/report_nz_maori_tribes_1800.json",
+      "rms_px": 0.677,
+      "verified_at": "2026-12-02T21:45:30.196Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\report_nz_maori_tribes_1800.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9637
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8752,
+      "land_water_iou": 0.9668,
+      "max_jacobian_anisotropy": 1.2793,
+      "overlay_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/calib_aus_1836_02_19.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "aus_1836_02_19",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/report_aus_1836_02_19.json",
+      "rms_px": 1.906,
+      "verified_at": "2026-12-02T21:47:26.155Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\report_aus_1836_02_19.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.6456
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.896,
+      "land_water_iou": 0.9708,
+      "max_jacobian_anisotropy": 1.2726,
+      "overlay_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/calib_aus_1859_06_06.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "aus_1859_06_06",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/report_aus_1859_06_06.json",
+      "rms_px": 2.012,
+      "verified_at": "2026-12-02T21:47:26.409Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\report_aus_1859_06_06.json.water_params.json",
+      "worst_tile_median_px": 3.384,
+      "worst_tile_recall_3px": 0.5823
+    }
+  ],
+  "approved_at": "2026-12-02T21:47:53.061Z",
+  "auditor_conv_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1852_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1852_zoom_crops.png",
+      "notes": "PLATE_AUDIT_PASS: 9x HR SVG extraction (1917x2241) snaps crisply to NE-10m across Cook Strait, Hauraki Gulf, Mokau River, and Waitaki River across all 6 1852 provinces with zero 1x staircasing.",
+      "plate_id": "nz_provinces_1852"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1861_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1861_zoom_crops.png",
+      "notes": "PLATE_AUDIT_PASS: 9x HR SVG extraction (1917x2241) renders all 9 1861 provinces cleanly along Hawke's Bay-Manawatu, Marlborough-Nelson, Taranaki-Auckland, and Otago-Southland Mataura borders.",
+      "plate_id": "nz_provinces_1861"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1873_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1873_zoom_crops.png",
+      "notes": "PLATE_AUDIT_PASS: 9x HR SVG extraction (1917x2241) captures Westland along Grey River and Southern Alps divide plus reunited Otago-Southland to Stewart Island with zero 1x pixelation.",
+      "plate_id": "nz_provinces_1873"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_maori_tribes_1800_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_maori_tribes_1800_zoom_crops.png",
+      "notes": "PLATE_AUDIT_PASS: Tier-1 TPK HGIS 13 confederations at 9x HR (1953x2259) align with Archives NZ 1800 labels across Hauraki, Waikato, Mataatua, Kahungunu Wairarapa, and Te Tauihu watershed.",
+      "plate_id": "nz_maori_tribes_1800"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1836_02_19_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1836_02_19_zoom_crops.png",
+      "notes": "PLATE_AUDIT_PASS (3x HR 1584x1260, hr_scale=3): Re-warped and re-traced from 1000x967 Commons PNG (LOO 1.91px, Rec 92%, IoU 96.7%); 3x zoom crops resolve Kimberley, Joseph Bonaparte Gulf, Arnhem Land, Melville Island, Spencer Gulf, Kangaroo Island, Port Phillip, and Tasmania smoothly with razor-straight 129E/132E/-26S/141E borders and zero 1x staircasing or decimation.",
+      "plate_id": "aus_1836_02_19"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1859_06_06_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1859_06_06_zoom_crops.png",
+      "notes": "PLATE_AUDIT_PASS (3x HR 1584x1260, hr_scale=3): Re-warped and re-traced from 1000x967 Commons PNG (LOO 2.01px, F1 90%, IoU 97.1%); 3x zoom crops render NSW-Victoria Murray River, Cape Howe, Port Phillip, King/Flinders Islands, Macquarie Harbour, and Spencer Gulf cleanly with razor-straight 129E/132E/-26S/141E/-29S borders and zero 1x staircasing or decimation.",
+      "plate_id": "aus_1859_06_06"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1852_blind_blend.png",
+      "notes": "9x HR SVG extraction (1917x2241) snaps crisply to NE-10m across Cook Strait, Hauraki Gulf, Mokau River, and Waitaki River across all 6 1852 provinces with zero 1x staircasing."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1861_blind_blend.png",
+      "notes": "9x HR SVG extraction (1917x2241) renders all 9 1861 provinces cleanly along Hawkes Bay-Manawatu, Marlborough-Nelson, Taranaki-Auckland, and Otago-Southland Mataura borders."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1873_blind_blend.png",
+      "notes": "9x HR SVG extraction (1917x2241) captures Westland along Grey River and Southern Alps divide plus reunited Otago-Southland to Stewart Island with zero 1x pixelation."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_maori_tribes_1800_blind_blend.png",
+      "notes": "Tier-1 TPK HGIS 13 confederations at 9x HR (1953x2259) align with Archives NZ 1800 labels across Hauraki, Waikato, Mataatua, Kahungunu Wairarapa, and Te Tauihu watershed."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1836_02_19_blind_blend.png",
+      "notes": "3x HR trace (1584x1260, LOO 1.91px, Rec 92%, IoU 96.7%) resolves Kimberley, Arnhem Land, Spencer Gulf, Kangaroo Island, Port Phillip, and Tasmania smoothly with razor-straight 129E/132E/-26S/141E borders."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1859_06_06_blind_blend.png",
+      "notes": "3x HR trace (1584x1260, LOO 2.01px, F1 90%, IoU 97.1%) renders NSW-Victoria Murray River, Cape Howe, Port Phillip, King/Flinders Islands, and Spencer Gulf cleanly with straight 129E/132E/-26S/141E/-29S borders."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_1000.png",
+      "notes": "7 precolonial Polynesian chiefdom units (enum=7, null=0) resolve Tongan Tongatapu/Haapai/Vavau districts and Samoan itumalo (Savaii Pule, Upolu Tumua, Tutuila, Manua) with legible coastal density gradient."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_1400.png",
+      "notes": "41 precolonial units (enum=41, null=0) render Pohnpei Saudeleur Dynasty, Kosrae Lelu, Chamorro/Palauan chiefdoms, Fiji matanitu/Viti Levu, Tahiti Teva/Taia, Marquesas, and 13 Maori iwi confederations."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_1780.png",
+      "notes": "46 precolonial units (enum=46, null=0) separate Pohnpei Nahnmwarki chiefdoms, Sultanate of Tidore in Raja Ampat, Matanitu of Burebasaga/Verata, Marquesas, Tahiti, and 13 Maori iwi confederations cleanly."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_1840.png",
+      "notes": "40 units (enum=40, null=0) display 3x-remediated 1836 SA/NSW/WA/Van Diemens Land colonies (129E/132E/-26S/141E, Spencer Gulf, Port Phillip) alongside Treaty NZ, Fiji matanitu, and Tidore."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_1860.png",
+      "notes": "47 units (enum=46, null=1) display 3x-remediated 1859 6 Australian colonies (129E/132E/-26S/141E/-29S, Murray River NSW-Victoria) with 9x NZ 1861/1858 provinces and Pacific censuses cleanly."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_1900.png",
+      "notes": "41 units (enum=28, null=13) resolve Federated Australian states, German/British New Guinea split along 141E/eastern cordillera, 9x NZ provinces, and Fiji Colony cleanly."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/austral_qa_2022.png",
+      "notes": "119 modern subadmin units (enum=119, null=0) render Australian states/territories, NZ regional councils, 6 Indonesian Papua provinces, PNG provinces, and Pacific nation sub-units seamlessly."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-02T21:25:56.469Z",
+      "auditor_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1852_blind_blend.png",
+      "iterations": 1,
+      "notes": "PLATE_AUDIT_PASS: 9x HR SVG extraction (1917x2241) snaps crisply to NE-10m across Cook Strait, Hauraki Gulf, Mokau River, and Waitaki River across all 6 1852 provinces with zero 1x staircasing.",
+      "plate_id": "nz_provinces_1852",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1852_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T21:26:02.112Z",
+      "auditor_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1861_blind_blend.png",
+      "iterations": 1,
+      "notes": "PLATE_AUDIT_PASS: 9x HR SVG extraction (1917x2241) renders all 9 1861 provinces cleanly along Hawke's Bay-Manawatu, Marlborough-Nelson, Taranaki-Auckland, and Otago-Southland Mataura borders.",
+      "plate_id": "nz_provinces_1861",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1861_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T21:26:09.173Z",
+      "auditor_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1873_blind_blend.png",
+      "iterations": 1,
+      "notes": "PLATE_AUDIT_PASS: 9x HR SVG extraction (1917x2241) captures Westland along Grey River and Southern Alps divide plus reunited Otago-Southland to Stewart Island with zero 1x pixelation.",
+      "plate_id": "nz_provinces_1873",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_provinces_1873_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T21:26:14.244Z",
+      "auditor_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_maori_tribes_1800_blind_blend.png",
+      "iterations": 1,
+      "notes": "PLATE_AUDIT_PASS: Tier-1 TPK HGIS 13 confederations at 9x HR (1953x2259) align with Archives NZ 1800 labels across Hauraki, Waikato, Mataatua, Kahungunu Wairarapa, and Te Tauihu watershed.",
+      "plate_id": "nz_maori_tribes_1800",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_nz_maori_tribes_1800_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T21:39:03.693Z",
+      "auditor_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1836_02_19_blind_blend.png",
+      "iterations": 1,
+      "notes": "PLATE_AUDIT_PASS (3x HR 1584x1260, hr_scale=3): Re-warped and re-traced from 1000x967 Commons PNG (LOO 1.91px, Rec 92%, IoU 96.7%); 3x zoom crops resolve Kimberley, Joseph Bonaparte Gulf, Arnhem Land, Melville Island, Spencer Gulf, Kangaroo Island, Port Phillip, and Tasmania smoothly with razor-straight 129E/132E/-26S/141E borders and zero 1x staircasing or decimation.",
+      "plate_id": "aus_1836_02_19",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1836_02_19_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T21:39:03.841Z",
+      "auditor_id": "69197033-706f-4eb9-8507-aa2a2be56dc5",
+      "blind_overlay": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1859_06_06_blind_blend.png",
+      "iterations": 1,
+      "notes": "PLATE_AUDIT_PASS (3x HR 1584x1260, hr_scale=3): Re-warped and re-traced from 1000x967 Commons PNG (LOO 2.01px, F1 90%, IoU 97.1%); 3x zoom crops render NSW-Victoria Murray River, Cape Howe, Port Phillip, King/Flinders Islands, Macquarie Harbour, and Spencer Gulf cleanly with razor-straight 129E/132E/-26S/141E/-29S borders and zero 1x staircasing or decimation.",
+      "plate_id": "aus_1859_06_06",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/qa_visuals/overlay_checks/AUSTRAL_aus_1859_06_06_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/plate_manifest.json5",
+  "region": "AUSTRAL",
+  "round": 2,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1852_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1917,
+        2241
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.413,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1852_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/trace_qa_nz_provinces_1852.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T21:45:29.491Z",
+      "year": 1852,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1852_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1861_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1917,
+        2241
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.409,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1861_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/trace_qa_nz_provinces_1861.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T21:45:29.777Z",
+      "year": 1861,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1861_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1873_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1917,
+        2241
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.458,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1873_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/trace_qa_nz_provinces_1873.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T21:45:30.054Z",
+      "year": 1873,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_provinces_1873_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "hgis_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_maori_tribes_1800_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1953,
+        2259
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 13.719,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_maori_tribes_1800_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/trace_qa_nz_maori_1800.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\raw_sources\\tpk_tkm_nzl_iwi_rohe.geojson",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T21:47:26.024Z",
+      "year": 1800,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_nz_maori_tribes_1800_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_aus_1836_02_19_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        1584,
+        1260
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 1.124,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_aus_1836_02_19_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/trace_qa_aus_1836_02_19.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\seg_aus_1836_02_19\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T21:47:26.279Z",
+      "year": 1836,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_aus_1836_02_19_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_aus_1859_06_06_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        1584,
+        1260
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 1.133,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_aus_1859_06_06_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/AUSTRAL/_shared/subadmin/georef/trace_qa_aus_1859_06_06.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\georef\\seg_aus_1859_06_06\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T21:47:26.533Z",
+      "year": 1859,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\AUSTRAL\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\AUSTRAL_aus_1859_06_06_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "911f74a0-afe3-4509-a702-32cb475b5292",
+  "worker_role": "viscount_subadmin_worker"
+}

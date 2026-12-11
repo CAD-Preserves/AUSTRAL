@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "modern_australia_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts Commonwealth of Australia expansion from 1901 to 2025 (~27,8M) with headroom above 30M and an uncollided upper-left legend, while Panel B compares nine 2025 densities from ACT (134) down to Northern Territory (0,2)."
+    },
+    {
+      "file": "modern_australia_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp modern Australian state and territory polygons (including NT and ACT) with uncollided capital callouts, smooth rivers, and a compact lower-left Lord Howe & Norfolk inset surrounded by open ocean well away from south-western WA."
+    },
+    {
+      "file": "modern_australia_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 12 Australian metros from Sydney (5,3M) to Geelong (289,6k) with ample right headroom, and Panel B renders 2.169 settlements on plain log ticks (100 to 10M) with fitted Zipf curve (α = 0,89, R² = 0,96) cleanly inside the spines."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "modern_new_guinea_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts modern New Guinea growth from 1971 to 2024 (~15,7M) with headroom above 17,5M and upper-left legend, while Panel B presents ten 2024 provincial densities from National Capital District (2,2k) to Papua Pegunungan (26,4)."
+    },
+    {
+      "file": "modern_new_guinea_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth provincial polygons across Papua New Guinea and the six modern Indonesian Papua provinces with crisp rivers, seven uncollided city labels from Sorong to Port Moresby, and an unclipped 4-column bottom legend."
+    },
+    {
+      "file": "modern_new_guinea_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 12 centres from Port Moresby (756,8k) to Serui (42,5k) with European decimal commas, and Panel B plots 145 settlements on plain log axes (1k to 1M) with fitted power line (α = 1,13, R² = 0,98) cleanly below the top spine."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

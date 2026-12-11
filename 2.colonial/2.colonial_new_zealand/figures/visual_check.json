@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "colonial_new_zealand_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows smooth monotonic colonial NZ provincial growth from 1840 to 1901 (~820k total, Otago rising cleanly through 1881 with zero dip) under 1M headroom, and Panel B displays ten 1901 provincial densities from Wellington (4,96) to Westland (0,77)."
+    },
+    {
+      "file": "colonial_new_zealand_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp ten-province colonial New Zealand map (1840–1907) with smooth vector polygons, clean Chatham Is. inset over open ocean, seven non-overlapping town labels from Auckland to Dunedin, and an unclipped 4-column legend."
+    },
+    {
+      "file": "colonial_new_zealand_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 colonial NZ centres from Auckland (82,1k) to Petone (5,9k) with European decimal commas, and Panel B expands log y-headroom above ~250k so the full red power-fit line (α = 1,27, R² = 0,94) stays strictly inside the top spine."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

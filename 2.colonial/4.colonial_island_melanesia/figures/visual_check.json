@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "colonial_island_melanesia_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks colonial Island Melanesia population from 1850 to 1970 (~820k total) with clean headroom to 1M and upper-left legend, while Panel B ranks four 1970 densities from Fiji (12,3) down to New Hebrides (2,82)."
+    },
+    {
+      "file": "colonial_island_melanesia_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp vector polygons for the four colonial Island Melanesia jurisdictions (Fiji, British Solomons, New Caledonia, New Hebrides) with zero antimeridian spikes, seven cleanly separated town labels, and an unclipped 3-column bottom legend."
+    },
+    {
+      "file": "colonial_island_melanesia_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 12 colonial urban centres from Suva (54,2k) to Canala (2,6k) with European decimal commas, and Panel B plots 73 settlements on plain human log ticks (100 to 100k) with power fit (α = 0,93, R² = 0,93) fully inside the box."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}

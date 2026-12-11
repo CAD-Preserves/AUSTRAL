@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only AUSTRAL Figure Verifier (59b8289e-1882-44e8-b342-5e9947f0f005)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "01_austral_overview_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel overview map with smooth vector polygons across Australia, unified New Guinea, New Zealand, Melanesia, and Remote Oceania across 180° with zero antimeridian spikes, crisp city callouts, and an unclipped 3-column bottom legend."
+    },
+    {
+      "file": "02_austral_kriging_diagnostics.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A renders four smooth Matérn (ν = 3/2) empirical variogram curves with MathText R² values using European commas, and Panel B shows four stacked provenance bars (49.176 to 1.400) with plain k-ticks and a clean lower-right legend."
+    },
+    {
+      "file": "03_austral_secular_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A 2-column legend now sits cleanly in the empty upper-left quadrant with zero overlap over the New Zealand and Island Melanesia curves, and Panel B plots colonial-to-2025 growth up to ~52M with clean headroom to 60M+."
+    },
+    {
+      "file": "04_austral_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 14 Oceanian metro bars from Sydney (5,3M) to Sunshine Coast (387,5k) with clean headroom, and Panel B plots 23.964 non-suburb localities on log-log human ticks (10 to 10M) with fitted Zipf curve (α = 0,82, R² = 0,96) neatly inside the spines."
+    }
+  ],
+  "verified_at_gmt0": "2026-11-24T13:47:18Z"
+}
