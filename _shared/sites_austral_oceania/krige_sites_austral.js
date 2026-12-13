@@ -233,7 +233,14 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
      *
      * @returns {Object}
      */
-    static run () {
+    static run (arg0_options) {
+      //Convert from parameters
+      let options = (arg0_options) ? arg0_options : {};
+      let only_years = (Array.isArray(options.only_years) && options.only_years.length > 0) ?
+        options.only_years.map((y) => parseInt(y, 10)).filter(Number.isFinite) : null;
+      let only_set = only_years ? new Set(only_years) : null;
+      let skip_visuals = Boolean(options.skip_visuals || only_years);
+
       let t0 = Date.now();
       let domain = ViscountMaternKriging.A_loadDomainConfigAndSites(this.CONFIG_REL, { project_root: this.PROJECT_ROOT });
       let obs = ViscountMaternKriging.B_computeEmpiricalBayesIntensities(domain);
@@ -277,7 +284,10 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
       }
       hollinger_cache.clear();
 
-      let raster_meta = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, { is_polynesia: false });
+      let raster_meta = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, {
+        is_polynesia: false,
+        ...(only_years ? { only_years: only_years } : {})
+      });
 
       if (surface.hab_cache && typeof surface.hab_cache.clear === "function") surface.hab_cache.clear();
       //Enforce pre-settlement arrival chronology and Hollinger water masking without Tobler/subadmin blurring
@@ -296,6 +306,7 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
 
             if (!m_yr) continue;
             let yr = parseInt(m_yr[1], 10);
+            if (only_set && !only_set.has(yr)) continue;
             let pop_path = path.join(pop_dir, pop_files[f]);
             let png = PNG.sync.read(fs.readFileSync(pop_path));
             let dv = new DataView(png.data.buffer, png.data.byteOffset, png.data.byteLength);
@@ -358,7 +369,7 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
       //Refresh Pacific-centred diagnostic overview sheets & AUSTRAL-masked Velkscala verification sheet
       let vis_script = path.join(this.PROJECT_ROOT, "histmap/1.data_raw/population_regional/AUSTRAL/_shared/scripts/render_austral_diagnostics_visual.py");
 
-      if (fs.existsSync(vis_script)) {
+      if (!skip_visuals && fs.existsSync(vis_script)) {
         try {
           child_process.execFileSync("python", [vis_script], { stdio: "inherit" });
         } catch (e) {
@@ -379,7 +390,15 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
 }
 
 if (require.main === module) {
-  let res = global.AustralKrigingRunner.run();
+  let cli_years_arg = process.argv.find(function (arg0_a) { return arg0_a.startsWith("--years="); });
+  let cli_only_years = cli_years_arg ?
+    cli_years_arg.slice(8).split(",").map(function (arg0_x) { return parseInt(arg0_x.trim(), 10); }).filter(Number.isFinite) :
+    null;
+  let cli_skip_visuals = process.argv.includes("--skip-visuals");
+  let res = global.AustralKrigingRunner.run({
+    only_years: cli_only_years,
+    skip_visuals: cli_skip_visuals
+  });
 
   console.log(JSON.stringify({
     elapsed_seconds: res.elapsed_seconds,
