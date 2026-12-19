@@ -3,148 +3,148 @@
   "adm2_coverage_ratio": 0.8604,
   "domestic_catchments": 1554,
   "domestic_site_count_unique_sum": 69018,
-  "generated_at_gmt0": "2026-12-13T06:55:38.578Z",
+  "generated_at_gmt0": "2026-12-19T01:10:01.005Z",
   "kriged_raster_stats": {
     "01_pleistocene_early_holocene_sahul": {
-      "active_cells": 73297,
+      "active_cells": 73298,
       "filename": "01_pleistocene_early_holocene_sahul.png",
-      "max_value": 0.054896,
-      "mean_value": 0.011477,
-      "p50_value": 0.010446,
-      "p90_value": 0.017986,
-      "p99_value": 0.031849,
+      "max_value": 0.054743,
+      "mean_value": 0.011542,
+      "p50_value": 0.010441,
+      "p90_value": 0.018307,
+      "p99_value": 0.032361,
       "valid_mask_cells": 147420
     },
     "02_mid_holocene_intensification_kuk": {
       "active_cells": 75820,
       "filename": "02_mid_holocene_intensification_kuk.png",
-      "max_value": 1.627308,
-      "mean_value": 0.022011,
-      "p50_value": 0.017378,
-      "p90_value": 0.036686,
-      "p99_value": 0.093226,
+      "max_value": 13.554078,
+      "mean_value": 0.022345,
+      "p50_value": 0.017333,
+      "p90_value": 0.037402,
+      "p99_value": 0.0941,
       "valid_mask_cells": 147420
     },
     "03_lapita_austronesian_dispersal": {
-      "active_cells": 75497,
+      "active_cells": 75498,
       "filename": "03_lapita_austronesian_dispersal.png",
-      "max_value": 3.432593,
-      "mean_value": 0.028848,
-      "p50_value": 0.017877,
-      "p90_value": 0.055464,
-      "p99_value": 0.191852,
+      "max_value": 21.46998,
+      "mean_value": 0.029353,
+      "p50_value": 0.017817,
+      "p90_value": 0.056618,
+      "p99_value": 0.192012,
       "valid_mask_cells": 147420
     },
     "04_post_lapita_melanesian_west_polynesia": {
-      "active_cells": 77934,
+      "active_cells": 77935,
       "filename": "04_post_lapita_melanesian_west_polynesia.png",
-      "max_value": 4.623534,
-      "mean_value": 0.031376,
-      "p50_value": 0.016628,
-      "p90_value": 0.060555,
-      "p99_value": 0.254614,
+      "max_value": 26.128374,
+      "mean_value": 0.032047,
+      "p50_value": 0.016617,
+      "p90_value": 0.06196,
+      "p99_value": 0.255496,
       "valid_mask_cells": 147420
     },
     "05_central_east_polynesia_expansion": {
       "active_cells": 78873,
       "filename": "05_central_east_polynesia_expansion.png",
-      "max_value": 6.032103,
-      "mean_value": 0.031709,
-      "p50_value": 0.014433,
-      "p90_value": 0.059289,
-      "p99_value": 0.313667,
+      "max_value": 28.180321,
+      "mean_value": 0.032416,
+      "p50_value": 0.014399,
+      "p90_value": 0.060353,
+      "p99_value": 0.316736,
       "valid_mask_cells": 147420
     },
     "06_aotearoa_settlement_classic_chiefdoms": {
-      "active_cells": 83266,
+      "active_cells": 83265,
       "filename": "06_aotearoa_settlement_classic_chiefdoms.png",
-      "max_value": 6.528449,
-      "mean_value": 0.028637,
-      "p50_value": 0.011893,
-      "p90_value": 0.052599,
-      "p99_value": 0.302019,
+      "max_value": 27.599976,
+      "mean_value": 0.029374,
+      "p50_value": 0.011872,
+      "p90_value": 0.053675,
+      "p99_value": 0.303866,
       "valid_mask_cells": 147420
     },
     "07_classic_maori_pa_pacific_polities": {
       "active_cells": 84230,
       "filename": "07_classic_maori_pa_pacific_polities.png",
-      "max_value": 8.042169,
-      "mean_value": 0.03258,
-      "p50_value": 0.013026,
-      "p90_value": 0.063822,
-      "p99_value": 0.344461,
+      "max_value": 29.213057,
+      "mean_value": 0.033496,
+      "p50_value": 0.013053,
+      "p90_value": 0.064809,
+      "p99_value": 0.346447,
       "valid_mask_cells": 147420
     },
     "08_contact_and_early_colonial_transition": {
-      "active_cells": 84773,
+      "active_cells": 84771,
       "filename": "08_contact_and_early_colonial_transition.png",
-      "max_value": 14.069138,
-      "mean_value": 0.064994,
-      "p50_value": 0.017811,
-      "p90_value": 0.132185,
-      "p99_value": 0.754041,
+      "max_value": 41.606567,
+      "mean_value": 0.069702,
+      "p50_value": 0.017485,
+      "p90_value": 0.137977,
+      "p99_value": 0.837379,
       "valid_mask_cells": 147420
     }
   },
   "median_voronoi_radius_km": 33.1,
   "p90_voronoi_radius_km": 53.94,
-  "raw_tau1_dimensionless": 1.626,
+  "raw_tau1_dimensionless": 1.6561,
   "residual_kriging_wls_betas": {
     "01_pleistocene_early_holocene_sahul": {
-      "beta_0_hab": 0.2519,
-      "beta_1_nat": 0.042,
-      "beta_2_eco": 0.0568,
-      "beta_3_fluvial": 0.1135,
-      "beta_4_coastal": 0.1075
+      "beta_0_hab": 0.2509,
+      "beta_1_nat": 0.0411,
+      "beta_2_eco": 0.0561,
+      "beta_3_fluvial": 0.1132,
+      "beta_4_coastal": 0.1074
     },
     "02_mid_holocene_intensification_kuk": {
-      "beta_0_hab": 0.2315,
+      "beta_0_hab": 0.2306,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0372,
-      "beta_3_fluvial": 0.1117,
-      "beta_4_coastal": 0.103
+      "beta_2_eco": 0.0367,
+      "beta_3_fluvial": 0.1115,
+      "beta_4_coastal": 0.1029
     },
     "03_lapita_austronesian_dispersal": {
-      "beta_0_hab": 0.1913,
+      "beta_0_hab": 0.1907,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.1058,
-      "beta_4_coastal": 0.0973
+      "beta_3_fluvial": 0.1056,
+      "beta_4_coastal": 0.0972
     },
     "04_post_lapita_melanesian_west_polynesia": {
       "beta_0_hab": 0.1632,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.1022,
+      "beta_3_fluvial": 0.1021,
       "beta_4_coastal": 0.0924
     },
     "05_central_east_polynesia_expansion": {
-      "beta_0_hab": 0.1323,
+      "beta_0_hab": 0.1322,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0976,
+      "beta_3_fluvial": 0.0975,
       "beta_4_coastal": 0.0882
     },
     "06_aotearoa_settlement_classic_chiefdoms": {
       "beta_0_hab": 0.1141,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0951,
+      "beta_3_fluvial": 0.095,
       "beta_4_coastal": 0.0854
     },
     "07_classic_maori_pa_pacific_polities": {
       "beta_0_hab": 0.0924,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0889,
+      "beta_3_fluvial": 0.0888,
       "beta_4_coastal": 0.0809
     },
     "08_contact_and_early_colonial_transition": {
-      "beta_0_hab": 0.0925,
+      "beta_0_hab": 0.0914,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0944,
-      "beta_4_coastal": 0.0701
+      "beta_3_fluvial": 0.0936,
+      "beta_4_coastal": 0.0697
     }
   },
   "tau1_dimensionless": 1.35,
@@ -157,17 +157,17 @@
       "c0_nugget": 0.000003,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 56.95,
+      "effective_short_range_km": 57.62,
       "empirical_gammas": [
         0.000003,
         0.000007,
         0.000032,
         0.000039,
-        0.000045,
-        0.000057,
-        0.000065,
-        0.000065,
-        0.000066
+        0.000046,
+        0.000058,
+        0.000067,
+        0.000068,
+        0.000068
       ],
       "empirical_u_lags": [
         0.6021,
@@ -183,13 +183,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.7207,
+      "raw_tau1_dimensionless": 1.7407,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2519,
-        "beta_1_nat": 0.042,
-        "beta_2_eco": 0.0568,
-        "beta_3_fluvial": 0.1135,
-        "beta_4_coastal": 0.1075
+        "beta_0_hab": 0.2509,
+        "beta_1_nat": 0.0411,
+        "beta_2_eco": 0.0561,
+        "beta_3_fluvial": 0.1132,
+        "beta_4_coastal": 0.1074
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -199,17 +199,17 @@
       "c0_nugget": 0.000006,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 56.02,
+      "effective_short_range_km": 57,
       "empirical_gammas": [
         0.000012,
         0.000016,
         0.000057,
-        0.000071,
-        0.000077,
-        0.000099,
-        0.00011,
+        0.00007,
+        0.00008,
+        0.000102,
         0.000114,
-        0.000114
+        0.00012,
+        0.00012
       ],
       "empirical_u_lags": [
         0.6021,
@@ -225,33 +225,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6923,
+      "raw_tau1_dimensionless": 1.7221,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2315,
+        "beta_0_hab": 0.2306,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0372,
-        "beta_3_fluvial": 0.1117,
-        "beta_4_coastal": 0.103
+        "beta_2_eco": 0.0367,
+        "beta_3_fluvial": 0.1115,
+        "beta_4_coastal": 0.1029
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "03_lapita_austronesian_dispersal": {
-      "c0_nugget": 0.000008,
+      "c0_nugget": 0.000009,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 54.65,
+      "effective_short_range_km": 55.97,
       "empirical_gammas": [
         0.00002,
         0.000029,
         0.00007,
-        0.000092,
-        0.000098,
-        0.000113,
-        0.000133,
-        0.000146,
-        0.000155
+        0.000093,
+        0.000102,
+        0.000118,
+        0.00014,
+        0.000154,
+        0.000165
       ],
       "empirical_u_lags": [
         0.6021,
@@ -267,33 +267,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.651,
+      "raw_tau1_dimensionless": 1.6909,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.1913,
+        "beta_0_hab": 0.1907,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.1058,
-        "beta_4_coastal": 0.0973
+        "beta_3_fluvial": 0.1056,
+        "beta_4_coastal": 0.0972
       },
-      "residual_r2": 0.9991,
+      "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "04_post_lapita_melanesian_west_polynesia": {
-      "c0_nugget": 0.000009,
+      "c0_nugget": 0.00001,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 52.83,
+      "effective_short_range_km": 53.85,
       "empirical_gammas": [
-        0.000024,
-        0.000039,
+        0.000023,
+        0.00004,
         0.000081,
-        0.000092,
-        0.000105,
-        0.000127,
-        0.000149,
-        0.000165,
-        0.000174
+        0.000093,
+        0.000109,
+        0.000132,
+        0.000156,
+        0.000173,
+        0.000184
       ],
       "empirical_u_lags": [
         0.6021,
@@ -308,13 +308,13 @@
       ],
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
-      "raw_nugget_to_sill_ratio": 0.0062,
-      "raw_tau1_dimensionless": 1.5962,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.627,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.1632,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.1022,
+        "beta_3_fluvial": 0.1021,
         "beta_4_coastal": 0.0924
       },
       "residual_r2": 0.9991,
@@ -325,17 +325,17 @@
       "c0_nugget": 0.000009,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 52.26,
+      "effective_short_range_km": 53.41,
       "empirical_gammas": [
         0.000027,
         0.000039,
         0.000084,
-        0.000093,
-        0.000108,
-        0.000127,
-        0.000144,
-        0.000159,
-        0.00017
+        0.000094,
+        0.000111,
+        0.000131,
+        0.00015,
+        0.000166,
+        0.000177
       ],
       "empirical_u_lags": [
         0.6021,
@@ -350,13 +350,13 @@
       ],
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
-      "raw_nugget_to_sill_ratio": 0.0273,
-      "raw_tau1_dimensionless": 1.5788,
+      "raw_nugget_to_sill_ratio": 0.026,
+      "raw_tau1_dimensionless": 1.6137,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.1323,
+        "beta_0_hab": 0.1322,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0976,
+        "beta_3_fluvial": 0.0975,
         "beta_4_coastal": 0.0882
       },
       "residual_r2": 0.999,
@@ -364,20 +364,20 @@
       "tau2_dimensionless": 2.9025
     },
     "06_aotearoa_settlement_classic_chiefdoms": {
-      "c0_nugget": 0.000021,
+      "c0_nugget": 0.00002,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 51.76,
+      "effective_short_range_km": 53.07,
       "empirical_gammas": [
         0.000035,
-        0.000041,
-        0.000091,
-        0.000093,
-        0.000109,
-        0.000126,
-        0.000146,
-        0.000158,
-        0.00016
+        0.000042,
+        0.000092,
+        0.000097,
+        0.000115,
+        0.000133,
+        0.000155,
+        0.000168,
+        0.000172
       ],
       "empirical_u_lags": [
         0.6021,
@@ -390,36 +390,36 @@
         9.358,
         12.7075
       ],
-      "eta_nugget_ratio": 0.0922,
-      "nugget_to_sill_ratio": 0.0844,
-      "raw_nugget_to_sill_ratio": 0.0844,
-      "raw_tau1_dimensionless": 1.5637,
+      "eta_nugget_ratio": 0.0859,
+      "nugget_to_sill_ratio": 0.0791,
+      "raw_nugget_to_sill_ratio": 0.0791,
+      "raw_tau1_dimensionless": 1.6032,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.1141,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0951,
+        "beta_3_fluvial": 0.095,
         "beta_4_coastal": 0.0854
       },
-      "residual_r2": 0.9951,
+      "residual_r2": 0.9957,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "07_classic_maori_pa_pacific_polities": {
-      "c0_nugget": 0.000038,
+      "c0_nugget": 0.000037,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 53.96,
+      "effective_short_range_km": 54.72,
       "empirical_gammas": [
         0.000042,
         0.000053,
-        0.000093,
-        0.000096,
-        0.000116,
-        0.000137,
-        0.000164,
-        0.00018,
-        0.000183
+        0.000095,
+        0.000097,
+        0.00012,
+        0.000142,
+        0.00017,
+        0.000187,
+        0.000192
       ],
       "empirical_u_lags": [
         0.6021,
@@ -432,36 +432,36 @@
         9.358,
         12.7075
       ],
-      "eta_nugget_ratio": 0.1665,
-      "nugget_to_sill_ratio": 0.1427,
-      "raw_nugget_to_sill_ratio": 0.1427,
-      "raw_tau1_dimensionless": 1.6303,
+      "eta_nugget_ratio": 0.1553,
+      "nugget_to_sill_ratio": 0.1344,
+      "raw_nugget_to_sill_ratio": 0.1344,
+      "raw_tau1_dimensionless": 1.6532,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.0924,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0889,
+        "beta_3_fluvial": 0.0888,
         "beta_4_coastal": 0.0809
       },
-      "residual_r2": 0.9859,
+      "residual_r2": 0.9876,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "08_contact_and_early_colonial_transition": {
-      "c0_nugget": 0.00002,
+      "c0_nugget": 0.000021,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 59.2,
+      "effective_short_range_km": 59.26,
       "empirical_gammas": [
         0.00004,
         0.000118,
-        0.000164,
-        0.00027,
-        0.000269,
-        0.000316,
-        0.000362,
-        0.00039,
-        0.000393
+        0.000168,
+        0.000266,
+        0.000275,
+        0.000321,
+        0.000373,
+        0.000404,
+        0.000411
       ],
       "empirical_u_lags": [
         0.6021,
@@ -477,13 +477,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.7886,
+      "raw_tau1_dimensionless": 1.7904,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0925,
+        "beta_0_hab": 0.0914,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0944,
-        "beta_4_coastal": 0.0701
+        "beta_3_fluvial": 0.0936,
+        "beta_4_coastal": 0.0697
       },
       "residual_r2": 0.999,
       "tau1_dimensionless": 1.35,
@@ -491,7 +491,7 @@
     }
   },
   "wls_covariates_active": true,
-  "beta_0_hab": 0.1587,
+  "beta_0_hab": 0.1582,
   "jurisdiction_arch_coverage": {
     "australia": {
       "total_sites": 49176,
@@ -592,24 +592,24 @@
       ]
     }
   },
-  "log_corr_hyde": 0.8349,
+  "log_corr_hyde": 0.8367,
   "per_period": {
     "01_pleistocene_early_holocene_sahul": {
       "period": "01_pleistocene_early_holocene_sahul",
       "c0_nugget": 0.000003,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 56.95,
+      "effective_short_range_km": 57.62,
       "empirical_gammas": [
         0.000003,
         0.000007,
         0.000032,
         0.000039,
-        0.000045,
-        0.000057,
-        0.000065,
-        0.000065,
-        0.000066
+        0.000046,
+        0.000058,
+        0.000067,
+        0.000068,
+        0.000068
       ],
       "empirical_u_lags": [
         0.6021,
@@ -625,13 +625,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.7207,
+      "raw_tau1_dimensionless": 1.7407,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2519,
-        "beta_1_nat": 0.042,
-        "beta_2_eco": 0.0568,
-        "beta_3_fluvial": 0.1135,
-        "beta_4_coastal": 0.1075
+        "beta_0_hab": 0.2509,
+        "beta_1_nat": 0.0411,
+        "beta_2_eco": 0.0561,
+        "beta_3_fluvial": 0.1132,
+        "beta_4_coastal": 0.1074
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -642,17 +642,17 @@
       "c0_nugget": 0.000006,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 56.02,
+      "effective_short_range_km": 57,
       "empirical_gammas": [
         0.000012,
         0.000016,
         0.000057,
-        0.000071,
-        0.000077,
-        0.000099,
-        0.00011,
+        0.00007,
+        0.00008,
+        0.000102,
         0.000114,
-        0.000114
+        0.00012,
+        0.00012
       ],
       "empirical_u_lags": [
         0.6021,
@@ -668,13 +668,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6923,
+      "raw_tau1_dimensionless": 1.7221,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2315,
+        "beta_0_hab": 0.2306,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0372,
-        "beta_3_fluvial": 0.1117,
-        "beta_4_coastal": 0.103
+        "beta_2_eco": 0.0367,
+        "beta_3_fluvial": 0.1115,
+        "beta_4_coastal": 0.1029
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -682,20 +682,20 @@
     },
     "03_lapita_austronesian_dispersal": {
       "period": "03_lapita_austronesian_dispersal",
-      "c0_nugget": 0.000008,
+      "c0_nugget": 0.000009,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 54.65,
+      "effective_short_range_km": 55.97,
       "empirical_gammas": [
         0.00002,
         0.000029,
         0.00007,
-        0.000092,
-        0.000098,
-        0.000113,
-        0.000133,
-        0.000146,
-        0.000155
+        0.000093,
+        0.000102,
+        0.000118,
+        0.00014,
+        0.000154,
+        0.000165
       ],
       "empirical_u_lags": [
         0.6021,
@@ -711,34 +711,34 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.651,
+      "raw_tau1_dimensionless": 1.6909,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.1913,
+        "beta_0_hab": 0.1907,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.1058,
-        "beta_4_coastal": 0.0973
+        "beta_3_fluvial": 0.1056,
+        "beta_4_coastal": 0.0972
       },
-      "residual_r2": 0.9991,
+      "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "04_post_lapita_melanesian_west_polynesia": {
       "period": "04_post_lapita_melanesian_west_polynesia",
-      "c0_nugget": 0.000009,
+      "c0_nugget": 0.00001,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 52.83,
+      "effective_short_range_km": 53.85,
       "empirical_gammas": [
-        0.000024,
-        0.000039,
+        0.000023,
+        0.00004,
         0.000081,
-        0.000092,
-        0.000105,
-        0.000127,
-        0.000149,
-        0.000165,
-        0.000174
+        0.000093,
+        0.000109,
+        0.000132,
+        0.000156,
+        0.000173,
+        0.000184
       ],
       "empirical_u_lags": [
         0.6021,
@@ -753,13 +753,13 @@
       ],
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
-      "raw_nugget_to_sill_ratio": 0.0062,
-      "raw_tau1_dimensionless": 1.5962,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.627,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.1632,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.1022,
+        "beta_3_fluvial": 0.1021,
         "beta_4_coastal": 0.0924
       },
       "residual_r2": 0.9991,
@@ -771,17 +771,17 @@
       "c0_nugget": 0.000009,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 52.26,
+      "effective_short_range_km": 53.41,
       "empirical_gammas": [
         0.000027,
         0.000039,
         0.000084,
-        0.000093,
-        0.000108,
-        0.000127,
-        0.000144,
-        0.000159,
-        0.00017
+        0.000094,
+        0.000111,
+        0.000131,
+        0.00015,
+        0.000166,
+        0.000177
       ],
       "empirical_u_lags": [
         0.6021,
@@ -796,13 +796,13 @@
       ],
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
-      "raw_nugget_to_sill_ratio": 0.0273,
-      "raw_tau1_dimensionless": 1.5788,
+      "raw_nugget_to_sill_ratio": 0.026,
+      "raw_tau1_dimensionless": 1.6137,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.1323,
+        "beta_0_hab": 0.1322,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0976,
+        "beta_3_fluvial": 0.0975,
         "beta_4_coastal": 0.0882
       },
       "residual_r2": 0.999,
@@ -811,20 +811,20 @@
     },
     "06_aotearoa_settlement_classic_chiefdoms": {
       "period": "06_aotearoa_settlement_classic_chiefdoms",
-      "c0_nugget": 0.000021,
+      "c0_nugget": 0.00002,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 51.76,
+      "effective_short_range_km": 53.07,
       "empirical_gammas": [
         0.000035,
-        0.000041,
-        0.000091,
-        0.000093,
-        0.000109,
-        0.000126,
-        0.000146,
-        0.000158,
-        0.00016
+        0.000042,
+        0.000092,
+        0.000097,
+        0.000115,
+        0.000133,
+        0.000155,
+        0.000168,
+        0.000172
       ],
       "empirical_u_lags": [
         0.6021,
@@ -837,37 +837,37 @@
         9.358,
         12.7075
       ],
-      "eta_nugget_ratio": 0.0922,
-      "nugget_to_sill_ratio": 0.0844,
-      "raw_nugget_to_sill_ratio": 0.0844,
-      "raw_tau1_dimensionless": 1.5637,
+      "eta_nugget_ratio": 0.0859,
+      "nugget_to_sill_ratio": 0.0791,
+      "raw_nugget_to_sill_ratio": 0.0791,
+      "raw_tau1_dimensionless": 1.6032,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.1141,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0951,
+        "beta_3_fluvial": 0.095,
         "beta_4_coastal": 0.0854
       },
-      "residual_r2": 0.9951,
+      "residual_r2": 0.9957,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "07_classic_maori_pa_pacific_polities": {
       "period": "07_classic_maori_pa_pacific_polities",
-      "c0_nugget": 0.000038,
+      "c0_nugget": 0.000037,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 53.96,
+      "effective_short_range_km": 54.72,
       "empirical_gammas": [
         0.000042,
         0.000053,
-        0.000093,
-        0.000096,
-        0.000116,
-        0.000137,
-        0.000164,
-        0.00018,
-        0.000183
+        0.000095,
+        0.000097,
+        0.00012,
+        0.000142,
+        0.00017,
+        0.000187,
+        0.000192
       ],
       "empirical_u_lags": [
         0.6021,
@@ -880,37 +880,37 @@
         9.358,
         12.7075
       ],
-      "eta_nugget_ratio": 0.1665,
-      "nugget_to_sill_ratio": 0.1427,
-      "raw_nugget_to_sill_ratio": 0.1427,
-      "raw_tau1_dimensionless": 1.6303,
+      "eta_nugget_ratio": 0.1553,
+      "nugget_to_sill_ratio": 0.1344,
+      "raw_nugget_to_sill_ratio": 0.1344,
+      "raw_tau1_dimensionless": 1.6532,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.0924,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0889,
+        "beta_3_fluvial": 0.0888,
         "beta_4_coastal": 0.0809
       },
-      "residual_r2": 0.9859,
+      "residual_r2": 0.9876,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "08_contact_and_early_colonial_transition": {
       "period": "08_contact_and_early_colonial_transition",
-      "c0_nugget": 0.00002,
+      "c0_nugget": 0.000021,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 59.2,
+      "effective_short_range_km": 59.26,
       "empirical_gammas": [
         0.00004,
         0.000118,
-        0.000164,
-        0.00027,
-        0.000269,
-        0.000316,
-        0.000362,
-        0.00039,
-        0.000393
+        0.000168,
+        0.000266,
+        0.000275,
+        0.000321,
+        0.000373,
+        0.000404,
+        0.000411
       ],
       "empirical_u_lags": [
         0.6021,
@@ -926,13 +926,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.7886,
+      "raw_tau1_dimensionless": 1.7904,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0925,
+        "beta_0_hab": 0.0914,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0944,
-        "beta_4_coastal": 0.0701
+        "beta_3_fluvial": 0.0936,
+        "beta_4_coastal": 0.0697
       },
       "residual_r2": 0.999,
       "tau1_dimensionless": 1.35,
@@ -1100,6 +1100,6 @@
     "deferred_to_stage_a": true,
     "scaling_mode": "discrete_scanline"
   },
-  "urban_backproj_p95_ratio": 1.4893,
-  "urban_core_med_ratio": 0.9205
+  "urban_backproj_p95_ratio": 0,
+  "urban_core_med_ratio": 0
 }

@@ -18,20 +18,20 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-10000": 1249,
-      "-5000": 2553,
-      "-3802": 162,
-      "-3000": 2112,
-      "-2000": 2501,
-      "-1000": 1682,
-      "0": 2137,
-      "500": 1302,
-      "1000": 1497,
-      "1300": 949,
-      "1500": 1205,
-      "1700": 779,
-      "1780": 2425,
-      "1840": 1302
+      "0": 47,
+      "500": 56,
+      "1000": 63,
+      "1300": 68,
+      "1500": 73,
+      "1700": 77,
+      "1780": 73,
+      "1840": 77,
+      "-10000": 23,
+      "-5000": 22,
+      "-3802": 21,
+      "-3000": 20,
+      "-2000": 28,
+      "-1000": 36
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -59,18 +59,18 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-9375": 1007,
-      "-5000": 1316,
-      "-3000": 1866,
-      "-2000": 853,
-      "-1000": 1791,
-      "0": 1783,
-      "500": 1178,
-      "1000": 2167,
-      "1300": 2450,
-      "1500": 2397,
-      "1700": 1699,
-      "1840": 1308
+      "0": 179,
+      "500": 197,
+      "1000": 239,
+      "1300": 265,
+      "1500": 273,
+      "1700": 282,
+      "1840": 275,
+      "-9375": 23,
+      "-5000": 44,
+      "-3000": 72,
+      "-2000": 100,
+      "-1000": 134
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Felgate Thesis",
@@ -96,17 +96,17 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-4453": 2124,
-      "-3000": 1804,
-      "-2000": 1739,
-      "-1000": 1396,
-      "0": 2065,
-      "500": 1735,
-      "1000": 1615,
-      "1300": 2461,
-      "1500": 1914,
-      "1700": 1955,
-      "1840": 2978
+      "0": 130,
+      "500": 151,
+      "1000": 173,
+      "1300": 194,
+      "1500": 203,
+      "1700": 207,
+      "1840": 225,
+      "-4453": 38,
+      "-3000": 55,
+      "-2000": 74,
+      "-1000": 100
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Roe, D. (1993). Prehistory without pots: Prehistoric settlement and economy of north-west Guadalcanal, Solomon Islands (Doctoral thesis, The Australian National University). ANU Open Research Repository."
@@ -131,21 +131,21 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-4382": 36,
-      "-3000": 48,
-      "-2811": 29,
-      "-2683": 26,
-      "-2000": 84,
-      "-1000": 60,
-      "0": 55,
-      "500": 25,
-      "603": 56,
-      "1000": 34,
-      "1300": 29,
-      "1500": 49,
-      "1700": 27,
-      "1780": 32,
-      "1840": 29
+      "0": 135,
+      "500": 155,
+      "603": 170,
+      "1000": 183,
+      "1300": 195,
+      "1500": 220,
+      "1700": 214,
+      "1780": 208,
+      "1840": 217,
+      "-4382": 37,
+      "-3000": 59,
+      "-2811": 64,
+      "-2683": 66,
+      "-2000": 80,
+      "-1000": 110
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -172,14 +172,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 3013,
-      "0": 3349,
-      "500": 1947,
-      "1000": 2798,
-      "1300": 1580,
-      "1500": 2081,
-      "1700": 2590,
-      "1840": 1262
+      "0": 160,
+      "500": 185,
+      "1000": 219,
+      "1300": 242,
+      "1500": 267,
+      "1700": 270,
+      "1840": 271,
+      "-1000": 122
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P. D. and Petchey, F. (2013) Bayesian re-evaluation of Lapita settlement in Fiji: radiocarbon analysis of the Lapita occupation at Bourewa and nearby sites on the Rove Peninsula, Viti Levu Island, Journal of Pacifi",
@@ -211,15 +211,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1373": 1085,
-      "-1000": 1733,
-      "0": 1483,
-      "500": 1523,
-      "1000": 1300,
-      "1300": 2978,
-      "1500": 3033,
-      "1700": 3035,
-      "1840": 2582
+      "0": 115,
+      "500": 132,
+      "1000": 158,
+      "1300": 170,
+      "1500": 188,
+      "1700": 182,
+      "1840": 196,
+      "-1373": 79,
+      "-1000": 89
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Blake, N. and Gibbs, M. (2013) ?Late Prehistoric Burial Structures, and a burial possibly associated with 16th century Spanish contact at Pamua, Makira, Southeast Solomon Islands?, Journal of Pacific Archaeology, 4(2), p"
@@ -238,15 +238,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1704,
-      "-1000": 1089,
-      "0": 2833,
-      "500": 2264,
-      "1000": 2942,
-      "1300": 1976,
-      "1500": 2697,
-      "1700": 2477,
-      "1840": 1497
+      "0": 117,
+      "500": 141,
+      "1000": 164,
+      "1300": 183,
+      "1500": 188,
+      "1700": 198,
+      "1840": 201,
+      "-1200": 82,
+      "-1000": 89
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -265,15 +265,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1935,
-      "-1000": 1925,
-      "0": 1893,
-      "500": 2423,
-      "1000": 1622,
-      "1300": 2290,
-      "1500": 2691,
-      "1700": 2845,
-      "1840": 1394
+      "0": 89,
+      "500": 104,
+      "1000": 125,
+      "1300": 132,
+      "1500": 145,
+      "1700": 153,
+      "1840": 151,
+      "-1200": 69,
+      "-1000": 71
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Thomas, T. 2014. Shrines in the landscape of New Georgia. In Monuments and People in the Pacific, edited by Helene Martinsson-Wallin and Timothy Thomas, 47?76. Studies in Global Archaeology 20. Uppsala: Department of Arc",
@@ -294,15 +294,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 996,
-      "-1000": 1975,
-      "0": 2628,
-      "500": 2834,
-      "1000": 2227,
-      "1300": 2812,
-      "1500": 1578,
-      "1700": 2249,
-      "1840": 1430
+      "0": 117,
+      "500": 144,
+      "1000": 166,
+      "1300": 176,
+      "1500": 181,
+      "1700": 200,
+      "1840": 188,
+      "-1200": 89,
+      "-1000": 90
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -323,15 +323,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 973,
-      "-1000": 1312,
-      "0": 1439,
-      "500": 2783,
-      "1000": 1783,
-      "1300": 1696,
-      "1500": 1293,
-      "1700": 2277,
-      "1840": 2366
+      "0": 152,
+      "500": 182,
+      "1000": 211,
+      "1300": 226,
+      "1500": 229,
+      "1700": 244,
+      "1840": 252,
+      "-1200": 106,
+      "-1000": 115
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -356,14 +356,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1486,
-      "0": 1462,
-      "500": 2779,
-      "1000": 1342,
-      "1300": 1351,
-      "1500": 2752,
-      "1700": 1349,
-      "1840": 1739
+      "0": 104,
+      "500": 126,
+      "1000": 151,
+      "1300": 164,
+      "1500": 165,
+      "1700": 178,
+      "1840": 174,
+      "-1000": 81
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sand, Christophe & Stéphanie, Domergue & Lagarde, Louis & Bole, Jacques & Ouetcho, André-John & Baret, David. (2020). A new assessment of site WKO013A of Xapeta'a (Lapita), New Caledonia.",
@@ -390,15 +390,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1131,
-      "-1000": 1719,
-      "0": 2271,
-      "500": 2726,
-      "1000": 2741,
-      "1300": 1455,
-      "1500": 2165,
-      "1700": 1575,
-      "1840": 1553
+      "0": 185,
+      "500": 227,
+      "1000": 282,
+      "1300": 295,
+      "1500": 305,
+      "1700": 333,
+      "1840": 323,
+      "-1200": 134,
+      "-1000": 146
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -419,15 +419,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1036,
-      "-1000": 1102,
-      "0": 1227,
-      "500": 2366,
-      "1000": 2123,
-      "1300": 2655,
-      "1500": 2042,
-      "1700": 2351,
-      "1840": 2450
+      "0": 101,
+      "500": 126,
+      "1000": 145,
+      "1300": 157,
+      "1500": 159,
+      "1700": 163,
+      "1840": 170,
+      "-1200": 74,
+      "-1000": 77
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Radclyffe, C.J.T. (2020). Prehistoric settlement and networks of interaction in the Western Solomon Islands: A survey of Manning Strait (Doctoral thesis, University of Otago). OUR Archive.",
@@ -447,14 +447,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2399,
-      "0": 2557,
-      "500": 2621,
-      "1000": 1625,
-      "1300": 2498,
-      "1500": 1136,
-      "1700": 2147,
-      "1840": 1370
+      "0": 165,
+      "500": 202,
+      "1000": 239,
+      "1300": 271,
+      "1500": 273,
+      "1700": 291,
+      "1840": 294,
+      "-1000": 138
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -473,14 +473,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2601,
-      "0": 2584,
-      "500": 1489,
-      "1000": 2393,
-      "1300": 2459,
-      "1500": 1676,
-      "1700": 1187,
-      "1840": 1893
+      "0": 31,
+      "500": 38,
+      "1000": 42,
+      "1300": 49,
+      "1500": 48,
+      "1700": 52,
+      "1840": 53,
+      "-1000": 23
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -501,15 +501,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1679,
-      "-1000": 1008,
-      "0": 1402,
-      "500": 1911,
-      "1000": 2497,
-      "1300": 1796,
-      "1500": 1959,
-      "1700": 2571,
-      "1840": 2134
+      "0": 109,
+      "500": 137,
+      "1000": 151,
+      "1300": 161,
+      "1500": 177,
+      "1700": 173,
+      "1840": 190,
+      "-1200": 77,
+      "-1000": 88
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -528,14 +528,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1640,
-      "0": 2561,
-      "500": 1970,
-      "1000": 1731,
-      "1300": 1569,
-      "1500": 1589,
-      "1700": 1632,
-      "1840": 1166
+      "0": 190,
+      "500": 214,
+      "1000": 267,
+      "1300": 274,
+      "1500": 307,
+      "1700": 299,
+      "1840": 315,
+      "-1000": 147
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -554,14 +554,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2557,
-      "0": 1862,
-      "500": 1205,
-      "1000": 2206,
-      "1300": 2057,
-      "1500": 2330,
-      "1700": 1801,
-      "1840": 1561
+      "0": 144,
+      "500": 172,
+      "1000": 194,
+      "1300": 224,
+      "1500": 240,
+      "1700": 227,
+      "1840": 246,
+      "-1000": 107
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -580,15 +580,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 2514,
-      "-1000": 1337,
-      "0": 1824,
-      "500": 1144,
-      "1000": 1538,
-      "1300": 952,
-      "1500": 1639,
-      "1700": 1134,
-      "1840": 1436
+      "0": 132,
+      "500": 152,
+      "1000": 183,
+      "1300": 194,
+      "1500": 218,
+      "1700": 207,
+      "1840": 216,
+      "-1200": 98,
+      "-1000": 102
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -609,16 +609,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1832,
-      "-1000": 1315,
-      "0": 2466,
-      "500": 1663,
-      "1000": 2185,
-      "1300": 2283,
-      "1500": 2228,
-      "1600": 1280,
-      "1700": 2466,
-      "1840": 1602
+      "0": 143,
+      "500": 164,
+      "1000": 201,
+      "1300": 214,
+      "1500": 230,
+      "1600": 229,
+      "1700": 243,
+      "1840": 231,
+      "-1200": 101,
+      "-1000": 113
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sheppard, P.J. and R. Walter, 2009. Inter-tidal Late Lapita Sites and Geotectonics in the Western Solomon Islands. In P. J. Sheppard, T. Thomas & G. R. Summerhayes (Eds.), Lapita: Ancestors and descendants (New Zealand A",
@@ -643,16 +643,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 812,
-      "-1000": 1332,
-      "0": 1619,
-      "500": 2359,
-      "1000": 2298,
-      "1300": 1198,
-      "1500": 1420,
-      "1700": 1425,
-      "1800": 2350,
-      "1840": 2451
+      "0": 128,
+      "500": 145,
+      "1000": 175,
+      "1300": 195,
+      "1500": 189,
+      "1700": 208,
+      "1800": 204,
+      "1840": 198,
+      "-1200": 89,
+      "-1000": 94
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Aswani, S., & Sheppard, P. (2003). The archaeology and ethnohistory of exchange in precolonial and colonial Roviana: Gifts, commodities, and inalienable possessions. Current Anthropology, 44(S5), S51?S78.",
@@ -676,14 +676,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1704,
-      "0": 1784,
-      "500": 1612,
-      "1000": 2349,
-      "1300": 1938,
-      "1500": 2417,
-      "1700": 1653,
-      "1840": 1433
+      "0": 122,
+      "500": 158,
+      "1000": 171,
+      "1300": 196,
+      "1500": 211,
+      "1700": 211,
+      "1840": 207,
+      "-1000": 97
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -702,14 +702,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2266,
-      "0": 1659,
-      "500": 2403,
-      "1000": 1544,
-      "1300": 1768,
-      "1500": 1603,
-      "1700": 1744,
-      "1840": 1493
+      "0": 97,
+      "500": 120,
+      "1000": 144,
+      "1300": 155,
+      "1500": 167,
+      "1700": 172,
+      "1840": 170,
+      "-1000": 75
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -728,14 +728,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2360,
-      "0": 1139,
-      "500": 2280,
-      "1000": 1096,
-      "1300": 1930,
-      "1500": 1669,
-      "1700": 1967,
-      "1840": 1059
+      "0": 205,
+      "500": 240,
+      "1000": 288,
+      "1300": 308,
+      "1500": 341,
+      "1700": 321,
+      "1840": 337,
+      "-1000": 156
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -757,16 +757,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 963,
-      "0": 1328,
-      "500": 2342,
-      "1000": 1856,
-      "1300": 1023,
-      "1500": 1044,
-      "1700": 1744,
-      "1800": 2100,
-      "1840": 2358,
-      "1850": 1820
+      "0": 133,
+      "500": 166,
+      "1000": 193,
+      "1300": 215,
+      "1500": 224,
+      "1700": 221,
+      "1800": 226,
+      "1840": 239,
+      "1850": 235,
+      "-1000": 104
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -787,14 +787,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1543,
-      "0": 1625,
-      "500": 999,
-      "1000": 1528,
-      "1300": 2220,
-      "1500": 1016,
-      "1700": 1136,
-      "1840": 2278
+      "0": 167,
+      "500": 195,
+      "1000": 231,
+      "1300": 248,
+      "1500": 257,
+      "1700": 271,
+      "1840": 283,
+      "-1000": 126
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -813,14 +813,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1242,
-      "0": 2268,
-      "500": 2046,
-      "1000": 1818,
-      "1300": 2268,
-      "1500": 1355,
-      "1700": 1607,
-      "1840": 1085
+      "0": 96,
+      "500": 115,
+      "1000": 127,
+      "1300": 141,
+      "1500": 146,
+      "1700": 163,
+      "1840": 164,
+      "-1000": 74
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -839,14 +839,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1255,
-      "0": 2236,
-      "500": 2014,
-      "1000": 1147,
-      "1300": 1572,
-      "1500": 1304,
-      "1700": 1063,
-      "1840": 1537
+      "0": 96,
+      "500": 118,
+      "1000": 133,
+      "1300": 141,
+      "1500": 150,
+      "1700": 163,
+      "1840": 156,
+      "-1000": 75
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Burley, D.V. and Freeland, T. (2019), A shell disc bead maker's workshop from Kavewa Island, northern Fiji. Archaeology in Oceania, 54: 120-126.",
@@ -866,15 +866,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 179,
-      "-1000": 153,
-      "0": 2159,
-      "500": 1424,
-      "1000": 1024,
-      "1300": 2184,
-      "1500": 1681,
-      "1700": 2108,
-      "1840": 1153
+      "0": 105,
+      "500": 130,
+      "1000": 156,
+      "1300": 170,
+      "1500": 171,
+      "1700": 171,
+      "1840": 188,
+      "-1200": 82,
+      "-1000": 79
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -893,14 +893,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1034,
-      "0": 1016,
-      "500": 1821,
-      "1000": 1636,
-      "1300": 2029,
-      "1500": 2155,
-      "1700": 1137,
-      "1840": 1606
+      "0": 77,
+      "500": 101,
+      "1000": 116,
+      "1300": 120,
+      "1500": 130,
+      "1700": 127,
+      "1840": 131,
+      "-1000": 59
     },
     "sources": [
       "Chiu, S. (2011). Lapita-Scape: Research Possibilities Using the Digital Database of Lapita Pottery. People and Culture in Oceania, 27, 39-63. Academia Sinica LPOD https://lapita.ihp.sinica.edu.tw",
@@ -924,16 +924,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 2154,
-      "-1000": 1566,
-      "0": 1543,
-      "500": 1802,
-      "1000": 993,
-      "1300": 1102,
-      "1500": 928,
-      "1700": 972,
-      "1800": 2860,
-      "1840": 2036
+      "0": 97,
+      "500": 117,
+      "1000": 129,
+      "1300": 146,
+      "1500": 154,
+      "1700": 155,
+      "1800": 157,
+      "1840": 149,
+      "-1200": 69,
+      "-1000": 71
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -957,16 +957,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1880,
-      "-900": 215,
-      "0": 1967,
-      "500": 1918,
-      "1000": 1412,
-      "1200": 710,
-      "1300": 2149,
-      "1500": 2079,
-      "1700": 1449,
-      "1840": 1633
+      "0": 153,
+      "500": 183,
+      "1000": 216,
+      "1200": 222,
+      "1300": 220,
+      "1500": 234,
+      "1700": 252,
+      "1840": 238,
+      "-1000": 114,
+      "-900": 121
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -988,15 +988,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 859,
-      "-300": 1192,
-      "0": 1305,
-      "500": 1203,
-      "1000": 997,
-      "1300": 1243,
-      "1500": 1474,
-      "1700": 1860,
-      "1840": 2146
+      "0": 151,
+      "500": 195,
+      "1000": 219,
+      "1300": 239,
+      "1500": 262,
+      "1700": 273,
+      "1840": 275,
+      "-1000": 119,
+      "-300": 144
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -1023,16 +1023,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 827,
-      "-950": 215,
-      "0": 2132,
-      "500": 1043,
-      "1000": 906,
-      "1300": 1012,
-      "1500": 1035,
-      "1700": 1533,
-      "1840": 1006,
-      "1845": 1380
+      "0": 148,
+      "500": 192,
+      "1000": 225,
+      "1300": 242,
+      "1500": 249,
+      "1700": 250,
+      "1840": 269,
+      "1845": 268,
+      "-1000": 118,
+      "-950": 118
     },
     "sources": [
       "Chiu, S. (2011). Lapita-Scape: Research Possibilities Using the Digital Database of Lapita Pottery. People and Culture in Oceania, 27, 39-63. Academia Sinica LPOD https://lapita.ihp.sinica.edu.tw",
@@ -1058,14 +1058,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 473,
-      "0": 1673,
-      "500": 2099,
-      "1000": 1146,
-      "1300": 1779,
-      "1500": 983,
-      "1700": 1423,
-      "1840": 1530
+      "0": 97,
+      "500": 126,
+      "1000": 143,
+      "1300": 159,
+      "1500": 165,
+      "1700": 167,
+      "1840": 164,
+      "-1000": 81
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1084,14 +1084,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1212,
-      "0": 1551,
-      "500": 1518,
-      "1000": 2093,
-      "1300": 1264,
-      "1500": 1069,
-      "1700": 1166,
-      "1840": 1690
+      "0": 173,
+      "500": 201,
+      "1000": 246,
+      "1300": 254,
+      "1500": 278,
+      "1700": 294,
+      "1840": 276,
+      "-1000": 135
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1113,15 +1113,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 289,
-      "0": 857,
-      "500": 722,
-      "1000": 855,
-      "1300": 586,
-      "1500": 834,
-      "1700": 608,
-      "1780": 2063,
-      "1840": 582
+      "0": 79,
+      "500": 91,
+      "1000": 106,
+      "1300": 120,
+      "1500": 118,
+      "1700": 131,
+      "1780": 125,
+      "1840": 130,
+      "-1000": 59
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Shutler, R. (1971). New Hebrides Radiocarbon Dates, 1968. Asian Perspectives, 14, 84?87.",
@@ -1142,14 +1142,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1105,
-      "0": 1920,
-      "500": 1845,
-      "1000": 1738,
-      "1300": 1107,
-      "1500": 2058,
-      "1700": 1187,
-      "1840": 1281
+      "0": 128,
+      "500": 159,
+      "1000": 185,
+      "1300": 196,
+      "1500": 204,
+      "1700": 204,
+      "1840": 216,
+      "-1000": 99
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1170,15 +1170,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 147,
-      "-1000": 220,
-      "0": 1953,
-      "500": 1441,
-      "1000": 1278,
-      "1300": 2047,
-      "1500": 1429,
-      "1700": 2015,
-      "1840": 1764
+      "0": 46,
+      "500": 56,
+      "1000": 67,
+      "1300": 75,
+      "1500": 74,
+      "1700": 79,
+      "1840": 80,
+      "-1200": 35,
+      "-1000": 36
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Radclyffe, C. 2020. Prehistoric settlement and networks of interaction in the Western Solomon Islands: A survey of Manning Strait. PhD Thesis, University of Otago",
@@ -1204,14 +1204,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 889,
-      "0": 775,
-      "500": 874,
-      "1000": 710,
-      "1300": 1014,
-      "1500": 616,
-      "1700": 508,
-      "1840": 1002
+      "0": 149,
+      "500": 174,
+      "1000": 208,
+      "1300": 236,
+      "1500": 238,
+      "1700": 239,
+      "1840": 251,
+      "-1000": 119
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); McCoy, P. C., & Cleghorn, P. L. (1988). Archaeological Excavations on Santa Cruz (Nendö), Southeast Solomon Islands: Summary Report. Archaeology in Oceania, 23(3), 104?115.",
@@ -1237,15 +1237,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 256,
-      "-1000": 374,
-      "0": 2043,
-      "500": 1063,
-      "1000": 1633,
-      "1300": 1937,
-      "1500": 1354,
-      "1700": 1237,
-      "1840": 1784
+      "0": 45,
+      "500": 54,
+      "1000": 64,
+      "1300": 69,
+      "1500": 75,
+      "1700": 76,
+      "1840": 78,
+      "-1200": 35,
+      "-1000": 36
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Davenport, W. (1972). Preliminary Excavations on Santa Ana Island, Eastern Solomon Islands. Archaeology & Physical Anthropology in Oceania, 7(3), 165?183.",
@@ -1268,16 +1268,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1194,
-      "-950": 76,
-      "0": 1557,
-      "500": 1118,
-      "1000": 1688,
-      "1200": 164,
-      "1300": 1088,
-      "1500": 2032,
-      "1700": 1467,
-      "1840": 802
+      "0": 148,
+      "500": 166,
+      "1000": 205,
+      "1200": 205,
+      "1300": 212,
+      "1500": 229,
+      "1700": 225,
+      "1840": 225,
+      "-1000": 107,
+      "-950": 111
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -1297,14 +1297,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2005,
-      "0": 1677,
-      "500": 1274,
-      "1000": 1257,
-      "1300": 1110,
-      "1500": 1266,
-      "1700": 1679,
-      "1840": 1272
+      "0": 137,
+      "500": 166,
+      "1000": 180,
+      "1300": 206,
+      "1500": 209,
+      "1700": 220,
+      "1840": 220,
+      "-1000": 98
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1325,14 +1325,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 607,
-      "0": 1346,
-      "500": 1503,
-      "1000": 985,
-      "1300": 1470,
-      "1500": 2004,
-      "1700": 1142,
-      "1840": 1324
+      "0": 147,
+      "500": 187,
+      "1000": 216,
+      "1300": 228,
+      "1500": 245,
+      "1700": 249,
+      "1840": 239,
+      "-1000": 113
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -1352,14 +1352,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1066,
-      "0": 1819,
-      "500": 1690,
-      "1000": 1954,
-      "1300": 1445,
-      "1500": 1716,
-      "1700": 887,
-      "1840": 786
+      "0": 175,
+      "500": 211,
+      "1000": 250,
+      "1300": 266,
+      "1500": 269,
+      "1700": 295,
+      "1840": 278,
+      "-1000": 129
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1380,14 +1380,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1254,
-      "0": 779,
-      "500": 769,
-      "1000": 397,
-      "1300": 576,
-      "1500": 494,
-      "1700": 395,
-      "1780": 1951
+      "0": 80,
+      "500": 96,
+      "1000": 108,
+      "1300": 115,
+      "1500": 127,
+      "1700": 133,
+      "1780": 127,
+      "-1000": 63
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Galipaud, J-C, M.C.S. Kelly. 2007. Makué (Aore Island, Santo, Vanuatu): A new Lapita site in the ambit of New Britain obsidian distribution, In Bedford, S., Sand, C., & Connaughton, S. P. Terra Australis 26 - Oceanic Exp"
@@ -1408,17 +1408,17 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 590,
-      "-900": 195,
-      "0": 631,
-      "500": 435,
-      "1000": 668,
-      "1300": 662,
-      "1500": 841,
-      "1700": 564,
-      "1780": 1945,
-      "1840": 593,
-      "1850": 615
+      "0": 155,
+      "500": 182,
+      "1000": 201,
+      "1300": 227,
+      "1500": 246,
+      "1700": 249,
+      "1780": 252,
+      "1840": 241,
+      "1850": 252,
+      "-1000": 116,
+      "-900": 114
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bedford, Stuart. (2019). Lapita pottery from the small islands of north-east Malakula, Vanuatu: A brief overview and implications.",
@@ -1440,14 +1440,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 470,
-      "0": 1943,
-      "500": 1029,
-      "1000": 963,
-      "1300": 1223,
-      "1500": 966,
-      "1700": 971,
-      "1840": 1253
+      "0": 115,
+      "500": 141,
+      "1000": 167,
+      "1300": 184,
+      "1500": 180,
+      "1700": 200,
+      "1840": 194,
+      "-1000": 90
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1466,14 +1466,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1311,
-      "0": 1823,
-      "500": 1469,
-      "1000": 1116,
-      "1300": 1269,
-      "1500": 1941,
-      "1700": 1920,
-      "1840": 1420
+      "0": 160,
+      "500": 190,
+      "1000": 221,
+      "1300": 235,
+      "1500": 243,
+      "1700": 254,
+      "1840": 265,
+      "-1000": 118
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Burley, D. V. (2011) Exploration as a Strategic Process in the Lapita Settlement of Fiji: the Implications of Vorovoro Island, Journal of Pacific Archaeology, 3(1), pp. 22?34.",
@@ -1494,15 +1494,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1536,
-      "-1000": 1402,
-      "0": 1176,
-      "500": 1570,
-      "1000": 1237,
-      "1300": 1436,
-      "1500": 1160,
-      "1700": 834,
-      "1840": 1935
+      "0": 113,
+      "500": 137,
+      "1000": 168,
+      "1300": 184,
+      "1500": 198,
+      "1700": 187,
+      "1840": 206,
+      "-1200": 86,
+      "-1000": 89
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1526,14 +1526,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 830,
-      "0": 534,
-      "500": 849,
-      "1000": 648,
-      "1300": 1009,
-      "1500": 905,
-      "1700": 713,
-      "1840": 1059
+      "0": 157,
+      "500": 190,
+      "1000": 231,
+      "1300": 248,
+      "1500": 250,
+      "1700": 260,
+      "1840": 265,
+      "-1000": 128
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -1555,14 +1555,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 184,
-      "0": 693,
-      "500": 1913,
-      "1000": 1138,
-      "1300": 1667,
-      "1500": 777,
-      "1700": 750,
-      "1840": 741
+      "0": 103,
+      "500": 119,
+      "1000": 139,
+      "1300": 159,
+      "1500": 161,
+      "1700": 164,
+      "1840": 172,
+      "-1000": 79
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1584,16 +1584,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1158,
-      "0": 850,
-      "500": 981,
-      "1000": 607,
-      "1300": 774,
-      "1500": 608,
-      "1700": 557,
-      "1780": 1902,
-      "1840": 704,
-      "1850": 1040
+      "0": 108,
+      "500": 129,
+      "1000": 164,
+      "1300": 177,
+      "1500": 175,
+      "1700": 185,
+      "1780": 180,
+      "1840": 188,
+      "1850": 185,
+      "-1000": 91
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Poulsen, J. (1987). Early Tongan Prehistory : the Lapita period on Tongatapu and its relationships (Vol. 2) Dept. of Prehistory, Research School of Pacific and Asian Studies, The Australian National University.",
@@ -1615,14 +1615,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 861,
-      "0": 1890,
-      "500": 1105,
-      "1000": 1226,
-      "1300": 1073,
-      "1500": 1227,
-      "1700": 1217,
-      "1840": 1264
+      "0": 164,
+      "500": 190,
+      "1000": 225,
+      "1300": 243,
+      "1500": 248,
+      "1700": 267,
+      "1840": 260,
+      "-1000": 128
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1641,14 +1641,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 411,
-      "0": 1377,
-      "500": 1162,
-      "1000": 1881,
-      "1300": 1537,
-      "1500": 1653,
-      "1700": 1238,
-      "1840": 1180
+      "0": 148,
+      "500": 172,
+      "1000": 202,
+      "1300": 213,
+      "1500": 243,
+      "1700": 237,
+      "1840": 240,
+      "-1000": 117
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1669,15 +1669,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 1381,
-      "-1000": 1745,
-      "0": 1861,
-      "500": 1411,
-      "1000": 879,
-      "1300": 713,
-      "1500": 1153,
-      "1700": 1231,
-      "1840": 1031
+      "0": 175,
+      "500": 213,
+      "1000": 230,
+      "1300": 268,
+      "1500": 265,
+      "1700": 276,
+      "1840": 297,
+      "-1200": 119,
+      "-1000": 135
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1696,14 +1696,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1464,
-      "0": 1406,
-      "500": 1008,
-      "1000": 1385,
-      "1300": 1831,
-      "1500": 1171,
-      "1700": 996,
-      "1840": 1665
+      "0": 149,
+      "500": 171,
+      "1000": 209,
+      "1300": 216,
+      "1500": 232,
+      "1700": 250,
+      "1840": 243,
+      "-1000": 111
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1725,16 +1725,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 740,
-      "-900": 94,
-      "-500": 142,
-      "0": 1423,
-      "500": 1606,
-      "1000": 1819,
-      "1300": 987,
-      "1500": 863,
-      "1700": 891,
-      "1840": 1653
+      "0": 188,
+      "500": 216,
+      "1000": 264,
+      "1300": 282,
+      "1500": 288,
+      "1700": 314,
+      "1840": 325,
+      "-1000": 149,
+      "-900": 152,
+      "-500": 164
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Irwin, G., Worthy, T.H., Best, S., Hawkins, S., Carpenter, J., Matararaba, S. (2011) Further Investigations at the Naigani Lapita site (VL21/5), Fiji: Excavation, Radiocarbon Dating and Palaeofaunal Extinction, Journal o",
@@ -1757,14 +1757,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 630,
-      "0": 775,
-      "500": 1810,
-      "1000": 1718,
-      "1300": 1487,
-      "1500": 927,
-      "1700": 758,
-      "1840": 946
+      "0": 109,
+      "500": 128,
+      "1000": 153,
+      "1300": 172,
+      "1500": 182,
+      "1700": 184,
+      "1840": 191,
+      "-1000": 82
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1783,14 +1783,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 799,
-      "0": 1183,
-      "500": 1621,
-      "1000": 1788,
-      "1300": 1341,
-      "1500": 875,
-      "1700": 1477,
-      "1840": 1461
+      "0": 199,
+      "500": 238,
+      "1000": 280,
+      "1300": 294,
+      "1500": 316,
+      "1700": 323,
+      "1840": 329,
+      "-1000": 145
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1809,14 +1809,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 729,
-      "0": 697,
-      "500": 599,
-      "1000": 448,
-      "1300": 827,
-      "1500": 393,
-      "1700": 675,
-      "1840": 462
+      "0": 128,
+      "500": 160,
+      "1000": 183,
+      "1300": 197,
+      "1500": 215,
+      "1700": 207,
+      "1840": 216,
+      "-1000": 101
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1838,14 +1838,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 393,
-      "0": 838,
-      "500": 859,
-      "1000": 744,
-      "1300": 1774,
-      "1500": 941,
-      "1700": 1074,
-      "1840": 1299
+      "0": 117,
+      "500": 146,
+      "1000": 172,
+      "1300": 183,
+      "1500": 191,
+      "1700": 199,
+      "1840": 202,
+      "-1000": 95
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -1866,14 +1866,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1707,
-      "0": 1160,
-      "500": 1192,
-      "1000": 1587,
-      "1300": 1508,
-      "1500": 1023,
-      "1700": 1451,
-      "1840": 1535
+      "0": 111,
+      "500": 124,
+      "1000": 144,
+      "1300": 159,
+      "1500": 163,
+      "1700": 171,
+      "1840": 175,
+      "-1000": 84
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1892,15 +1892,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1200": 350,
-      "-1000": 385,
-      "0": 1179,
-      "500": 1736,
-      "1000": 1398,
-      "1300": 1161,
-      "1500": 1449,
-      "1700": 1039,
-      "1840": 1243
+      "0": 89,
+      "500": 105,
+      "1000": 131,
+      "1300": 137,
+      "1500": 149,
+      "1700": 141,
+      "1840": 154,
+      "-1200": 63,
+      "-1000": 71
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Radclyffe, C.J.T. (2020). Prehistoric settlement and networks of interaction in the Western Solomon Islands: A survey of Manning Strait (Doctoral thesis, University of Otago). OUR Archive.",
@@ -1925,16 +1925,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 880,
-      "-950": 225,
-      "0": 878,
-      "500": 1050,
-      "1000": 658,
-      "1300": 639,
-      "1500": 466,
-      "1700": 466,
-      "1830": 1650,
-      "1840": 622
+      "0": 76,
+      "500": 89,
+      "1000": 105,
+      "1300": 114,
+      "1500": 124,
+      "1700": 125,
+      "1830": 125,
+      "1840": 118,
+      "-1000": 58,
+      "-950": 59
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -1960,14 +1960,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 804,
-      "0": 650,
-      "500": 835,
-      "1000": 662,
-      "1300": 905,
-      "1500": 843,
-      "1700": 807,
-      "1840": 607
+      "0": 139,
+      "500": 164,
+      "1000": 188,
+      "1300": 196,
+      "1500": 216,
+      "1700": 217,
+      "1840": 212,
+      "-1000": 105
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1986,14 +1986,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 760,
       "0": 529,
       "500": 616,
       "1000": 599,
       "1300": 464,
       "1500": 473,
       "1700": 859,
-      "1840": 757
+      "1840": 757,
+      "-1000": 760
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2012,14 +2012,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 811,
-      "0": 1170,
-      "500": 1282,
-      "1000": 1432,
-      "1300": 1540,
-      "1500": 1548,
-      "1700": 1675,
-      "1840": 1256
+      "0": 80,
+      "500": 101,
+      "1000": 116,
+      "1300": 127,
+      "1500": 124,
+      "1700": 139,
+      "1840": 130,
+      "-1000": 62
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2038,14 +2038,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 374,
-      "0": 793,
-      "500": 1652,
-      "1000": 1146,
-      "1300": 1135,
-      "1500": 1051,
-      "1700": 803,
-      "1840": 1330
+      "0": 75,
+      "500": 85,
+      "1000": 105,
+      "1300": 115,
+      "1500": 117,
+      "1700": 121,
+      "1840": 121,
+      "-1000": 59
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2064,14 +2064,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 500,
-      "0": 1622,
-      "500": 988,
-      "1000": 1472,
-      "1300": 1117,
-      "1500": 1634,
-      "1700": 1622,
-      "1840": 1464
+      "0": 155,
+      "500": 180,
+      "1000": 203,
+      "1300": 222,
+      "1500": 243,
+      "1700": 255,
+      "1840": 255,
+      "-1000": 119
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2093,14 +2093,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 150,
-      "0": 766,
-      "500": 783,
-      "1000": 775,
-      "1300": 393,
-      "1500": 673,
-      "1700": 808,
-      "1780": 1620
+      "0": 177,
+      "500": 226,
+      "1000": 249,
+      "1300": 276,
+      "1500": 289,
+      "1700": 299,
+      "1780": 295,
+      "-1000": 133
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org"
@@ -2119,14 +2119,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 702,
-      "0": 1387,
-      "500": 1450,
-      "1000": 1616,
-      "1300": 1514,
-      "1500": 895,
-      "1700": 1504,
-      "1840": 985
+      "0": 84,
+      "500": 99,
+      "1000": 120,
+      "1300": 131,
+      "1500": 133,
+      "1700": 136,
+      "1840": 138,
+      "-1000": 64
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2145,14 +2145,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 583,
-      "0": 966,
-      "500": 897,
-      "1000": 396,
-      "1300": 621,
-      "1500": 505,
-      "1700": 752,
-      "1840": 858
+      "0": 104,
+      "500": 125,
+      "1000": 147,
+      "1300": 154,
+      "1500": 166,
+      "1700": 176,
+      "1840": 170,
+      "-1000": 77
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Shutler, R. (1971). New Hebrides Radiocarbon Dates, 1968. Asian Perspectives, 14, 84?87.",
@@ -2172,14 +2172,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1033,
-      "0": 1040,
-      "500": 539,
-      "1000": 590,
-      "1300": 480,
-      "1500": 770,
-      "1700": 585,
-      "1840": 831
+      "0": 188,
+      "500": 234,
+      "1000": 277,
+      "1300": 295,
+      "1500": 311,
+      "1700": 330,
+      "1840": 317,
+      "-1000": 153
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2201,15 +2201,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 157,
-      "0": 1122,
-      "500": 1315,
-      "1000": 1487,
-      "1300": 825,
-      "1500": 1057,
-      "1700": 1135,
-      "1800": 1780,
-      "1840": 1194
+      "0": 78,
+      "500": 98,
+      "1000": 106,
+      "1300": 125,
+      "1500": 133,
+      "1700": 132,
+      "1800": 131,
+      "1840": 133,
+      "-1000": 64
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -2230,14 +2230,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 223,
-      "0": 1370,
-      "500": 836,
-      "1000": 1477,
-      "1300": 1215,
-      "1500": 1467,
-      "1700": 1301,
-      "1840": 1043
+      "0": 182,
+      "500": 212,
+      "1000": 268,
+      "1300": 288,
+      "1500": 299,
+      "1700": 292,
+      "1840": 320,
+      "-1000": 143
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2259,15 +2259,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 423,
-      "-600": 410,
-      "0": 880,
-      "500": 871,
-      "1000": 794,
-      "1300": 1295,
-      "1500": 1450,
-      "1700": 831,
-      "1840": 724
+      "0": 169,
+      "500": 199,
+      "1000": 241,
+      "1300": 257,
+      "1500": 253,
+      "1700": 276,
+      "1840": 274,
+      "-1000": 129,
+      "-600": 148
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -2290,14 +2290,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 436,
-      "0": 1128,
-      "500": 1450,
-      "1000": 1335,
-      "1300": 1113,
-      "1500": 981,
-      "1700": 908,
-      "1840": 1396
+      "0": 112,
+      "500": 143,
+      "1000": 165,
+      "1300": 166,
+      "1500": 179,
+      "1700": 197,
+      "1840": 188,
+      "-1000": 85
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D., Nakoro, E., Kumar, R., Nanuku, M. and Camailakeba, M. 2022. How island peoples adapt to climate change: insights from studies of Fiji's hillforts. In: Carson, M.T. (ed.). Palaeolandscapes in Archaeology: Less",
@@ -2317,14 +2317,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 880,
-      "0": 942,
-      "500": 648,
-      "1000": 509,
-      "1300": 466,
-      "1500": 699,
-      "1700": 390,
-      "1840": 887
+      "0": 118,
+      "500": 142,
+      "1000": 166,
+      "1300": 187,
+      "1500": 195,
+      "1700": 195,
+      "1840": 207,
+      "-1000": 91
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2343,14 +2343,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 400,
-      "0": 993,
-      "500": 1425,
-      "1000": 1201,
-      "1300": 994,
-      "1500": 850,
-      "1700": 1241,
-      "1840": 1346
+      "0": 158,
+      "500": 185,
+      "1000": 225,
+      "1300": 250,
+      "1500": 243,
+      "1700": 269,
+      "1840": 274,
+      "-1000": 117
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P. D. and Petchey, F. (2013) Bayesian re-evaluation of Lapita settlement in Fiji: radiocarbon analysis of the Lapita occupation at Bourewa and nearby sites on the Rove Peninsula, Viti Levu Island, Journal of Pacifi"
@@ -2369,14 +2369,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 226,
-      "0": 1074,
-      "500": 746,
-      "1000": 1187,
-      "1300": 825,
-      "1500": 1371,
-      "1700": 1095,
-      "1840": 1100
+      "0": 200,
+      "500": 239,
+      "1000": 279,
+      "1300": 304,
+      "1500": 301,
+      "1700": 323,
+      "1840": 316,
+      "-1000": 154
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2395,14 +2395,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 642,
-      "0": 1138,
-      "500": 1137,
-      "1000": 1351,
-      "1300": 1166,
-      "1500": 891,
-      "1700": 1170,
-      "1840": 1074
+      "0": 189,
+      "500": 236,
+      "1000": 278,
+      "1300": 302,
+      "1500": 321,
+      "1700": 320,
+      "1840": 329,
+      "-1000": 151
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2421,14 +2421,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 759,
-      "0": 953,
-      "500": 1229,
-      "1000": 1080,
-      "1300": 1338,
-      "1500": 1235,
-      "1700": 1251,
-      "1840": 1228
+      "0": 163,
+      "500": 209,
+      "1000": 233,
+      "1300": 251,
+      "1500": 265,
+      "1700": 287,
+      "1840": 283,
+      "-1000": 131
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2447,14 +2447,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1245,
-      "0": 788,
-      "500": 929,
-      "1000": 667,
-      "1300": 427,
-      "1500": 606,
-      "1700": 523,
-      "1840": 525
+      "0": 154,
+      "500": 179,
+      "1000": 215,
+      "1300": 223,
+      "1500": 239,
+      "1700": 238,
+      "1840": 240,
+      "-1000": 111
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2477,17 +2477,17 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1094": 162,
-      "-1000": 152,
-      "-800": 140,
-      "0": 1153,
-      "500": 1070,
-      "1000": 752,
-      "1300": 1032,
-      "1500": 746,
-      "1700": 1041,
-      "1840": 1322,
-      "1850": 490
+      "0": 113,
+      "500": 140,
+      "1000": 167,
+      "1300": 184,
+      "1500": 184,
+      "1700": 187,
+      "1840": 203,
+      "1850": 200,
+      "-1094": 83,
+      "-1000": 92,
+      "-800": 98
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sand, Christophe & Lilley, Ian & Valentin, Frédérique & Bolé, Jacques & Gony, Bealo & Baret, David. (2010). Tiga (Iles Loyaute): Prehistoire et ethno-archeologie d'une ile melanesienne en marge [Tiga (Loyalty Islands): P",
@@ -2508,14 +2508,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 800,
-      "0": 618,
-      "500": 610,
-      "1000": 735,
-      "1300": 480,
-      "1500": 896,
-      "1700": 842,
-      "1840": 1086
+      "0": 81,
+      "500": 97,
+      "1000": 116,
+      "1300": 126,
+      "1500": 131,
+      "1700": 130,
+      "1840": 126,
+      "-1000": 59
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2534,14 +2534,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1105,
-      "0": 1041,
-      "500": 973,
-      "1000": 655,
-      "1300": 673,
-      "1500": 623,
-      "1700": 406,
-      "1840": 498
+      "0": 138,
+      "500": 163,
+      "1000": 193,
+      "1300": 221,
+      "1500": 218,
+      "1700": 234,
+      "1840": 226,
+      "-1000": 107
     },
     "sources": [
       "Chiu, S. (2011). Lapita-Scape: Research Possibilities Using the Digital Database of Lapita Pottery. People and Culture in Oceania, 27, 39-63. Academia Sinica LPOD https://lapita.ihp.sinica.edu.tw",
@@ -2562,14 +2562,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 161,
-      "0": 1000,
-      "500": 828,
-      "1000": 1230,
-      "1300": 647,
-      "1500": 1226,
-      "1700": 1079,
-      "1840": 525
+      "0": 73,
+      "500": 89,
+      "1000": 111,
+      "1300": 114,
+      "1500": 118,
+      "1700": 125,
+      "1840": 125,
+      "-1000": 60
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2592,14 +2592,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1113,
-      "0": 786,
-      "500": 632,
-      "1000": 581,
-      "1300": 505,
-      "1500": 596,
-      "1700": 684,
-      "1840": 855
+      "0": 52,
+      "500": 63,
+      "1000": 74,
+      "1300": 80,
+      "1500": 83,
+      "1700": 89,
+      "1840": 85,
+      "-1000": 42
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bedford, S. and M. Spriggs, (2008). Northern Vanuatu as a Pacific Crossroads: The Archaeology of Discovery, Interaction, and the Emergence of the ?Ethnographic Present.' Asian Perspectives, vol. 47(1):95?120.",
@@ -2619,14 +2619,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 227,
-      "0": 586,
-      "500": 852,
-      "1000": 1106,
-      "1300": 932,
-      "1500": 944,
-      "1700": 1216,
-      "1840": 564
+      "0": 112,
+      "500": 141,
+      "1000": 156,
+      "1300": 172,
+      "1500": 184,
+      "1700": 189,
+      "1840": 200,
+      "-1000": 89
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2645,14 +2645,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 700,
       "0": 499,
       "500": 820,
       "1000": 750,
       "1300": 598,
       "1500": 403,
       "1700": 638,
-      "1840": 770
+      "1840": 770,
+      "-1000": 700
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2671,14 +2671,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 704,
-      "0": 561,
-      "500": 445,
-      "1000": 759,
-      "1300": 801,
-      "1500": 578,
-      "1700": 869,
-      "1780": 1182
+      "0": 100,
+      "500": 121,
+      "1000": 144,
+      "1300": 153,
+      "1500": 161,
+      "1700": 173,
+      "1780": 168,
+      "-1000": 76
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bedford, S. 2009. Les traditions potières Erueti et Mangaasi du Vanuatu central : réévaluation et comparaison quarante ans après leur identification initiale , Le Journal de la Société des Océanistes 128 25-38."
@@ -2699,15 +2699,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1154,
-      "-800": 290,
-      "0": 722,
-      "500": 858,
-      "1000": 480,
-      "1300": 470,
-      "1500": 659,
-      "1700": 539,
-      "1840": 870
+      "0": 139,
+      "500": 152,
+      "1000": 185,
+      "1300": 197,
+      "1500": 208,
+      "1700": 209,
+      "1840": 220,
+      "-1000": 101,
+      "-800": 111
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -2729,14 +2729,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 693,
-      "0": 1151,
-      "500": 857,
-      "1000": 550,
-      "1300": 944,
-      "1500": 525,
-      "1700": 685,
-      "1840": 590
+      "0": 204,
+      "500": 251,
+      "1000": 271,
+      "1300": 295,
+      "1500": 314,
+      "1700": 338,
+      "1840": 349,
+      "-1000": 149
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2755,14 +2755,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 1118,
-      "0": 578,
-      "500": 824,
-      "1000": 665,
-      "1300": 563,
-      "1500": 554,
-      "1700": 734,
-      "1840": 974
+      "0": 90,
+      "500": 107,
+      "1000": 126,
+      "1300": 138,
+      "1500": 147,
+      "1700": 153,
+      "1840": 143,
+      "-1000": 68
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -2784,15 +2784,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 198,
-      "-447": 1014,
-      "0": 821,
-      "500": 873,
-      "1000": 802,
-      "1300": 790,
-      "1500": 997,
-      "1700": 1098,
-      "1840": 999
+      "0": 53,
+      "500": 64,
+      "1000": 70,
+      "1300": 78,
+      "1500": 85,
+      "1700": 83,
+      "1840": 89,
+      "-1000": 42,
+      "-447": 47
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -2818,14 +2818,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 358,
-      "0": 525,
-      "500": 542,
-      "1000": 926,
-      "1300": 506,
-      "1500": 951,
-      "1700": 928,
-      "1840": 1047
+      "0": 46,
+      "500": 54,
+      "1000": 61,
+      "1300": 64,
+      "1500": 69,
+      "1700": 72,
+      "1840": 75,
+      "-1000": 34
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Yee, Sandra Lee. 2011. Archaeological Monitoring, Salvage, Data Recovery, Burial Recovery, and Mitigation at the Combento in Malesso, Guam. Prepared for M.D. Crisostomo, Inc. IARII, Honolulu.",
@@ -2910,14 +2910,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 128,
-      "0": 404,
-      "500": 576,
-      "1000": 991,
-      "1300": 502,
-      "1500": 831,
-      "1700": 551,
-      "1840": 701
+      "0": 162,
+      "500": 201,
+      "1000": 226,
+      "1300": 252,
+      "1500": 262,
+      "1700": 252,
+      "1840": 267,
+      "-1000": 118
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2936,14 +2936,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 989,
-      "0": 879,
-      "500": 790,
-      "1000": 740,
-      "1300": 871,
-      "1500": 889,
-      "1700": 494,
-      "1840": 879
+      "0": 125,
+      "500": 140,
+      "1000": 169,
+      "1300": 192,
+      "1500": 201,
+      "1700": 207,
+      "1840": 195,
+      "-1000": 96
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2965,15 +2965,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 619,
-      "-957": 1438,
-      "0": 702,
-      "500": 886,
-      "1000": 693,
-      "1300": 606,
-      "1500": 757,
-      "1700": 441,
-      "1840": 700
+      "0": 200,
+      "500": 241,
+      "1000": 273,
+      "1300": 294,
+      "1500": 309,
+      "1700": 315,
+      "1840": 323,
+      "-1000": 142,
+      "-957": 149
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -2994,14 +2994,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 751,
-      "0": 599,
-      "500": 433,
-      "1000": 869,
-      "1300": 417,
-      "1500": 579,
-      "1700": 589,
-      "1840": 729
+      "0": 67,
+      "500": 80,
+      "1000": 91,
+      "1300": 96,
+      "1500": 100,
+      "1700": 102,
+      "1840": 100,
+      "-1000": 48
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3024,16 +3024,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 766,
-      "-500": 340,
-      "0": 496,
-      "500": 523,
-      "1000": 531,
-      "1300": 616,
-      "1500": 852,
-      "1600": 1080,
-      "1700": 490,
-      "1840": 537
+      "0": 120,
+      "500": 147,
+      "1000": 168,
+      "1300": 191,
+      "1500": 209,
+      "1600": 199,
+      "1700": 206,
+      "1840": 207,
+      "-1000": 95,
+      "-500": 108
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -3054,14 +3054,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 715,
-      "0": 586,
-      "500": 428,
-      "1000": 748,
-      "1300": 404,
-      "1500": 620,
-      "1700": 688,
-      "1840": 484
+      "0": 150,
+      "500": 165,
+      "1000": 208,
+      "1300": 218,
+      "1500": 240,
+      "1700": 237,
+      "1840": 227,
+      "-1000": 107
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3083,15 +3083,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 176,
-      "0": 827,
-      "500": 627,
-      "1000": 715,
-      "1300": 917,
-      "1344": 1764,
-      "1500": 748,
-      "1700": 576,
-      "1840": 759
+      "0": 83,
+      "500": 104,
+      "1000": 115,
+      "1300": 130,
+      "1344": 124,
+      "1500": 134,
+      "1700": 133,
+      "1840": 134,
+      "-1000": 64
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -3114,17 +3114,17 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 611,
-      "0": 863,
-      "500": 502,
-      "950": 1672,
-      "1000": 519,
-      "1300": 885,
-      "1500": 541,
-      "1700": 472,
-      "1780": 1228,
-      "1840": 610,
-      "1848": 3513
+      "0": 44,
+      "500": 52,
+      "950": 63,
+      "1000": 61,
+      "1300": 71,
+      "1500": 70,
+      "1700": 71,
+      "1780": 75,
+      "1840": 76,
+      "1848": 71,
+      "-1000": 33
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -3146,14 +3146,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 579,
-      "0": 790,
-      "500": 614,
-      "1000": 876,
-      "1300": 884,
-      "1500": 815,
-      "1700": 394,
-      "1840": 605
+      "0": 163,
+      "500": 197,
+      "1000": 206,
+      "1300": 227,
+      "1500": 245,
+      "1700": 248,
+      "1840": 265,
+      "-1000": 119
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3172,14 +3172,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 289,
       "0": 466,
       "500": 631,
       "1000": 591,
       "1300": 583,
       "1500": 882,
       "1700": 630,
-      "1840": 453
+      "1840": 453,
+      "-1000": 289
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3200,15 +3200,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 188,
-      "-800": 84,
-      "0": 881,
-      "500": 585,
-      "1000": 457,
-      "1300": 423,
-      "1500": 556,
-      "1700": 822,
-      "1840": 660
+      "0": 133,
+      "500": 154,
+      "1000": 172,
+      "1300": 186,
+      "1500": 206,
+      "1700": 212,
+      "1840": 218,
+      "-1000": 106,
+      "-800": 110
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -3230,14 +3230,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 468,
-      "0": 458,
-      "500": 505,
-      "1000": 582,
-      "1300": 556,
-      "1500": 381,
-      "1700": 859,
-      "1840": 642
+      "0": 33,
+      "500": 39,
+      "1000": 45,
+      "1300": 48,
+      "1500": 50,
+      "1700": 50,
+      "1840": 54,
+      "-1000": 26
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bedford, S. 2009. Les traditions potières Erueti et Mangaasi du Vanuatu central : réévaluation et comparaison quarante ans après leur identification initiale , Le Journal de la Société des Océanistes 128 25-38.",
@@ -3258,14 +3258,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 699,
       "0": 562,
       "500": 670,
       "1000": 716,
       "1300": 548,
       "1500": 584,
       "1700": 483,
-      "1840": 830
+      "1840": 830,
+      "-1000": 699
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3291,14 +3291,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 117,
       "0": 601,
       "500": 384,
       "1000": 593,
       "1300": 829,
       "1500": 631,
       "1700": 420,
-      "1840": 516
+      "1840": 516,
+      "-1000": 117
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -3318,14 +3318,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 408,
       "0": 573,
       "500": 633,
       "1000": 637,
       "1300": 793,
       "1500": 783,
       "1700": 544,
-      "1840": 449
+      "1840": 449,
+      "-1000": 408
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -3348,15 +3348,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 573,
-      "0": 740,
-      "500": 574,
-      "1000": 467,
-      "1300": 416,
-      "1500": 476,
-      "1595": 1420,
-      "1700": 517,
-      "1840": 648
+      "0": 139,
+      "500": 172,
+      "1000": 188,
+      "1300": 211,
+      "1500": 220,
+      "1595": 230,
+      "1700": 227,
+      "1840": 239,
+      "-1000": 103
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -3377,14 +3377,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 224,
-      "0": 367,
-      "500": 644,
-      "1000": 436,
-      "1300": 570,
-      "1500": 641,
-      "1700": 326,
-      "1840": 667
+      "0": 95,
+      "500": 118,
+      "1000": 134,
+      "1300": 136,
+      "1500": 143,
+      "1700": 161,
+      "1840": 158,
+      "-1000": 74
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3405,14 +3405,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 88,
       "0": 388,
       "500": 643,
       "1000": 639,
       "1300": 568,
       "1500": 530,
       "1700": 655,
-      "1840": 640
+      "1840": 640,
+      "-1000": 88
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Anderson, A. and Clark, G. (1999), The age of Lapita settlement in Fiji. Archaeology in Oceania, 34: 31-39.",
@@ -3437,16 +3437,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 89,
-      "-265": 364,
-      "0": 319,
-      "500": 406,
-      "1000": 326,
-      "1300": 461,
-      "1500": 247,
-      "1700": 200,
-      "1800": 1450,
-      "1840": 241
+      "0": 68,
+      "500": 84,
+      "1000": 101,
+      "1300": 102,
+      "1500": 109,
+      "1700": 117,
+      "1800": 114,
+      "1840": 118,
+      "-1000": 53,
+      "-265": 65
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -3475,15 +3475,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 50,
-      "-1000": 236,
       "0": 220,
       "500": 394,
       "1000": 377,
       "1300": 439,
       "1500": 245,
       "1700": 426,
-      "1840": 300
+      "1840": 300,
+      "-1300": 50,
+      "-1000": 236
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bonhomme, T. and Craib, J.L. 1987. Radiocarbon dates from Unai Bapot, Saipan: Implications for the prehistory of the Mariana Islands. Journal of the Polynesian Society 96: 95?106.",
@@ -3535,14 +3535,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 45,
       "0": 295,
       "500": 340,
       "1000": 371,
       "1300": 436,
       "1500": 239,
       "1700": 345,
-      "1840": 325
+      "1840": 325,
+      "-1000": 45
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3568,18 +3568,18 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1337": 84,
-      "-1300": 57,
-      "-1000": 168,
-      "0": 224,
-      "500": 233,
-      "800": 620,
-      "1000": 286,
-      "1300": 364,
-      "1500": 311,
-      "1668": 1325,
-      "1700": 428,
-      "1840": 269
+      "0": 98,
+      "500": 117,
+      "800": 126,
+      "1000": 135,
+      "1300": 139,
+      "1500": 157,
+      "1668": 162,
+      "1700": 157,
+      "1840": 151,
+      "-1337": 64,
+      "-1300": 70,
+      "-1000": 75
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Craib, John L., 1990, Archaeological Investigations at Mochong, Rota, Mariana Islands",
@@ -3610,14 +3610,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 213,
       "0": 294,
       "500": 195,
       "1000": 319,
       "1300": 393,
       "1500": 418,
       "1700": 338,
-      "1840": 426
+      "1840": 426,
+      "-1000": 213
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Masse 1989",
@@ -3644,15 +3644,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 81,
-      "-1000": 172,
-      "0": 153,
-      "500": 186,
-      "1000": 222,
-      "1300": 145,
-      "1500": 343,
-      "1700": 157,
-      "1840": 233
+      "0": 146,
+      "500": 170,
+      "1000": 209,
+      "1300": 219,
+      "1500": 238,
+      "1700": 245,
+      "1840": 253,
+      "-1300": 104,
+      "-1000": 114
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3676,15 +3676,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 116,
-      "-1000": 99,
-      "0": 166,
-      "500": 166,
-      "1000": 160,
-      "1300": 164,
-      "1500": 161,
-      "1700": 165,
-      "1840": 339
+      "0": 183,
+      "500": 206,
+      "1000": 239,
+      "1300": 256,
+      "1500": 265,
+      "1700": 269,
+      "1840": 284,
+      "-1300": 133,
+      "-1000": 141
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -3706,15 +3706,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 118,
-      "-1000": 149,
       "0": 206,
       "500": 143,
       "1000": 128,
       "1300": 164,
       "1500": 248,
       "1700": 255,
-      "1840": 323
+      "1840": 323,
+      "-1300": 118,
+      "-1000": 149
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -3738,14 +3738,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 215,
-      "0": 150,
-      "500": 185,
-      "1000": 282,
-      "1300": 276,
-      "1500": 300,
-      "1700": 167,
-      "1840": 315
+      "0": 120,
+      "500": 144,
+      "1000": 155,
+      "1300": 170,
+      "1500": 177,
+      "1700": 178,
+      "1840": 192,
+      "-1000": 87
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Kirch, P. V., & Swift, J. A. (2017). New Ams Radiocarbon Dates And A Re-Evaluation Of The Cultural Sequence Of Tikopia Island, Southeast Solomon Islands. The Journal of the Polynesian Society, 126(3), 313?336.",
@@ -3768,14 +3768,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 45,
       "0": 184,
       "500": 211,
       "1000": 146,
       "1300": 301,
       "1500": 178,
       "1700": 232,
-      "1840": 133
+      "1840": 133,
+      "-1000": 45
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3800,18 +3800,18 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 98,
-      "-1200": 170,
-      "-1000": 104,
-      "0": 172,
-      "500": 175,
-      "1000": 240,
-      "1300": 237,
-      "1400": 1680,
-      "1500": 252,
-      "1668": 2150,
-      "1700": 276,
-      "1840": 152
+      "0": 241,
+      "500": 313,
+      "1000": 364,
+      "1300": 374,
+      "1400": 396,
+      "1500": 419,
+      "1668": 410,
+      "1700": 434,
+      "1840": 418,
+      "-1300": 180,
+      "-1200": 184,
+      "-1000": 187
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Carson, Mike T. 2014a First settlement of Remote Oceania: Earliest sites in the Mariana Islands. Springer Briefs in Archaeology Series, Volume 1. Springer, New York.",
@@ -3839,14 +3839,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 245,
       "0": 160,
       "500": 133,
       "1000": 145,
       "1300": 206,
       "1500": 188,
       "1700": 252,
-      "1840": 258
+      "1840": 258,
+      "-1000": 245
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Clark, J.T. and Cole, A.O. 1997. Environmental change and human prehistory in the Central Pacific: Archaeological and palynological investigations on Totoya Island, Fiji. Report to the Fiji Museum, Suva.",
@@ -3869,15 +3869,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 46,
-      "-1000": 64,
       "0": 119,
       "500": 73,
       "1000": 88,
       "1300": 82,
       "1500": 120,
       "1700": 167,
-      "1840": 195
+      "1840": 195,
+      "-1300": 46,
+      "-1000": 64
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -3896,15 +3896,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 53,
-      "-1000": 79,
-      "0": 104,
-      "500": 156,
-      "1000": 83,
-      "1300": 163,
-      "1500": 101,
-      "1700": 87,
-      "1840": 187
+      "0": 177,
+      "500": 208,
+      "1000": 257,
+      "1300": 279,
+      "1500": 294,
+      "1700": 282,
+      "1840": 287,
+      "-1300": 137,
+      "-1000": 148
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -3926,14 +3926,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 127,
       "0": 80,
       "500": 105,
       "1000": 102,
       "1300": 141,
       "1500": 160,
       "1700": 178,
-      "1840": 143
+      "1840": 143,
+      "-1000": 127
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Cochrane, E. 2004. Explaining cultural diversity in ancient Fiji : the transmission of ceramic variability. Thesis (Ph. D.)--University of Hawaii at Manoa.",
@@ -3953,15 +3953,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 85,
-      "-1000": 53,
       "0": 80,
       "500": 115,
       "1000": 88,
       "1300": 85,
       "1500": 89,
       "1700": 172,
-      "1840": 157
+      "1840": 157,
+      "-1300": 85,
+      "-1000": 53
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -3982,14 +3982,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 88,
       "0": 66,
       "500": 115,
       "1000": 137,
       "1300": 132,
       "1500": 98,
       "1700": 169,
-      "1840": 115
+      "1840": 115,
+      "-1000": 88
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Hunter-Anderson RL. 1992. Archaeological investigations in the Southwest Islands of Palau (Tobi, Merir, Pulo Ano, Sonsorol, Fana) [prepared for the Republic of Palau via The Nature Conservancy, Pacific Region]. Micronesi",
@@ -4009,15 +4009,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 66,
-      "-1000": 46,
       "0": 95,
       "500": 131,
       "1000": 92,
       "1300": 135,
       "1500": 112,
       "1700": 116,
-      "1840": 162
+      "1840": 162,
+      "-1300": 66,
+      "-1000": 46
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4038,15 +4038,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 54,
-      "-1000": 47,
       "0": 67,
       "500": 93,
       "1000": 82,
       "1300": 99,
       "1500": 113,
       "1700": 155,
-      "1840": 138
+      "1840": 138,
+      "-1300": 54,
+      "-1000": 47
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -4097,14 +4097,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 52,
       "0": 65,
       "500": 66,
       "1000": 135,
       "1300": 96,
       "1500": 144,
       "1700": 91,
-      "1840": 153
+      "1840": 153,
+      "-1000": 52
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Napolitano, M. F., Fitzpatrick, S. M., Clark, G., & Stone, J. H. (2017). New Investigations of Early Prehistoric Settlement on Yap, Western Caroline Islands. The Journal of Island and Coastal Archaeology, 14(1), 101?107.",
@@ -4135,16 +4135,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 64,
-      "0": 122,
-      "500": 62,
-      "1000": 79,
-      "1300": 140,
-      "1400": 1650,
-      "1500": 128,
-      "1700": 61,
-      "1820": 2680,
-      "1840": 58
+      "0": 110,
+      "500": 127,
+      "1000": 144,
+      "1300": 161,
+      "1400": 159,
+      "1500": 172,
+      "1700": 165,
+      "1820": 180,
+      "1840": 176,
+      "-1000": 77
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -4167,15 +4167,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 58,
-      "-1000": 65,
       "0": 94,
       "500": 81,
       "1000": 91,
       "1300": 128,
       "1500": 124,
       "1700": 72,
-      "1840": 140
+      "1840": 140,
+      "-1300": 58,
+      "-1000": 65
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4197,14 +4197,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 100,
       "0": 94,
       "500": 138,
       "1000": 102,
       "1300": 91,
       "1500": 133,
       "1700": 85,
-      "1840": 102
+      "1840": 102,
+      "-1000": 100
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Anderson, A. and Clark, G. (1999), The age of Lapita settlement in Fiji. Archaeology in Oceania, 34: 31-39.",
@@ -4226,15 +4226,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 78,
-      "-1000": 66,
       "0": 78,
       "500": 136,
       "1000": 92,
       "1300": 100,
       "1500": 92,
       "1700": 137,
-      "1840": 121
+      "1840": 121,
+      "-1300": 78,
+      "-1000": 66
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4255,15 +4255,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 56,
-      "-1000": 48,
       "0": 78,
       "500": 72,
       "1000": 75,
       "1300": 136,
       "1500": 71,
       "1700": 85,
-      "1840": 67
+      "1840": 67,
+      "-1300": 56,
+      "-1000": 48
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -4287,14 +4287,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 52,
       "0": 95,
       "500": 61,
       "1000": 84,
       "1300": 122,
       "1500": 73,
       "1700": 135,
-      "1840": 103
+      "1840": 103,
+      "-1000": 52
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Osborne D. 1979. Archaeological test excavations, Palau Islands, 1968?1969. Micronesia Supplement 1.",
@@ -4316,15 +4316,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 33,
-      "-1000": 42,
       "0": 81,
       "500": 60,
       "1000": 72,
       "1300": 88,
       "1500": 135,
       "1700": 78,
-      "1840": 83
+      "1840": 83,
+      "-1300": 33,
+      "-1000": 42
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4343,14 +4343,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 53,
       "0": 62,
       "500": 54,
       "1000": 63,
       "1300": 63,
       "1500": 69,
       "1700": 133,
-      "1840": 94
+      "1840": 94,
+      "-1000": 53
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4369,14 +4369,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 57,
       "0": 63,
       "500": 65,
       "1000": 95,
       "1300": 132,
       "1500": 82,
       "1700": 114,
-      "1840": 87
+      "1840": 87,
+      "-1000": 57
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4397,15 +4397,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 62,
-      "-1000": 46,
       "0": 75,
       "500": 121,
       "1000": 78,
       "1300": 107,
       "1500": 132,
       "1700": 100,
-      "1840": 114
+      "1840": 114,
+      "-1300": 62,
+      "-1000": 46
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -4427,14 +4427,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 38,
       "0": 99,
       "500": 84,
       "1000": 90,
       "1300": 106,
       "1500": 107,
       "1700": 78,
-      "1840": 131
+      "1840": 131,
+      "-1000": 38
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Liston, J. (2005). An Assessment of Radiocarbon Dates from Palau, Western Micronesia. Radiocarbon, 47(2), 295?354.",
@@ -4458,14 +4458,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 85,
       "0": 60,
       "500": 102,
       "1000": 125,
       "1300": 81,
       "1500": 85,
       "1700": 83,
-      "1840": 106
+      "1840": 106,
+      "-1000": 85
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Beardsley 1997",
@@ -4486,15 +4486,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 38,
-      "-1000": 55,
       "0": 60,
       "500": 68,
       "1000": 79,
       "1300": 101,
       "1500": 70,
       "1700": 92,
-      "1840": 123
+      "1840": 123,
+      "-1300": 38,
+      "-1000": 55
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4516,14 +4516,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 55,
       "0": 70,
       "500": 74,
       "1000": 63,
       "1300": 68,
       "1500": 109,
       "1700": 94,
-      "1840": 121
+      "1840": 121,
+      "-1000": 55
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Clark, G., & Wright, D. (2005). On The Periphery? Archaeological investigations At Ngelong, Angaur Island, Palau. Micronesica, 38(1), 67-91.",
@@ -4543,15 +4543,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 48,
-      "-1000": 67,
       "0": 46,
       "500": 108,
       "1000": 118,
       "1300": 73,
       "1500": 106,
       "1700": 60,
-      "1840": 96
+      "1840": 96,
+      "-1300": 48,
+      "-1000": 67
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -4573,18 +4573,18 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1400": 185,
-      "-1300": 63,
-      "-1000": 57,
-      "-500": 440,
-      "0": 46,
-      "500": 98,
-      "1000": 99,
-      "1300": 110,
-      "1500": 107,
-      "1650": 1475,
-      "1700": 98,
-      "1840": 118
+      "0": 94,
+      "500": 116,
+      "1000": 135,
+      "1300": 143,
+      "1500": 162,
+      "1650": 166,
+      "1700": 166,
+      "1840": 168,
+      "-1400": 70,
+      "-1300": 67,
+      "-1000": 77,
+      "-500": 83
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -4607,14 +4607,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 82,
       "0": 64,
       "500": 105,
       "1000": 61,
       "1300": 58,
       "1500": 84,
       "1700": 117,
-      "1840": 66
+      "1840": 66,
+      "-1000": 82
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Clark, G. 2009. Early ceramic sites in southern Lau, Fiji. Archaeology in New Zealand 52(2):81-89.",
@@ -4637,14 +4637,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 83,
       "0": 84,
       "500": 94,
       "1000": 77,
       "1300": 113,
       "1500": 79,
       "1700": 77,
-      "1840": 112
+      "1840": 112,
+      "-1000": 83
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Jones, Sharyn 2009 A Long-term Perspective on Biodiversity and Marine Resource Exploitation in Fiji's Lau Group. Pacific Science 63(4):617-648.",
@@ -4664,15 +4664,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 65,
-      "-1000": 50,
       "0": 39,
       "500": 93,
       "1000": 91,
       "1300": 113,
       "1500": 85,
       "1700": 108,
-      "1840": 113
+      "1840": 113,
+      "-1300": 65,
+      "-1000": 50
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4691,14 +4691,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 43,
-      "0": 58,
-      "500": 46,
-      "1000": 102,
-      "1300": 55,
-      "1500": 68,
-      "1700": 67,
-      "1840": 112
+      "0": 129,
+      "500": 153,
+      "1000": 179,
+      "1300": 195,
+      "1500": 194,
+      "1700": 205,
+      "1840": 219,
+      "-1000": 98
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -4719,17 +4719,17 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 66,
-      "-1000": 45,
-      "0": 61,
-      "500": 49,
-      "1000": 54,
-      "1300": 96,
-      "1500": 71,
-      "1700": 111,
+      "0": 155,
+      "500": 216,
+      "1000": 301,
+      "1300": 366,
+      "1500": 418,
+      "1700": 477,
       "1710": 480,
       "1830": 615,
-      "1840": 64
+      "1840": 558,
+      "-1300": 66,
+      "-1000": 80
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -4750,15 +4750,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 46,
-      "-1000": 67,
       "0": 47,
       "500": 84,
       "1000": 111,
       "1300": 88,
       "1500": 80,
       "1700": 100,
-      "1840": 100
+      "1840": 100,
+      "-1300": 46,
+      "-1000": 67
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4777,15 +4777,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 45,
-      "-1000": 50,
       "0": 54,
       "500": 54,
       "1000": 79,
       "1300": 84,
       "1500": 94,
       "1700": 77,
-      "1840": 110
+      "1840": 110,
+      "-1300": 45,
+      "-1000": 50
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -4804,14 +4804,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 51,
       "0": 59,
       "500": 93,
       "1000": 108,
       "1300": 50,
       "1500": 50,
       "1700": 60,
-      "1840": 57
+      "1840": 57,
+      "-1000": 51
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4830,14 +4830,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 54,
       "0": 94,
       "500": 48,
       "1000": 85,
       "1300": 62,
       "1500": 84,
       "1700": 106,
-      "1840": 104
+      "1840": 104,
+      "-1000": 54
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4856,15 +4856,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 80,
-      "-1000": 53,
       "0": 81,
       "500": 80,
       "1000": 88,
       "1300": 86,
       "1500": 84,
       "1700": 91,
-      "1840": 104
+      "1840": 104,
+      "-1300": 80,
+      "-1000": 53
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4883,15 +4883,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 52,
-      "-1000": 56,
       "0": 90,
       "500": 89,
       "1000": 49,
       "1300": 80,
       "1500": 97,
       "1700": 59,
-      "1840": 67
+      "1840": 67,
+      "-1300": 52,
+      "-1000": 56
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4910,15 +4910,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 47,
-      "-1000": 39,
       "0": 94,
       "500": 76,
       "1000": 80,
       "1300": 68,
       "1500": 84,
       "1700": 95,
-      "1840": 93
+      "1840": 93,
+      "-1300": 47,
+      "-1000": 39
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4937,15 +4937,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 51,
-      "-1000": 57,
       "0": 41,
       "500": 60,
       "1000": 95,
       "1300": 52,
       "1500": 54,
       "1700": 67,
-      "1840": 59
+      "1840": 59,
+      "-1300": 51,
+      "-1000": 57
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -4967,15 +4967,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 92,
-      "0": 61,
-      "500": 57,
-      "1000": 49,
-      "1300": 42,
-      "1500": 49,
-      "1700": 62,
-      "1800": 1320,
-      "1840": 48
+      "0": 149,
+      "500": 166,
+      "1000": 201,
+      "1300": 219,
+      "1500": 235,
+      "1700": 242,
+      "1800": 242,
+      "1840": 232,
+      "-1000": 105
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Best, S. 1984 Lakeba: The Prehistory of a Fijian Island. Ph.D. thesis. Auckland University, New Zealand.",
@@ -4998,14 +4998,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 75,
       "0": 89,
       "500": 79,
       "1000": 62,
       "1300": 59,
       "1500": 66,
       "1700": 59,
-      "1840": 91
+      "1840": 91,
+      "-1000": 75
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Intoh, M. and R. Ono 2006 Reconnaissance archaeological research on Tobi Island, Palau. People and Culture in Oceania 22:53-83.",
@@ -5025,15 +5025,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 41,
-      "-1000": 30,
       "0": 38,
       "500": 51,
       "1000": 42,
       "1300": 50,
       "1500": 90,
       "1700": 68,
-      "1840": 47
+      "1840": 47,
+      "-1300": 41,
+      "-1000": 30
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5052,15 +5052,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 39,
-      "-1000": 43,
-      "0": 47,
-      "500": 77,
-      "1000": 81,
-      "1300": 43,
-      "1500": 89,
-      "1700": 80,
-      "1840": 48
+      "0": 55,
+      "500": 70,
+      "1000": 76,
+      "1300": 82,
+      "1500": 87,
+      "1700": 91,
+      "1840": 93,
+      "-1300": 43,
+      "-1000": 44
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -5083,14 +5083,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 33,
       "0": 46,
       "500": 45,
       "1000": 33,
       "1300": 31,
       "1500": 40,
       "1700": 62,
-      "1840": 69
+      "1840": 69,
+      "-1000": 33
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -5110,15 +5110,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 31,
-      "-1000": 26,
       "0": 37,
       "500": 69,
       "1000": 70,
       "1300": 69,
       "1500": 86,
       "1700": 57,
-      "1840": 75
+      "1840": 75,
+      "-1300": 31,
+      "-1000": 26
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -5137,14 +5137,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 55,
-      "0": 48,
-      "500": 32,
-      "1000": 40,
-      "1300": 30,
-      "1500": 33,
-      "1700": 23,
-      "1780": 84
+      "0": 166,
+      "500": 190,
+      "1000": 218,
+      "1300": 250,
+      "1500": 267,
+      "1700": 258,
+      "1780": 262,
+      "-1000": 129
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Morrison, A. E., Cochrane, E. E., Rieth, T., & Horrocks, M. (2018). Archaeological and sedimentological data indicate Lapita settlement on a newly formed coastal plain: Tavua Island, Mamanuca Group, Fiji. The Holocene, 2"
@@ -5163,14 +5163,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 32,
       "0": 55,
       "500": 39,
       "1000": 83,
       "1300": 56,
       "1500": 76,
       "1700": 59,
-      "1840": 71
+      "1840": 71,
+      "-1000": 32
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5191,15 +5191,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 52,
-      "-1000": 48,
       "0": 78,
       "500": 77,
       "1000": 64,
       "1300": 69,
       "1500": 82,
       "1700": 68,
-      "1840": 67
+      "1840": 67,
+      "-1300": 52,
+      "-1000": 48
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -5224,14 +5224,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 49,
-      "0": 39,
-      "500": 81,
-      "1000": 38,
-      "1300": 77,
-      "1500": 43,
-      "1700": 39,
-      "1840": 56
+      "0": 136,
+      "500": 174,
+      "1000": 189,
+      "1300": 221,
+      "1500": 219,
+      "1700": 240,
+      "1840": 234,
+      "-1000": 110
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -5255,15 +5255,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 81,
-      "0": 38,
-      "500": 40,
-      "664": 66,
-      "1000": 81,
-      "1300": 54,
-      "1500": 67,
-      "1700": 45,
-      "1840": 36
+      "0": 90,
+      "500": 113,
+      "664": 118,
+      "1000": 132,
+      "1300": 132,
+      "1500": 140,
+      "1700": 157,
+      "1840": 156,
+      "-1000": 69
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -5285,14 +5285,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 79,
-      "0": 50,
-      "500": 63,
-      "1000": 59,
-      "1300": 79,
-      "1500": 64,
-      "1700": 43,
-      "1840": 38
+      "0": 156,
+      "500": 180,
+      "1000": 213,
+      "1300": 219,
+      "1500": 243,
+      "1700": 245,
+      "1840": 251,
+      "-1000": 109
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5313,14 +5313,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 69,
-      "0": 59,
-      "500": 49,
-      "1000": 66,
-      "1300": 48,
-      "1500": 56,
-      "1700": 61,
-      "1840": 34
+      "0": 128,
+      "500": 163,
+      "1000": 185,
+      "1300": 192,
+      "1500": 199,
+      "1700": 222,
+      "1840": 216,
+      "-1000": 99
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -5339,15 +5339,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 25,
-      "-1000": 31,
       "0": 40,
       "500": 44,
       "1000": 63,
       "1300": 78,
       "1500": 63,
       "1700": 59,
-      "1840": 63
+      "1840": 63,
+      "-1300": 25,
+      "-1000": 31
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -5366,15 +5366,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1300": 46,
-      "-1000": 38,
       "0": 31,
       "500": 59,
       "1000": 53,
       "1300": 43,
       "1500": 76,
       "1700": 40,
-      "1840": 48
+      "1840": 48,
+      "-1300": 46,
+      "-1000": 38
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5393,14 +5393,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 47,
       "0": 35,
       "500": 47,
       "1000": 75,
       "1300": 49,
       "1500": 42,
       "1700": 41,
-      "1840": 52
+      "1840": 52,
+      "-1000": 47
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5419,14 +5419,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 45,
       "0": 41,
       "500": 44,
       "1000": 58,
       "1300": 57,
       "1500": 74,
       "1700": 41,
-      "1840": 50
+      "1840": 50,
+      "-1000": 45
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5445,14 +5445,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 31,
       "0": 44,
       "500": 40,
       "1000": 67,
       "1300": 51,
       "1500": 73,
       "1700": 48,
-      "1840": 67
+      "1840": 67,
+      "-1000": 31
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -5474,14 +5474,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 44,
       "0": 36,
       "500": 60,
       "1000": 41,
       "1300": 57,
       "1500": 71,
       "1700": 45,
-      "1840": 73
+      "1840": 73,
+      "-1000": 44
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -5500,14 +5500,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 27,
       "0": 49,
       "500": 70,
       "1000": 43,
       "1300": 59,
       "1500": 57,
       "1700": 53,
-      "1840": 48
+      "1840": 48,
+      "-1000": 27
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5526,14 +5526,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 37,
       "0": 57,
       "500": 37,
       "1000": 56,
       "1300": 30,
       "1500": 41,
       "1700": 62,
-      "1840": 38
+      "1840": 38,
+      "-1000": 37
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5554,14 +5554,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 64,
-      "0": 36,
-      "500": 45,
-      "1000": 31,
-      "1300": 37,
-      "1500": 28,
-      "1700": 29,
-      "1840": 35
+      "0": 118,
+      "500": 155,
+      "1000": 165,
+      "1300": 181,
+      "1500": 191,
+      "1700": 197,
+      "1840": 200,
+      "-1000": 91
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -5580,14 +5580,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 38,
       "0": 34,
       "500": 46,
       "1000": 38,
       "1300": 46,
       "1500": 45,
       "1700": 48,
-      "1840": 45
+      "1840": 45,
+      "-1000": 38
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Cochrane, E. E. (2004). Explaining cultural diversity in ancient Fiji: The transmission of ceramic variability (Order No. 3150972). Available from ProQuest Dissertations & Theses Global. (305193711)."
@@ -5609,14 +5609,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 47,
       "0": 30,
       "500": 51,
       "1000": 40,
       "1300": 51,
       "1500": 40,
       "1700": 47,
-      "1840": 53
+      "1840": 53,
+      "-1000": 47
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Jones, Sharyn & Steadman, David & O'Day, Patrick. (2007). Archaeological Investigations on the Small Islands of Aiwa Levu and Aiwa Lailai, Lau Group, Fiji. Journal of Island & Coastal Archaeology. 2. 72-98.",
@@ -5640,15 +5640,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1877": 31,
-      "-1000": 37,
       "0": 31,
       "500": 47,
       "1000": 49,
       "1300": 49,
       "1500": 39,
       "1700": 51,
-      "1780": 43
+      "1780": 43,
+      "-1877": 31,
+      "-1000": 37
     },
     "sources": [
       "SahulArch / OCTOPUS v.2 (Codilean et al. 2022, ESSD 14:3695-3719); Spriggs (1996) incollection",
@@ -5674,17 +5674,17 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1082": 50,
-      "-1000": 31,
-      "-300": 44,
-      "0": 25,
-      "500": 30,
-      "1000": 23,
-      "1292": 39,
-      "1300": 32,
-      "1500": 37,
-      "1700": 25,
-      "1840": 26
+      "0": 122,
+      "500": 155,
+      "1000": 173,
+      "1292": 187,
+      "1300": 196,
+      "1500": 198,
+      "1700": 208,
+      "1840": 218,
+      "-1082": 98,
+      "-1000": 103,
+      "-300": 117
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Jones, M.D., F.J. Petchey, R.C. Green, P.J. Sheppard and M. Phelan, 2007. The marine ?R for Nenumbo (Solomon Islands): A case study in calculating reservoir offsets from paired sample data. Radiocarbon, 49 (1): 95-102.",
@@ -5706,14 +5706,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 28,
       "0": 25,
       "500": 30,
       "1000": 32,
       "1300": 48,
       "1500": 48,
       "1700": 28,
-      "1840": 38
+      "1840": 38,
+      "-1000": 28
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5732,14 +5732,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 29,
       "0": 38,
       "500": 27,
       "1000": 35,
       "1300": 41,
       "1500": 35,
       "1700": 31,
-      "1840": 25
+      "1840": 25,
+      "-1000": 29
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5758,14 +5758,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 27,
-      "0": 16,
-      "500": 24,
-      "1000": 25,
-      "1300": 18,
-      "1500": 36,
-      "1700": 25,
-      "1840": 28
+      "0": 129,
+      "500": 152,
+      "1000": 181,
+      "1300": 192,
+      "1500": 218,
+      "1700": 210,
+      "1840": 210,
+      "-1000": 103
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -5786,14 +5786,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 21,
       "0": 32,
       "500": 31,
       "1000": 32,
       "1300": 20,
       "1500": 30,
       "1700": 27,
-      "1840": 26
+      "1840": 26,
+      "-1000": 21
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -5814,14 +5814,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 27,
       "0": 29,
       "500": 31,
       "1000": 21,
       "1300": 31,
       "1500": 31,
       "1700": 19,
-      "1840": 27
+      "1840": 27,
+      "-1000": 27
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -5845,14 +5845,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-798": 2239,
-      "0": 925,
-      "500": 760,
-      "1000": 1026,
-      "1300": 636,
-      "1500": 977,
-      "1700": 553,
-      "1840": 752
+      "0": 68,
+      "500": 82,
+      "1000": 90,
+      "1300": 97,
+      "1500": 106,
+      "1700": 108,
+      "1840": 112,
+      "-798": 54
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org"
@@ -5877,14 +5877,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-954": 1874,
-      "0": 1416,
-      "500": 1515,
-      "1000": 1896,
-      "1300": 1598,
-      "1500": 2131,
-      "1700": 1042,
-      "1840": 1696
+      "0": 146,
+      "500": 175,
+      "1000": 204,
+      "1300": 223,
+      "1500": 222,
+      "1700": 239,
+      "1840": 232,
+      "-954": 112
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sand, Christophe & Valladas, Hélène & Cachier, Hélène & Tisnérat-Laborde, Nadine & Arnold, Maurice & Bolé, Jacques & Ouetcho, André-John. (2015). Oceanic rock art: First direct dating of prehistoric stencils and painting",
@@ -5908,14 +5908,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-369": 1420,
-      "0": 1290,
-      "500": 1460,
-      "1000": 1901,
-      "1300": 2056,
-      "1500": 1770,
-      "1700": 2075,
-      "1780": 1546
+      "0": 96,
+      "500": 110,
+      "1000": 127,
+      "1300": 136,
+      "1500": 153,
+      "1700": 148,
+      "1780": 146,
+      "-369": 81
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sheppard, P. R. Walter, W. Dickinson, M. Felgate, C. Ross-Sheppard, C. Azémard, 2015. A Solomon Sea Interaction Sphere?. In Editors: C. Sand, S. Chiu, N. Hogg, The Lapita cultural complex in time and space: expansion rou",
@@ -5937,14 +5937,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-681": 1847,
-      "0": 762,
-      "500": 1107,
-      "1000": 822,
-      "1300": 981,
-      "1500": 633,
-      "1700": 676,
-      "1840": 1135
+      "0": 43,
+      "500": 53,
+      "1000": 59,
+      "1300": 68,
+      "1500": 72,
+      "1700": 72,
+      "1840": 73,
+      "-681": 35
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Shutler, R. (1971). New Hebrides Radiocarbon Dates, 1968. Asian Perspectives, 14, 84?87.",
@@ -5966,16 +5966,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-447": 1163,
-      "0": 488,
-      "500": 557,
-      "1000": 580,
-      "1282": 1263,
-      "1300": 1110,
-      "1500": 563,
-      "1700": 517,
-      "1780": 1787,
-      "1782": 1971
+      "0": 146,
+      "500": 188,
+      "1000": 217,
+      "1282": 236,
+      "1300": 234,
+      "1500": 249,
+      "1700": 261,
+      "1780": 257,
+      "1782": 256,
+      "-447": 136
     },
     "sources": [
       "SahulArch / OCTOPUS v.2 (Codilean et al. 2022, ESSD 14:3695-3719); Specht (1969) mastersthesis",
@@ -6001,15 +6001,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-954": 1744,
-      "0": 1311,
-      "500": 1145,
-      "1000": 1458,
-      "1300": 1553,
-      "1500": 1065,
-      "1700": 976,
-      "1780": 1030,
-      "1840": 1840
+      "0": 142,
+      "500": 172,
+      "1000": 191,
+      "1300": 214,
+      "1500": 213,
+      "1700": 216,
+      "1780": 237,
+      "1840": 234,
+      "-954": 111
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sand, Christophe. (1997). The chronology of Lapita ware in New Caledonia. Antiquity. 71. 539-547.",
@@ -6030,14 +6030,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-824": 1315,
-      "0": 1006,
-      "500": 889,
-      "1000": 1170,
-      "1300": 726,
-      "1500": 805,
-      "1700": 700,
-      "1780": 1569
+      "0": 120,
+      "500": 144,
+      "1000": 163,
+      "1300": 166,
+      "1500": 186,
+      "1700": 182,
+      "1780": 183,
+      "-824": 91
     },
     "sources": [
       "SahulArch / OCTOPUS v.2 (Codilean et al. 2022, ESSD 14:3695-3719); Specht (1969) mastersthesis"
@@ -6060,14 +6060,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-755": 141,
-      "0": 414,
-      "500": 1047,
-      "1000": 735,
-      "1300": 1175,
-      "1500": 1145,
-      "1700": 755,
-      "1840": 1177
+      "0": 120,
+      "500": 134,
+      "1000": 165,
+      "1300": 170,
+      "1500": 177,
+      "1700": 187,
+      "1840": 196,
+      "-755": 90
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P., S. Matararaba, T. Ishimura, R. Kumar, and E. Nakoro. 2004. Reconstructing the Lapita-era geography of Northern Fiji ? a newly-discovered Lapita site on Yadua Island and its implications. New Zealand Journal of",
@@ -6075,7 +6075,7 @@
     ]
   },
   "Peinlohloh-Federated States of Micronesia": {
-    "name": "Peinlohloh",
+    "name": "Nan Madol",
     "other_names": [
       "Idehd",
       "Pohn Keimw",
@@ -6096,18 +6096,18 @@
     "population_scope": "city_proper",
     "is_capital": true,
     "population": {
-      "-100": 337,
-      "0": 249,
-      "500": 373,
-      "1000": 422,
-      "1200": 720,
-      "1300": 598,
-      "1400": 1050,
-      "1500": 459,
-      "1600": 1180,
-      "1700": 440,
-      "1750": 420,
-      "1840": 327
+      "0": 180,
+      "500": 390,
+      "1000": 680,
+      "1200": 920,
+      "1300": 1080,
+      "1400": 1150,
+      "1500": 1120,
+      "1600": 980,
+      "1700": 620,
+      "1750": 440,
+      "1840": 240,
+      "-100": 145
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Ayres, W. S., Levin, M., & Seikel, K. (2015). The archaeology of Nan Madol and Temwen Island: Site distribution, architecture, and early agricultural features, Madolenihmw, Pohnpei, Federated States of Micronesia (Final",
@@ -6133,14 +6133,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-143": 478,
       "0": 350,
       "500": 382,
       "1000": 478,
       "1300": 320,
       "1500": 371,
       "1700": 538,
-      "1840": 553
+      "1840": 553,
+      "-143": 478
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Clark, G and Hope, G. 2001. Archaeological and palaeoenvironmental investigations on Yacata Island, northern Lau, Fiji. Domodomo 13: 29?47."
@@ -6163,14 +6163,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 137,
-      "0": 279,
-      "500": 168,
-      "1000": 203,
-      "1300": 226,
-      "1500": 353,
-      "1700": 233,
-      "1840": 291
+      "0": 126,
+      "500": 152,
+      "1000": 168,
+      "1300": 176,
+      "1500": 197,
+      "1700": 200,
+      "1840": 194,
+      "-100": 118
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Beardsley, F. (2005). Safonfok, Kosrae: Emergence of complexity: An archaeological investigation of prehistoric settlement in East Micronesia (BAR International Series S1366). Archaeopress.",
@@ -6191,14 +6191,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 78,
       "0": 115,
       "500": 143,
       "1000": 146,
       "1300": 89,
       "1500": 154,
       "1700": 135,
-      "1840": 111
+      "1840": 111,
+      "-100": 78
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6217,14 +6217,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 119,
       "0": 101,
       "500": 86,
       "1000": 123,
       "1300": 85,
       "1500": 128,
       "1700": 84,
-      "1840": 154
+      "1840": 154,
+      "-100": 119
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6273,14 +6273,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-563": 148,
-      "0": 69,
-      "500": 116,
-      "1000": 105,
-      "1300": 75,
-      "1500": 89,
-      "1700": 66,
-      "1840": 84
+      "0": 40,
+      "500": 46,
+      "1000": 51,
+      "1300": 58,
+      "1500": 58,
+      "1700": 62,
+      "1840": 67,
+      "-563": 35
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sarvanu, L., & Kowasch, M. (2020). Archaeological studies of the shells at Punangatu (Futuna island/Vanuatu) [JD]. Pacific Geographies, (54), 25?29.",
@@ -6331,14 +6331,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 89,
       "0": 68,
       "500": 70,
       "1000": 132,
       "1300": 103,
       "1500": 92,
       "1700": 98,
-      "1840": 118
+      "1840": 118,
+      "-100": 89
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6360,14 +6360,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 48,
       "0": 95,
       "500": 76,
       "1000": 98,
       "1300": 80,
       "1500": 132,
       "1700": 79,
-      "1840": 67
+      "1840": 67,
+      "-100": 48
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -6416,14 +6416,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 68,
       "0": 58,
       "500": 55,
       "1000": 58,
       "1300": 76,
       "1500": 105,
       "1700": 79,
-      "1840": 112
+      "1840": 112,
+      "-100": 68
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6473,16 +6473,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 46,
-      "0": 63,
-      "500": 48,
-      "1000": 95,
-      "1300": 75,
-      "1500": 88,
+      "0": 52,
+      "500": 92,
+      "1000": 164,
+      "1300": 232,
+      "1500": 292,
       "1600": 328,
-      "1700": 85,
+      "1700": 352,
       "1835": 386,
-      "1840": 77
+      "1840": 359,
+      "-100": 46
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Leach, F., & Ward, G. (1981). Archaeology on Kapingamarangi Atoll: A Polynesian outlier in the Eastern Caroline Islands (Studies in Prehistoric Anthropology, Vol. 16). Department of Anthropology, University of Otago.",
@@ -6504,14 +6504,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 55,
       "0": 58,
       "500": 50,
       "1000": 68,
       "1300": 48,
       "1500": 68,
       "1700": 94,
-      "1840": 48
+      "1840": 48,
+      "-100": 55
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6534,14 +6534,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-896": 93,
       "0": 74,
       "500": 60,
       "1000": 87,
       "1300": 55,
       "1500": 82,
       "1700": 67,
-      "1840": 89
+      "1840": 89,
+      "-896": 93
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Garanger, J. (1968). Datation de vingt et un sites archéologiques de la Polynésie française et des Nouvelles-Hébrides par la méthode du C. 14. Journal de La Société Des Océanistes, 24(24), 129?133.",
@@ -6564,15 +6564,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 42,
-      "0": 40,
-      "500": 77,
-      "1000": 46,
-      "1300": 88,
-      "1500": 59,
-      "1700": 46,
-      "1824": 1740,
-      "1840": 89
+      "0": 166,
+      "500": 212,
+      "1000": 247,
+      "1300": 257,
+      "1500": 271,
+      "1700": 274,
+      "1824": 272,
+      "1840": 300,
+      "-100": 169
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -6593,14 +6593,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-80": 77,
-      "0": 36,
-      "500": 50,
-      "1000": 64,
-      "1300": 81,
-      "1500": 79,
-      "1700": 77,
-      "1840": 50
+      "0": 108,
+      "500": 139,
+      "1000": 167,
+      "1300": 171,
+      "1500": 189,
+      "1700": 196,
+      "1840": 185,
+      "-80": 114
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Thomas, F.R. (2015). Sustainability archaeology? and landscape transformation in Eastern Micronesia:Kiribati case study."
@@ -6644,14 +6644,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 30,
       "0": 29,
       "500": 49,
       "1000": 64,
       "1300": 80,
       "1500": 77,
       "1700": 80,
-      "1840": 72
+      "1840": 72,
+      "-100": 30
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6670,14 +6670,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 33,
       "0": 37,
       "500": 46,
       "1000": 61,
       "1300": 72,
       "1500": 64,
       "1700": 43,
-      "1840": 78
+      "1840": 78,
+      "-100": 33
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6696,14 +6696,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 62,
-      "0": 34,
-      "500": 66,
-      "1000": 70,
-      "1300": 67,
-      "1500": 46,
-      "1700": 44,
-      "1840": 40
+      "0": 185,
+      "500": 226,
+      "1000": 276,
+      "1300": 278,
+      "1500": 302,
+      "1700": 332,
+      "1840": 311,
+      "-100": 189
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -6752,16 +6752,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 27,
-      "200": 640,
-      "500": 36,
-      "1000": 30,
-      "1200": 1920,
-      "1300": 28,
-      "1500": 30,
-      "1700": 38,
-      "1824": 2850,
-      "1840": 59
+      "0": 143,
+      "200": 154,
+      "500": 160,
+      "1000": 205,
+      "1200": 209,
+      "1300": 208,
+      "1500": 223,
+      "1700": 228,
+      "1824": 226,
+      "1840": 230
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Parker, Patricia & King, Thomas. (1981). Recent and Current Archaeological Research on Moen Island, Truk. Asian Perspectives. 24.",
@@ -6782,14 +6782,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-100": 24,
       "0": 23,
       "500": 53,
       "1000": 40,
       "1300": 41,
       "1500": 30,
       "1700": 34,
-      "1840": 47
+      "1840": 47,
+      "-100": 24
     },
     "sources": [
       "U.S. National Park Service (NPS). National Register of Historic Places (NRHP) Spatial Database (Guam, CNMI, Palau, FSM, Marshall Islands). https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer"
@@ -6812,13 +6812,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "420": 3762,
-      "500": 2432,
-      "1000": 1505,
-      "1300": 1591,
-      "1500": 1668,
-      "1700": 2545,
-      "1840": 1489
+      "420": 84,
+      "500": 90,
+      "1000": 99,
+      "1300": 114,
+      "1500": 111,
+      "1700": 115,
+      "1840": 118
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P. D., Thomas, F. R., Fong-Lomavatu, M., Naisilisili, W., Tuisawau, M., & Ravonison, N. (2026). Shell-dense island off Culasawani, Vanua Levu Island, Fiji: Midden or muddle? Geoarchaeology, e70052.",
@@ -6841,13 +6841,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "72": 1243,
-      "500": 2775,
-      "1000": 1512,
-      "1300": 1367,
-      "1500": 2093,
-      "1700": 1553,
-      "1840": 1557
+      "72": 132,
+      "500": 152,
+      "1000": 175,
+      "1300": 199,
+      "1500": 196,
+      "1700": 218,
+      "1840": 203
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Carter, M. J., Roe, D. and Keopo, J. (2012) ?Recent Recoveries of Archaeological Ceramics on Santa Isabel, Central Solomon Islands?, Journal of Pacific Archaeology, 3(2), pp. 62?68."
@@ -6866,13 +6866,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "434": 1275,
-      "500": 467,
-      "1000": 953,
-      "1300": 859,
-      "1500": 837,
-      "1700": 549,
-      "1780": 2591
+      "434": 169,
+      "500": 187,
+      "1000": 204,
+      "1300": 232,
+      "1500": 250,
+      "1700": 237,
+      "1780": 256
     },
     "sources": [
       "SahulArch / OCTOPUS v.2 (Codilean et al. 2022, ESSD 14:3695-3719); Specht (1969) mastersthesis"
@@ -6895,15 +6895,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "114": 837,
-      "500": 727,
-      "1000": 888,
-      "1105": 2019,
-      "1300": 1685,
-      "1500": 1229,
-      "1700": 1048,
-      "1780": 1120,
-      "1840": 790
+      "114": 161,
+      "500": 184,
+      "1000": 211,
+      "1105": 235,
+      "1300": 227,
+      "1500": 256,
+      "1700": 256,
+      "1780": 252,
+      "1840": 270
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Haas, Hannah & Braje, Todd & Lauer, Matthew & Fitzpatrick, Scott & Kiko, Lawrence & Ale, Grinta. (2018). Archaeological Reconnaissance and the First Radiocarbon Dates From Simbo Island, Western Province, Solomon Islands.",
@@ -6926,13 +6926,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "85": 1436,
-      "500": 479,
-      "1000": 588,
-      "1300": 908,
-      "1500": 404,
-      "1700": 421,
-      "1780": 1442
+      "85": 93,
+      "500": 106,
+      "1000": 130,
+      "1300": 134,
+      "1500": 147,
+      "1700": 149,
+      "1780": 151
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Kirch, P. V. (1983). An archaeological exploration of Vanikoro, Santa Cruz Islands, Eastern Melanesia. New Zealand Journal of Archaeology, 5, 69?113."
@@ -6953,13 +6953,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "240": 1140,
-      "500": 464,
-      "1000": 726,
-      "1300": 871,
-      "1500": 372,
-      "1700": 595,
-      "1829": 1125
+      "240": 127,
+      "500": 136,
+      "1000": 153,
+      "1300": 175,
+      "1500": 187,
+      "1700": 179,
+      "1829": 189
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Henderson, R., Bedford, S., Spriggs, M., Yona, S., Phillip, I., Shing, R., Valentin, F., & Harvey, C. (2025). Kuwae, Epi, and Tongoa Islands: Transformations of a volcanic landscape in central Vanuatu. Archaeology in Oce"
@@ -6981,11 +6981,11 @@
     "is_capital": false,
     "population": {
       "347": 407,
-      "500": 327,
-      "1000": 302,
-      "1300": 201,
-      "1500": 329,
-      "1700": 344,
+      "500": 436,
+      "1000": 546,
+      "1300": 626,
+      "1500": 685,
+      "1700": 749,
       "1780": 777
     },
     "sources": [
@@ -7057,13 +7057,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "188": 60,
-      "500": 45,
-      "1000": 72,
-      "1300": 107,
-      "1500": 57,
-      "1700": 116,
-      "1840": 97
+      "188": 166,
+      "500": 187,
+      "1000": 213,
+      "1300": 231,
+      "1500": 232,
+      "1700": 240,
+      "1840": 251
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Weisler, Marshall. (1999). Atolls as settlement landscapes: Ujae, Marshall Islands. Atoll Research Bulletin. 460."
@@ -7165,12 +7165,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "545": 1858,
-      "1000": 574,
-      "1300": 775,
-      "1500": 511,
-      "1700": 845,
-      "1780": 2203
+      "545": 111,
+      "1000": 127,
+      "1300": 131,
+      "1500": 141,
+      "1700": 142,
+      "1780": 153
     },
     "sources": [
       "SahulArch / OCTOPUS v.2 (Codilean et al. 2022, ESSD 14:3695-3719); Wickler (1990) Asian_Perspect_29"
@@ -7191,12 +7191,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "756": 730,
-      "1000": 377,
-      "1300": 493,
-      "1500": 455,
-      "1700": 479,
-      "1780": 889
+      "756": 113,
+      "1000": 129,
+      "1300": 139,
+      "1500": 141,
+      "1700": 144,
+      "1780": 150
     },
     "sources": [
       "SahulArch / OCTOPUS v.2 (Codilean et al. 2022, ESSD 14:3695-3719); Wickler (1990) Asian_Perspect_29"
@@ -7269,11 +7269,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1142": 2673,
-      "1300": 1936,
-      "1500": 2471,
-      "1700": 2166,
-      "1840": 2460
+      "1142": 154,
+      "1300": 157,
+      "1500": 168,
+      "1700": 184,
+      "1840": 178
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sheppard, P., Walter, R., & Nagaoka, T. (2000). The archaeology of head-hunting in Roviana Lagoon, New Georgia. Journal of the Polynesian Society, 109(1), 9-37."
@@ -7292,11 +7292,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1092": 2438,
-      "1300": 1458,
-      "1500": 1857,
-      "1700": 2280,
-      "1839": 1410
+      "1092": 197,
+      "1300": 206,
+      "1500": 230,
+      "1700": 244,
+      "1839": 236
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Moser, J. (2014). Malaita, Salomonen Inseln. Besiedlungsgeschichte Melanesiens ? Vorgeschichte der Salomonen Inseln. e-Forschungsberichte, 1, 100?103."
@@ -7317,11 +7317,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1282": 1852,
-      "1300": 1109,
-      "1500": 825,
-      "1700": 652,
-      "1782": 2204
+      "1282": 202,
+      "1300": 192,
+      "1500": 200,
+      "1700": 206,
+      "1782": 208
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org"
@@ -7342,11 +7342,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1171": 1430,
-      "1300": 446,
-      "1500": 408,
-      "1700": 375,
-      "1840": 696
+      "1171": 132,
+      "1300": 137,
+      "1500": 153,
+      "1700": 157,
+      "1840": 159
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Flexner, James L., Stuart Bedford, Frédérique Valentin, Richard Shing, Takaronga Kuautonga, and Wanda Zinger. ?Preliminary Results of the South Vanuatu Archaeological Survey: Cultural Landscapes, Excavation, and Radiocar"
@@ -7365,11 +7365,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1137": 1055,
-      "1300": 586,
-      "1500": 907,
-      "1700": 1324,
-      "1840": 1147
+      "1137": 160,
+      "1300": 170,
+      "1500": 188,
+      "1700": 184,
+      "1840": 194
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D. Disruption of coastal societies in the Pacific Islands from rapid sea-level fall about AD 1300: new evidence from northern Viti Levu Island, Fiji. J Coast Conserv 16, 199?209 (2012)."
@@ -7388,11 +7388,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1282": 114,
-      "1300": 88,
-      "1500": 111,
-      "1700": 61,
-      "1840": 55
+      "1282": 172,
+      "1300": 183,
+      "1500": 186,
+      "1700": 200,
+      "1840": 197
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Takayama, J. (1978) Archaeological Excavation at Chukienu Shell Midden on Tol, Truk. Pacific Archaeological Survey, Report no. 5. Nara: Tezukayama Univetsity."
@@ -7438,13 +7438,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "800": 98,
-      "1277": 81,
-      "1300": 44,
-      "1500": 42,
-      "1700": 77,
-      "1806": 212,
-      "1840": 45
+      "800": 157,
+      "1277": 170,
+      "1300": 185,
+      "1500": 192,
+      "1700": 201,
+      "1806": 196,
+      "1840": 199
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Davidson, J. M. (1971). Archaeology on Nukuoro Atoll: A Polynesian Outlier in the Eastern Caroline Islands. Bulletin of the Auckland Institute and Museum No. 9.",
@@ -7488,10 +7488,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1426": 2940,
-      "1500": 825,
-      "1700": 1092,
-      "1840": 1420
+      "1426": 168,
+      "1500": 171,
+      "1700": 164,
+      "1840": 179
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D. Disruption of coastal societies in the Pacific Islands from rapid sea-level fall about AD 1300: new evidence from northern Viti Levu Island, Fiji. J Coast Conserv 16, 199?209 (2012)."
@@ -7510,10 +7510,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1302": 1908,
-      "1500": 1898,
-      "1700": 1503,
-      "1802": 1409
+      "1302": 198,
+      "1500": 218,
+      "1700": 216,
+      "1802": 219
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Thomas, T. (2009). Communities of practice in the archeaological record of New Georgia, Rendova and Tetepare. In P. J. Sheppard, T. Thomas & G. R. Summerhayes (Eds.), Lapita: Ancestors and descendants (New Zealand Archae"
@@ -7532,10 +7532,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1412": 1444,
-      "1500": 376,
-      "1700": 714,
-      "1840": 673
+      "1412": 116,
+      "1500": 124,
+      "1700": 125,
+      "1840": 129
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Garanger, J. (1968). Datation de vingt et un sites archéologiques de la Polynésie française et des Nouvelles-Hébrides par la méthode du C. 14. Journal de La Société Des Océanistes, 24(24), 129?133."
@@ -7554,10 +7554,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1345": 1407,
-      "1500": 1035,
-      "1700": 921,
-      "1840": 857
+      "1345": 251,
+      "1500": 260,
+      "1700": 266,
+      "1840": 286
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D., McKeown, M., McCallum, A. et al. Origin, development and prospects of sand islands off the north coast of Viti Levu Island, Fiji, Southwest Pacific. J Coast Conserv 23, 1005?1018 (2019)."
@@ -7580,10 +7580,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 2117,
-      "-500": 380,
-      "-300": 2262,
-      "1000": 650
+      "1000": 146,
+      "-1000": 82,
+      "-500": 93,
+      "-300": 95
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -7609,11 +7609,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 742,
-      "-500": 410,
-      "-300": 1862,
-      "1000": 680,
-      "1840": 890
+      "1000": 239,
+      "1840": 292,
+      "-1000": 138,
+      "-500": 154,
+      "-300": 155
     },
     "sources": [
       "Chiu, S. (2011). Lapita-Scape: Research Possibilities Using the Digital Database of Lapita Pottery. People and Culture in Oceania, 27, 39-63. Academia Sinica LPOD https://lapita.ihp.sinica.edu.tw",
@@ -7633,9 +7633,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1603": 1570,
-      "1700": 1491,
-      "1840": 1146
+      "1603": 151,
+      "1700": 161,
+      "1840": 157
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D., McKeown, M., McCallum, A. et al. Origin, development and prospects of sand islands off the north coast of Viti Levu Island, Fiji, Southwest Pacific. J Coast Conserv 23, 1005?1018 (2019)."
@@ -7654,9 +7654,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1536": 1346,
-      "1700": 559,
-      "1840": 814
+      "1536": 116,
+      "1700": 123,
+      "1840": 122
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bedford, S. and M. Spriggs, (2008). ?Northern Vanuatu as a Pacific Crossroads: The Archaeology of Discovery, Interaction, and the Emergence of the ?Ethnographic Present.?? Asian Perspectives, vol. 47(1):95?120."
@@ -7747,8 +7747,8 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1750": 2012,
-      "1840": 913
+      "1750": 254,
+      "1840": 266
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D., McKeown, M., McCallum, A. et al. Origin, development and prospects of sand islands off the north coast of Viti Levu Island, Fiji, Southwest Pacific. J Coast Conserv 23, 1005?1018 (2019)."
@@ -7767,8 +7767,8 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1713": 1947,
-      "1840": 1214
+      "1713": 139,
+      "1840": 148
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Nunn, P.D., McKeown, M., McCallum, A. et al. Origin, development and prospects of sand islands off the north coast of Viti Levu Island, Fiji, Southwest Pacific. J Coast Conserv 23, 1005?1018 (2019)."
@@ -7816,10 +7816,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-800": 240,
       "500": 580,
       "1500": 940,
-      "1820": 1120
+      "1820": 1120,
+      "-800": 240
     },
     "sources": [
       "Burley, D. V. (2003) Dynamic Landscapes and Episodic Occupations: Archaeological Interpretation and Implications in the Sigatoka Sand Dunes, Archaeology in Oceania 38(2)",
@@ -8102,10 +8102,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-500": 245,
       "500": 780,
       "1400": 1415,
-      "1783": 1290
+      "1783": 1290,
+      "-500": 245
     },
     "sources": [
       "Liston, J. (2009) Cultural Chronology of Earthworks in Palau, Western Micronesia, Archaeology in Oceania 44(2): 56-73",
@@ -8128,10 +8128,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-800": 145,
       "500": 580,
       "1500": 1090,
-      "1840": 1190
+      "1840": 1190,
+      "-800": 145
     },
     "sources": [
       "Firth, R. (1936) We, The Tikopia (1929 exact census = 1,281)",
@@ -8178,10 +8178,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-900": 175,
       "500": 465,
       "1500": 910,
-      "1850": 840
+      "1850": 840,
+      "-900": 175
     },
     "sources": [
       "Sand, C. (2001) Tiouandé: Archéologie d'un massif de karst du Nord-Est de la Grande Terre (Nouméa)"
@@ -8294,7 +8294,7 @@
       "Arno Atoll"
     ],
     "coords": [
-      7.0,
+      7,
       171.7
     ],
     "country": "Marshall Islands",
@@ -8453,9 +8453,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
+      "1000": 485,
       "-1000": 230,
-      "-700": 315,
-      "1000": 485
+      "-700": 315
     },
     "sources": [
       "Green, R. C. (1976) Lapita Sites in the Santa Cruz Group, Royal Society of NZ Bulletin 11: 245-265"
@@ -8499,9 +8499,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-1000": 92,
       "0": 154,
-      "1500": 218
+      "1500": 218,
+      "-1000": 92
     },
     "sources": [
       "Green, R. C. (1976) Royal Society of NZ Bulletin 11 (Santa Cruz coastal hamlet)"
@@ -8520,9 +8520,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-900": 48,
       "500": 96,
-      "1791": 138
+      "1791": 138,
+      "-900": 48
     },
     "sources": [
       "Kirch, P. V. & Rosendahl, P. H. (1973) Archaeological Investigation of Anuta (Pacific Anthropological Records 21, Bishop Museum)",

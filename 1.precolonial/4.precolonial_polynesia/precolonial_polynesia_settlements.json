@@ -36,13 +36,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 690,
-      "500": 692,
-      "1000": 654,
-      "1300": 1174,
-      "1500": 1472,
-      "1700": 1034,
-      "1769": 2185
+      "0": 81,
+      "500": 95,
+      "1000": 107,
+      "1300": 123,
+      "1500": 129,
+      "1700": 133,
+      "1769": 139
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Burley, David & Connaughton, Sean. (2007). First Lapita Settlement and its Chronology in Vavau, Kingdom of Tonga. Radiocarbon. 49.",
@@ -68,14 +68,14 @@
     "population_scope": "city_proper",
     "is_capital": true,
     "population": {
-      "0": 1950,
-      "500": 1417,
-      "1000": 1256,
-      "1300": 987,
-      "1500": 1053,
-      "1700": 1020,
+      "0": 420,
+      "500": 880,
+      "1000": 1650,
+      "1300": 2480,
+      "1500": 3150,
+      "1700": 3780,
       "1777": 4100,
-      "1800": 1553
+      "1800": 3650
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Clark, G., Parton, P., & Reepmeyer, C. (2024). Early architecture in Tonga: implications for the development of Polynesian chiefdoms. Antiquity, 98(397), 119?134.",
@@ -110,13 +110,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 1364,
-      "500": 830,
-      "1000": 1818,
-      "1300": 904,
-      "1500": 1093,
-      "1700": 930,
-      "1800": 1096
+      "0": 98,
+      "500": 124,
+      "1000": 139,
+      "1300": 152,
+      "1500": 166,
+      "1700": 174,
+      "1800": 167
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -140,15 +140,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 1639,
-      "500": 1513,
-      "1000": 1388,
-      "1300": 1291,
-      "1400": 1120,
-      "1500": 887,
-      "1700": 1814,
-      "1777": 1845,
-      "1800": 1667
+      "0": 76,
+      "500": 91,
+      "1000": 109,
+      "1300": 112,
+      "1400": 120,
+      "1500": 124,
+      "1700": 119,
+      "1777": 127,
+      "1800": 126
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -170,13 +170,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 1082,
-      "500": 1698,
-      "1000": 1334,
-      "1300": 869,
-      "1500": 1768,
-      "1700": 1514,
-      "1800": 1079
+      "0": 128,
+      "500": 149,
+      "1000": 175,
+      "1300": 203,
+      "1500": 207,
+      "1700": 220,
+      "1800": 223
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -195,13 +195,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 1702,
-      "500": 966,
-      "1000": 849,
-      "1300": 1275,
-      "1500": 1355,
-      "1700": 1071,
-      "1800": 1481
+      "0": 80,
+      "500": 96,
+      "1000": 116,
+      "1300": 123,
+      "1500": 120,
+      "1700": 132,
+      "1800": 131
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -224,15 +224,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-323": 1538,
-      "0": 1654,
-      "500": 1166,
-      "1000": 911,
-      "1300": 1063,
-      "1500": 1289,
-      "1700": 1274,
-      "1769": 1548,
-      "1773": 890
+      "0": 81,
+      "500": 94,
+      "1000": 115,
+      "1300": 117,
+      "1500": 123,
+      "1700": 129,
+      "1769": 129,
+      "1773": 128,
+      "-323": 74
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Spennemann, D. R. (1999). 'Ata 'a Tonga mo 'ata 'o Tonga: Early and later prehistory of the Tongan Islands. University Microfilms International.",
@@ -256,13 +256,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 1549,
-      "500": 1220,
-      "1000": 1652,
-      "1300": 1368,
-      "1500": 1174,
-      "1700": 1433,
-      "1800": 1534
+      "0": 89,
+      "500": 110,
+      "1000": 124,
+      "1300": 141,
+      "1500": 139,
+      "1700": 145,
+      "1800": 152
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Burley, David & Connaughton, Sean. (2007). First Lapita Settlement and its Chronology in Vavau, Kingdom of Tonga. Radiocarbon. 49.",
@@ -284,13 +284,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 1361,
-      "500": 1080,
-      "1000": 1088,
-      "1300": 955,
-      "1500": 1629,
-      "1700": 812,
-      "1800": 1292
+      "0": 134,
+      "500": 170,
+      "1000": 202,
+      "1300": 210,
+      "1500": 235,
+      "1700": 242,
+      "1800": 229
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -313,14 +313,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-382": 1513,
-      "0": 376,
-      "500": 282,
-      "1000": 305,
-      "1300": 338,
-      "1500": 394,
-      "1700": 572,
-      "1800": 301
+      "0": 125,
+      "500": 160,
+      "1000": 174,
+      "1300": 191,
+      "1500": 203,
+      "1700": 204,
+      "1800": 220,
+      "-382": 120
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sand, C., Bolé, J., Baret, D., Ouetcho, A-J., Petchey, F., Hogg, A., Asaua, T. (2016). Geological subsidence and sinking islands: The case of Manono (Samoa): Archaeology in Oceania. Archaeology in Oceania. 51(2):99-107.",
@@ -343,15 +343,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-850": 195,
-      "-500": 380,
-      "0": 697,
-      "500": 1302,
-      "1000": 1107,
-      "1300": 861,
-      "1500": 1013,
-      "1700": 802,
-      "1800": 1289
+      "0": 149,
+      "500": 192,
+      "1000": 208,
+      "1300": 246,
+      "1500": 235,
+      "1700": 248,
+      "1800": 251,
+      "-850": 126,
+      "-500": 132
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -438,13 +438,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 879,
-      "500": 817,
-      "1000": 789,
-      "1300": 1043,
-      "1500": 881,
-      "1700": 845,
-      "1800": 1116
+      "0": 88,
+      "500": 106,
+      "1000": 123,
+      "1300": 130,
+      "1500": 141,
+      "1700": 143,
+      "1800": 147
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -463,13 +463,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 693,
-      "500": 909,
-      "1000": 861,
-      "1300": 651,
-      "1500": 898,
-      "1700": 684,
-      "1800": 835
+      "0": 53,
+      "500": 62,
+      "1000": 77,
+      "1300": 81,
+      "1500": 82,
+      "1700": 91,
+      "1800": 88
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -493,14 +493,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 371,
-      "500": 870,
-      "1000": 412,
-      "1300": 830,
-      "1500": 763,
-      "1700": 559,
-      "1793": 2480,
-      "1800": 591
+      "0": 166,
+      "500": 205,
+      "1000": 224,
+      "1300": 254,
+      "1500": 266,
+      "1700": 268,
+      "1793": 272,
+      "1800": 274
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -521,13 +521,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 237,
-      "500": 455,
-      "1000": 383,
-      "1300": 418,
-      "1500": 680,
-      "1700": 433,
-      "1800": 858
+      "0": 61,
+      "500": 73,
+      "1000": 78,
+      "1300": 91,
+      "1500": 90,
+      "1700": 98,
+      "1800": 96
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -546,13 +546,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 610,
-      "500": 349,
-      "1000": 465,
-      "1300": 316,
-      "1500": 474,
-      "1700": 617,
-      "1800": 300
+      "0": 127,
+      "500": 149,
+      "1000": 174,
+      "1300": 183,
+      "1500": 201,
+      "1700": 205,
+      "1800": 200
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -596,13 +596,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 510,
-      "500": 569,
-      "1000": 481,
-      "1300": 307,
-      "1500": 613,
-      "1700": 370,
-      "1800": 334
+      "0": 101,
+      "500": 118,
+      "1000": 141,
+      "1300": 163,
+      "1500": 161,
+      "1700": 171,
+      "1800": 178
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -625,15 +625,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-200": 340,
-      "0": 291,
-      "500": 360,
-      "1000": 294,
-      "1300": 434,
-      "1400": 1560,
-      "1500": 362,
-      "1700": 340,
-      "1800": 292
+      "0": 138,
+      "500": 160,
+      "1000": 189,
+      "1300": 199,
+      "1400": 196,
+      "1500": 217,
+      "1700": 211,
+      "1800": 215,
+      "-200": 132
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -656,13 +656,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 475,
-      "500": 303,
-      "1000": 584,
-      "1300": 483,
-      "1500": 335,
-      "1700": 470,
-      "1800": 296
+      "0": 129,
+      "500": 152,
+      "1000": 171,
+      "1300": 193,
+      "1500": 201,
+      "1700": 214,
+      "1800": 211
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -791,15 +791,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-850": 180,
-      "0": 371,
-      "500": 395,
-      "1000": 406,
-      "1200": 1140,
-      "1300": 353,
-      "1500": 301,
-      "1700": 304,
-      "1800": 318
+      "0": 84,
+      "500": 101,
+      "1000": 114,
+      "1200": 125,
+      "1300": 123,
+      "1500": 131,
+      "1700": 141,
+      "1800": 142,
+      "-850": 67
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -826,15 +826,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 431,
-      "200": 485,
-      "500": 634,
-      "1000": 429,
-      "1300": 298,
-      "1500": 533,
-      "1600": 2140,
-      "1700": 362,
-      "1800": 410
+      "0": 214,
+      "200": 229,
+      "500": 246,
+      "1000": 295,
+      "1300": 325,
+      "1500": 321,
+      "1600": 343,
+      "1700": 345,
+      "1800": 352
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -916,14 +916,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 554,
-      "500": 445,
-      "1000": 507,
-      "1200": 1150,
-      "1300": 274,
-      "1500": 615,
-      "1700": 284,
-      "1800": 439
+      "0": 143,
+      "500": 172,
+      "1000": 193,
+      "1200": 209,
+      "1300": 210,
+      "1500": 233,
+      "1700": 234,
+      "1800": 239
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -994,13 +994,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 479,
-      "500": 375,
-      "1000": 537,
-      "1300": 592,
-      "1500": 404,
-      "1700": 458,
-      "1800": 279
+      "0": 68,
+      "500": 80,
+      "1000": 99,
+      "1300": 112,
+      "1500": 114,
+      "1700": 114,
+      "1800": 112
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1044,13 +1044,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 541,
-      "500": 589,
-      "1000": 524,
-      "1300": 472,
-      "1500": 251,
-      "1700": 561,
-      "1800": 261
+      "0": 144,
+      "500": 175,
+      "1000": 205,
+      "1300": 237,
+      "1500": 250,
+      "1700": 253,
+      "1800": 241
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1071,13 +1071,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 438,
-      "500": 526,
-      "1000": 331,
-      "1300": 306,
-      "1500": 294,
-      "1700": 500,
-      "1800": 266
+      "0": 91,
+      "500": 104,
+      "1000": 120,
+      "1300": 141,
+      "1500": 139,
+      "1700": 140,
+      "1800": 152
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1096,13 +1096,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 469,
-      "500": 252,
-      "1000": 466,
-      "1300": 571,
-      "1500": 283,
-      "1700": 466,
-      "1800": 377
+      "0": 102,
+      "500": 123,
+      "1000": 146,
+      "1300": 160,
+      "1500": 155,
+      "1700": 170,
+      "1800": 169
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -1121,13 +1121,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 433,
-      "500": 508,
-      "1000": 502,
-      "1300": 454,
-      "1500": 291,
-      "1700": 311,
-      "1800": 292
+      "0": 130,
+      "500": 141,
+      "1000": 170,
+      "1300": 186,
+      "1500": 192,
+      "1700": 214,
+      "1800": 202
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1146,13 +1146,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 559,
-      "500": 434,
-      "1000": 442,
-      "1300": 382,
-      "1500": 456,
-      "1700": 269,
-      "1800": 337
+      "0": 72,
+      "500": 87,
+      "1000": 102,
+      "1300": 105,
+      "1500": 113,
+      "1700": 115,
+      "1800": 120
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1250,13 +1250,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 551,
-      "500": 468,
-      "1000": 263,
-      "1300": 403,
-      "1500": 274,
-      "1700": 284,
-      "1800": 361
+      "0": 146,
+      "500": 174,
+      "1000": 201,
+      "1300": 227,
+      "1500": 227,
+      "1700": 236,
+      "1800": 240
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1300,13 +1300,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 411,
-      "500": 488,
-      "1000": 396,
-      "1300": 548,
-      "1500": 491,
-      "1700": 284,
-      "1800": 281
+      "0": 118,
+      "500": 142,
+      "1000": 160,
+      "1300": 180,
+      "1500": 183,
+      "1700": 189,
+      "1800": 199
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1377,16 +1377,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 346,
-      "400": 410,
-      "500": 295,
-      "1000": 330,
-      "1200": 1080,
-      "1300": 415,
-      "1500": 274,
-      "1700": 533,
-      "1750": 1420,
-      "1800": 278
+      "0": 164,
+      "400": 181,
+      "500": 192,
+      "1000": 229,
+      "1200": 249,
+      "1300": 247,
+      "1500": 261,
+      "1700": 265,
+      "1750": 268,
+      "1800": 270
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -1483,13 +1483,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 412,
-      "500": 510,
-      "1000": 259,
-      "1300": 409,
-      "1500": 373,
-      "1700": 280,
-      "1800": 243
+      "0": 146,
+      "500": 184,
+      "1000": 214,
+      "1300": 225,
+      "1500": 244,
+      "1700": 243,
+      "1800": 238
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -1690,14 +1690,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 444,
-      "500": 412,
-      "1000": 252,
-      "1300": 275,
-      "1500": 321,
-      "1700": 298,
-      "1750": 1640,
-      "1800": 471
+      "0": 109,
+      "500": 140,
+      "1000": 154,
+      "1300": 166,
+      "1500": 185,
+      "1700": 184,
+      "1750": 192,
+      "1800": 181
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -1946,13 +1946,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 176,
-      "500": 150,
-      "1000": 114,
-      "1300": 117,
-      "1500": 119,
-      "1700": 118,
-      "1800": 112
+      "0": 106,
+      "500": 136,
+      "1000": 152,
+      "1300": 174,
+      "1500": 185,
+      "1700": 176,
+      "1800": 177
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -2008,13 +2008,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1000": 125,
-      "1300": 137,
-      "1500": 109,
-      "1600": 780,
-      "1700": 131,
-      "1790": 940,
-      "1800": 80
+      "1000": 167,
+      "1300": 181,
+      "1500": 191,
+      "1600": 207,
+      "1700": 213,
+      "1790": 211,
+      "1800": 199
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -2038,13 +2038,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 58,
-      "500": 88,
-      "1000": 66,
-      "1300": 136,
-      "1500": 108,
-      "1700": 59,
-      "1800": 119
+      "0": 162,
+      "500": 190,
+      "1000": 225,
+      "1300": 243,
+      "1500": 246,
+      "1700": 267,
+      "1800": 249
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -2088,11 +2088,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1000": 93,
-      "1300": 121,
-      "1500": 107,
-      "1700": 91,
-      "1800": 64
+      "1000": 97,
+      "1300": 104,
+      "1500": 114,
+      "1700": 113,
+      "1800": 122
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2114,14 +2114,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 30,
-      "500": 25,
-      "1000": 32,
-      "1300": 42,
-      "1500": 41,
-      "1700": 41,
-      "1769": 118,
-      "1800": 26
+      "0": 87,
+      "500": 113,
+      "1000": 130,
+      "1300": 140,
+      "1500": 144,
+      "1700": 150,
+      "1769": 142,
+      "1800": 148
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Sand (2000). La datation du premier peuplement de Wallis et Futuna: contribution á la definition de la chronologie Lapita en Polynésie occidentale. Journal de la Société des Océanistes 111:165-172.",
@@ -2144,13 +2144,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1000": 100,
-      "1300": 56,
-      "1500": 70,
-      "1600": 860,
-      "1700": 117,
-      "1781": 980,
-      "1800": 95
+      "1000": 188,
+      "1300": 194,
+      "1500": 199,
+      "1600": 214,
+      "1700": 206,
+      "1781": 210,
+      "1800": 222
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -2198,13 +2198,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1000": 103,
-      "1300": 94,
+      "1000": 171,
+      "1300": 185,
       "1400": 190,
-      "1500": 55,
-      "1700": 92,
+      "1500": 223,
+      "1700": 307,
       "1765": 340,
-      "1800": 76
+      "1800": 318
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Best 1988",
@@ -2234,16 +2234,16 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-800": 135,
-      "0": 51,
-      "500": 92,
-      "1000": 52,
-      "1300": 79,
-      "1500": 56,
-      "1616": 1180,
-      "1700": 67,
-      "1777": 1040,
-      "1800": 55
+      "0": 48,
+      "500": 59,
+      "1000": 65,
+      "1300": 75,
+      "1500": 76,
+      "1616": 80,
+      "1700": 80,
+      "1777": 82,
+      "1800": 84,
+      "-800": 41
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Kirch, Patrick V. 1988 Niuatoputapu: The Prehistory of a Polynesian Chiefdom. Thomas Burke Memorial Washington State Museum, Monograph No. 5, Seattle.",
@@ -2416,14 +2416,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 33,
-      "500": 24,
-      "1000": 26,
-      "1300": 36,
-      "1500": 28,
-      "1700": 26,
-      "1769": 52,
-      "1800": 30
+      "0": 86,
+      "500": 107,
+      "1000": 124,
+      "1300": 133,
+      "1500": 137,
+      "1700": 139,
+      "1769": 149,
+      "1800": 150
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Burley, D.V., Nelson, D.E. and Shutler, R., Jr. (1999), A radiocarbon chronology for the Eastern Lapita frontier in Tonga. Archaeology in Oceania, 34: 59-70.",
@@ -2449,15 +2449,15 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-800": 165,
-      "0": 36,
-      "500": 46,
-      "1000": 39,
-      "1300": 34,
-      "1500": 37,
-      "1700": 28,
-      "1777": 1965,
-      "1800": 39
+      "0": 97,
+      "500": 119,
+      "1000": 140,
+      "1300": 148,
+      "1500": 154,
+      "1700": 165,
+      "1777": 157,
+      "1800": 162,
+      "-800": 82
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Dye TS. Marine Turtle Bones from an Archaeological Site in Polynesia Yield Reliable Age Determinations. Radiocarbon. 1990;32(2):143-147.",
@@ -2611,13 +2611,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 38,
-      "500": 29,
-      "1000": 33,
-      "1300": 38,
-      "1500": 36,
-      "1700": 18,
-      "1800": 25
+      "0": 164,
+      "500": 201,
+      "1000": 233,
+      "1300": 250,
+      "1500": 266,
+      "1700": 287,
+      "1800": 271
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2636,13 +2636,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "0": 35,
-      "500": 33,
-      "1000": 24,
-      "1300": 27,
-      "1500": 30,
-      "1700": 32,
-      "1800": 24
+      "0": 95,
+      "500": 119,
+      "1000": 131,
+      "1300": 152,
+      "1500": 158,
+      "1700": 158,
+      "1800": 167
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites"
@@ -2670,11 +2670,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 366,
-      "1500": 349,
-      "1700": 514,
-      "1798": 1280,
-      "1800": 323
+      "1300": 108,
+      "1500": 120,
+      "1700": 125,
+      "1798": 121,
+      "1800": 127
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -2732,10 +2732,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 193,
-      "1500": 97,
-      "1700": 191,
-      "1800": 217
+      "1300": 126,
+      "1500": 129,
+      "1700": 137,
+      "1800": 143
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Weisler, M.I., Rogers, A.J., Hua, Q., Bertuch, F., Wake, T.A. and Sinoto, Y.H. (2024), Sacred offerings and secular foods on Reao Atoll, Tuamotu Archipelago, East Polynesia. Archaeology in Oceania, 59: 29-67.",
@@ -2820,11 +2820,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 754,
-      "1500": 911,
-      "1700": 540,
-      "1798": 3850,
-      "1800": 498
+      "1300": 176,
+      "1500": 184,
+      "1700": 195,
+      "1798": 197,
+      "1800": 192
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Allen, M. S. and McAlister, A. J. 2010. The Hakaea Beach site, Marquesan colonisation, and models of East Polynesian settlement. Archaeology in Oceania 45, 54-55.",
@@ -2864,11 +2864,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 282,
-      "1500": 258,
-      "1700": 298,
-      "1798": 2640,
-      "1800": 473
+      "1300": 51,
+      "1500": 55,
+      "1700": 56,
+      "1798": 55,
+      "1800": 54
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Ottino, P. 1992. Anapua : Abri-sous-roche de pêcheurs Étude des hamecons (1' partie). Journal de la Société des Océanistes 94, 56-69.",
@@ -2899,12 +2899,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 242,
-      "1450": 2150,
-      "1500": 312,
-      "1700": 382,
-      "1769": 3240,
-      "1800": 467
+      "1300": 219,
+      "1450": 229,
+      "1500": 225,
+      "1700": 231,
+      "1769": 241,
+      "1800": 227
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Kahn, Jennifer G. and Yosihiko Sinoto, 2017. Refining the Society Sequence: Colonization Phase and Developmental Phase Coastal Mo'orea Island. Journal of the Polynesian Society 126 (1): 33-60.",
@@ -2939,13 +2939,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1050": 210,
-      "1300": 261,
-      "1450": 780,
-      "1500": 211,
-      "1700": 353,
-      "1774": 1190,
-      "1800": 359
+      "1050": 102,
+      "1300": 112,
+      "1450": 124,
+      "1500": 116,
+      "1700": 122,
+      "1774": 130,
+      "1800": 123
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -2974,10 +2974,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 321,
-      "1500": 173,
-      "1700": 306,
-      "1800": 329
+      "1300": 92,
+      "1500": 97,
+      "1700": 93,
+      "1800": 102
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Kirch, Patrick & Conte, Eric. (2009). Combler une lacune dans la préhistoire de la Polynésie orientale : nouvelles données sur l'archipel des Gambier (Mangareva). Journal de la société des océanistes. 128.",
@@ -3006,13 +3006,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1100": 540,
-      "1300": 148,
-      "1500": 219,
-      "1600": 1680,
-      "1700": 201,
-      "1790": 2420,
-      "1800": 286
+      "1100": 92,
+      "1300": 98,
+      "1500": 101,
+      "1600": 100,
+      "1700": 109,
+      "1790": 104,
+      "1800": 105
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Bollt, Robert. (2005). Peva: The Archaeology of a Valley on Rurutu, Austral Islands, East Polynesia.",
@@ -3038,10 +3038,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 150,
-      "1500": 284,
-      "1700": 278,
-      "1800": 242
+      "1300": 52,
+      "1500": 50,
+      "1700": 53,
+      "1800": 53
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Kirch, Patrick V. (2017). Tangatatau Rockshelter: The Evolution of an Eastern Polynesian Socio-Ecosystem. Location: Cotsen Institute of Archaeology Press.",
@@ -3111,10 +3111,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 223,
-      "1500": 129,
-      "1700": 111,
-      "1800": 139
+      "1300": 274,
+      "1500": 307,
+      "1700": 299,
+      "1800": 305
     },
     "sources": [
       "Gouvernement de la Polynésie française — Portail Te Fenua / Tahiti Heritage (Collection Sites Archéologiques & Marae). https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Articles_Tahiti_Heritage_vue/FeatureServer/0"
@@ -3231,13 +3231,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1250": 410,
-      "1300": 179,
-      "1500": 120,
-      "1600": 1420,
-      "1700": 102,
-      "1791": 1850,
-      "1800": 101
+      "1250": 121,
+      "1300": 116,
+      "1500": 127,
+      "1600": 123,
+      "1700": 138,
+      "1791": 134,
+      "1800": 133
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -3296,12 +3296,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 82,
-      "1500": 167,
-      "1700": 78,
-      "1769": 121,
-      "1798": 3120,
-      "1800": 111
+      "1300": 152,
+      "1500": 157,
+      "1700": 167,
+      "1769": 166,
+      "1798": 169,
+      "1800": 178
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -3328,12 +3328,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1200": 580,
-      "1300": 157,
-      "1500": 105,
-      "1700": 167,
-      "1775": 2350,
-      "1800": 158
+      "1200": 78,
+      "1300": 85,
+      "1500": 90,
+      "1700": 92,
+      "1775": 91,
+      "1800": 94
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -3365,11 +3365,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 149,
-      "1500": 107,
-      "1700": 155,
-      "1769": 71,
-      "1800": 118
+      "1300": 60,
+      "1500": 62,
+      "1700": 61,
+      "1769": 62,
+      "1800": 64
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -3427,14 +3427,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1150": 485,
-      "1300": 131,
-      "1400": 690,
-      "1500": 84,
-      "1600": 1480,
-      "1700": 160,
-      "1769": 1790,
-      "1800": 82
+      "1150": 131,
+      "1300": 142,
+      "1400": 136,
+      "1500": 147,
+      "1600": 151,
+      "1700": 152,
+      "1769": 146,
+      "1800": 151
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -3493,13 +3493,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1050": 165,
-      "1300": 111,
-      "1400": 480,
-      "1500": 107,
-      "1700": 101,
-      "1797": 620,
-      "1800": 154
+      "1050": 164,
+      "1300": 181,
+      "1400": 178,
+      "1500": 197,
+      "1700": 187,
+      "1797": 189,
+      "1800": 188
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Seelenfreund A., M. Sepúlveda, F. Petchey, B. Peña-Ahumada, C. Payacán, S. Gutiérrez, J. Cárcamo, O. Kardailsky, X. Moncada, A. Rojas, M. Moraga, E. Matisoo-Smith, D. Seelenfreund. 2016. Characterization of an archaeolog",
@@ -3656,12 +3656,12 @@
     "population_scope": "city_proper",
     "is_capital": true,
     "population": {
-      "1300": 81,
-      "1500": 109,
+      "1300": 790,
+      "1500": 833,
       "1550": 840,
-      "1700": 137,
+      "1700": 699,
       "1722": 680,
-      "1800": 135
+      "1800": 600
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -3844,10 +3844,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 49,
-      "1500": 56,
-      "1700": 51,
-      "1800": 109
+      "1300": 129,
+      "1500": 139,
+      "1700": 150,
+      "1800": 148
     },
     "sources": [
       "Gouvernement de la Polynésie française — Portail Te Fenua / Tahiti Heritage (Collection Sites Archéologiques & Marae). https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Articles_Tahiti_Heritage_vue/FeatureServer/0"
@@ -3890,10 +3890,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 100,
-      "1500": 64,
-      "1700": 50,
-      "1800": 49
+      "1300": 160,
+      "1500": 173,
+      "1700": 180,
+      "1800": 182
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -3916,11 +3916,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1170": 130,
-      "1300": 97,
-      "1500": 78,
-      "1700": 52,
-      "1800": 74
+      "1170": 198,
+      "1300": 202,
+      "1500": 222,
+      "1700": 217,
+      "1800": 224
     },
     "sources": [
       "Gouvernement de la Polynésie française — Portail Te Fenua / Tahiti Heritage (Collection Sites Archéologiques & Marae). https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Articles_Tahiti_Heritage_vue/FeatureServer/0",
@@ -3976,10 +3976,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 43,
-      "1500": 95,
-      "1700": 44,
-      "1800": 50
+      "1300": 146,
+      "1500": 157,
+      "1700": 166,
+      "1800": 158
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -4044,10 +4044,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 75,
-      "1500": 78,
-      "1700": 94,
-      "1800": 48
+      "1300": 156,
+      "1500": 171,
+      "1700": 172,
+      "1800": 176
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -4068,12 +4068,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 73,
-      "1400": 940,
-      "1500": 84,
-      "1700": 91,
-      "1750": 1360,
-      "1800": 63
+      "1300": 134,
+      "1400": 133,
+      "1500": 132,
+      "1700": 141,
+      "1750": 134,
+      "1800": 136
     },
     "sources": [
       "Dickinson, W. R. & Australian National University (ANU). Kuden: Pacific Pottery Fabric Database. https://kudenfabrics.anu.edu.au/sites",
@@ -4215,10 +4215,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 54,
-      "1500": 40,
-      "1700": 81,
-      "1800": 54
+      "1300": 194,
+      "1500": 201,
+      "1700": 217,
+      "1800": 208
     },
     "sources": [
       "Gouvernement de la Polynésie française — Portail Te Fenua / Tahiti Heritage (Collection Sites Archéologiques & Marae). https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Articles_Tahiti_Heritage_vue/FeatureServer/0"
@@ -4239,10 +4239,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 64,
-      "1500": 38,
-      "1700": 81,
-      "1800": 71
+      "1300": 163,
+      "1500": 171,
+      "1700": 178,
+      "1800": 182
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -4269,13 +4269,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1100": 460,
-      "1300": 42,
-      "1500": 78,
-      "1600": 1480,
-      "1700": 60,
-      "1789": 2150,
-      "1800": 58
+      "1100": 83,
+      "1300": 86,
+      "1500": 89,
+      "1600": 95,
+      "1700": 88,
+      "1789": 93,
+      "1800": 96
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Hermann, A. 2021. Archéologie de Tupua'i : bilan des travaux et perspectives de recherche. In A. Leal-Tamarii (ed). Bilan de la Recherche Archéologique en Polynésie Française 2005 ? 2015. Dossier ?Archéologie Polynésienn",
@@ -4326,13 +4326,13 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1114": 46,
-      "1260": 43,
-      "1300": 34,
-      "1500": 36,
-      "1700": 76,
-      "1769": 44,
-      "1800": 46
+      "1114": 221,
+      "1260": 235,
+      "1300": 232,
+      "1500": 240,
+      "1700": 259,
+      "1769": 253,
+      "1800": 265
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Anderson, Atholl & Conte, Eric & Clark, G. & Sinoto, Y. & Petchey, Fiona. (2000). Renewed excavations at Motu Paeao, Maupiti Island, French Polynesia. New Zealand Journal of Archaeology. 21 (1999). 47-66.",
@@ -4408,11 +4408,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 68,
-      "1500": 47,
-      "1700": 72,
-      "1769": 30,
-      "1800": 61
+      "1300": 182,
+      "1500": 184,
+      "1700": 189,
+      "1769": 203,
+      "1800": 203
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8",
@@ -4496,12 +4496,12 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 84,
-      "1500": 138,
+      "1300": 429,
+      "1500": 453,
       "1600": 460,
-      "1700": 107,
+      "1700": 556,
       "1722": 580,
-      "1800": 87
+      "1800": 511
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -4530,14 +4530,14 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1292": 117,
-      "1300": 59,
-      "1400": 510,
-      "1500": 78,
-      "1650": 610,
-      "1700": 81,
-      "1722": 440,
-      "1800": 135
+      "1292": 199,
+      "1300": 201,
+      "1400": 200,
+      "1500": 211,
+      "1650": 209,
+      "1700": 212,
+      "1722": 202,
+      "1800": 219
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org",
@@ -4582,11 +4582,11 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1066": 104,
-      "1300": 72,
-      "1500": 106,
-      "1700": 61,
-      "1800": 73
+      "1066": 151,
+      "1300": 158,
+      "1500": 157,
+      "1700": 172,
+      "1800": 176
     },
     "sources": [
       "PARD (Bickler, Petchey et al. 2025, Archaeology in Oceania 60(3):270-279); Yamaguchi, T., (2000).Cook Islands ceremonial structures: diversity of marae and variety of meanings. Unpublished PhD Thesis University of Auckland"
@@ -4657,10 +4657,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 73,
-      "1500": 50,
-      "1700": 65,
-      "1800": 45
+      "1300": 156,
+      "1500": 162,
+      "1700": 160,
+      "1800": 160
     },
     "sources": [
       "Hermann, A., Forkel, R., McAlister, A., Cruickshank, A., Golitko, M., Kneebone, B., McCoy, M., Reepmeyer, C., Sheppard, P., Sinton, J., & Weisler, M. (2020). Pofatu, a curated and open-access database for geochemical sourcing of archaeological materials. Scientific Data, 7, 141. https://doi.org/10.1038/s41597-020-0485-8"
@@ -4681,10 +4681,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 69,
-      "1500": 59,
-      "1700": 60,
-      "1800": 48
+      "1300": 215,
+      "1500": 217,
+      "1700": 240,
+      "1800": 225
     },
     "sources": [
       "Bickler, S. H., Petchey, F., Bickler, G., Mulrooney, M. A., Rieth, T. M., Jennings, R., & Bunbury, M. M. E. (2025). The Pacific Archaeology Radiocarbon Database. Archaeology in Oceania, 60(3), 270-279. https://pacifictimelines.org"
@@ -4910,10 +4910,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-700": 155,
       "1000": 780,
       "1500": 1620,
-      "1780": 1890
+      "1780": 1890,
+      "-700": 155
     },
     "sources": [
       "Sand, C. (1998) Archaeological Research on Uvea Island, Western Polynesia, NZJA 18: 91-123",
@@ -4936,10 +4936,10 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "-700": 140,
       "500": 520,
       "1500": 1140,
-      "1780": 1360
+      "1780": 1360,
+      "-700": 140
     },
     "sources": [
       "Kirch, P. V. (1994) The Wet and the Dry: Irrigation and Agricultural Intensification in Polynesia (Univ. of Chicago Press — Futuna)",
@@ -5110,7 +5110,7 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1300": 380,
+      "1300": 1072,
       "1550": 1140,
       "1722": 860
     },
@@ -5135,9 +5135,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1350": 340,
-      "1600": 920,
-      "1722": 710
+      "1350": 184,
+      "1600": 185,
+      "1722": 188
     },
     "sources": [
       "Stevenson, C. M. (2002) Territorial Divisions on Easter Island",

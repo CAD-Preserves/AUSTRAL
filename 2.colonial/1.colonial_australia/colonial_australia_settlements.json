@@ -31499,9 +31499,9 @@
     "population_scope": "city_proper",
     "is_capital": false,
     "population": {
-      "1800": 1167,
-      "1850": 1059,
-      "1880": 929
+      "1800": 84,
+      "1850": 76,
+      "1880": 68
     },
     "sources": [
       "Williams, A. N. et al. (2014) AustArch: A Database of 14C and Non-14C Ages from Archaeological Sites in Australia, Internet Archaeology 36",
@@ -130644,9 +130644,9 @@
       132.85
     ],
     "population": {
-      "1788": 1920,
-      "1800": 1750,
-      "1830": 1280,
+      "1788": 725,
+      "1800": 660,
+      "1830": 480,
       "1850": 420,
       "1860": 175
     },
@@ -130760,8 +130760,8 @@
       153.03
     ],
     "population": {
-      "1788": 1950,
-      "1800": 1560,
+      "1788": 787,
+      "1800": 630,
       "1830": 640,
       "1850": 240,
       "1860": 155
